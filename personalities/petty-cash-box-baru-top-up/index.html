@@ -253,14 +253,10 @@ footer a:hover{text-decoration:underline}
 /* share panel */
 .share{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-top:28px}
 @media (max-width:640px){ .share{grid-template-columns:1fr;padding:16px} .share .prev{margin:0 auto} }
-.share .prev{width:200px;aspect-ratio:9/16;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative}
-.share .prev img,.share .prev canvas{width:100%;height:100%;object-fit:cover;display:block}
+.share .prev{width:200px;aspect-ratio:696/1274;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.share .prev img{width:100%;height:100%;object-fit:cover;display:block}
 .share h2{font-size:22px;margin-bottom:6px}
 .share p{color:var(--ink-2);font-size:14.5px;margin-bottom:14px}
-.share .fmt{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-bottom:14px;background:var(--tile)}
-.share .fmt button{border:0;background:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted)}
-.share .fmt button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.share .prev.sq{aspect-ratio:1/1;width:200px}
 .sharebtns{display:flex;flex-wrap:wrap;gap:10px}
 .sharebtns .btn{gap:8px}
 .sharebtns svg{width:18px;height:18px;fill:currentColor}
@@ -820,45 +816,20 @@ function finishTest(){
   go('/result/'+card.slug);
 }
 
-/* ---------- share image (made in the browser, 1080×1920 story + 1080×1080 square) ---------- */
-function loadImg(src){ return new Promise((res,rej)=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=src; }); }
+/* ---------- share image (the result poster on a 1080×1920 story canvas) ---------- */
+function loadImg(src){ return new Promise((res,rej)=>{ const i=new Image(); i.crossOrigin='anonymous'; i.onload=()=>res(i); i.onerror=rej; i.src=src; }); }
 function wrapText(ctx, text, maxW){ const words=text.split(' '), lines=[]; let cur=''; for (const w of words){ const t=cur?cur+' '+w:w; if (ctx.measureText(t).width>maxW && cur){ lines.push(cur); cur=w; } else cur=t; } if (cur) lines.push(cur); return lines; }
 function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
-async function makeShareImage(c, firstName, fmt){
-  const W=1080, H= fmt==='square' ? 1080 : 1920;
+async function makeShareImage(c){
+  // The share picture IS the designed result poster (696×1274 webp), placed on a 1080×1920 story canvas and exported as PNG
+  // so Instagram, WhatsApp and TikTok all accept it. The margin takes the poster's own background colour.
+  const W=1080, H=1920;
   const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const ctx=cv.getContext('2d');
-  const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#F6F4FB'); g.addColorStop(1,'#EFE9FB'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
-  const img = await loadImg(front(c)).catch(()=>null);
-  const serif='700 italic 0px Georgia'; ctx.textBaseline='top';
-  const eyebrow=(x,y,t,align='left')=>{ ctx.fillStyle='#E2503F'; ctx.font='700 26px Inter, sans-serif'; ctx.textAlign=align; ctx.fillText(t.toUpperCase().split('').join(String.fromCharCode(8202)), x, y); };
-  const chips=(x,y,align='left',size=1)=>{ ctx.font=`600 ${26*size}px Inter, sans-serif`; let cx=x; const items=c.pillars.map(p=>({p,w:ctx.measureText(PILLARS[p].name).width+ (62*size)})); const total=items.reduce((s,i)=>s+i.w+12*size,-12*size); if (align==='center') cx=x-total/2; for (const it of items){ ctx.fillStyle='#FFFFFF'; rrect(ctx,cx,y,it.w,44*size,22*size); ctx.fill(); ctx.fillStyle=PHEX[it.p]; ctx.beginPath(); ctx.arc(cx+22*size,y+22*size,12*size,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#222222'; ctx.textAlign='left'; ctx.fillText(PILLARS[it.p].name, cx+42*size, y+8*size); cx+=it.w+12*size; } };
-  const code=(x,y,align='left')=>{ ctx.font='800 28px Inter, sans-serif'; const t='TYPE  '+c.code.split('').join(' '); const w=ctx.measureText(t).width+40; const bx= align==='center'? x-w/2 : x; ctx.fillStyle='#222222'; rrect(ctx,bx,y,w,52,12); ctx.fill(); ctx.fillStyle='#FFFFFF'; ctx.textAlign='left'; ctx.fillText(t,bx+20,y+12); };
-  if (fmt==='square'){
-    const cw=400, ch=cw*1052/639, cx=72, cy=(H-ch)/2;
-    ctx.save(); ctx.shadowColor='rgba(34,34,34,.35)'; ctx.shadowBlur=40; ctx.shadowOffsetY=20; rrect(ctx,cx,cy,cw,ch,26); ctx.fillStyle='#fff'; ctx.fill(); ctx.restore();
-    if (img){ ctx.save(); rrect(ctx,cx,cy,cw,ch,26); ctx.clip(); ctx.drawImage(img,cx,cy,cw,ch); ctx.restore(); }
-    const tx=cx+cw+56, tw=W-tx-64; let y=150;
-    eyebrow(tx,y, firstName?`${firstName} is`:'I am'); y+=50;
-    ctx.fillStyle='#222222'; ctx.font='700 72px Georgia, serif'; ctx.textAlign='left';
-    for (const line of wrapText(ctx, `${art(c)}${c.name}`, tw)){ ctx.fillText(line,tx,y); y+=78; }
-    y+=14; ctx.fillStyle='#4A4A58'; ctx.font='400 30px Inter, sans-serif';
-    for (const line of wrapText(ctx, c.subtitle, tw).slice(0,4)){ ctx.fillText(line,tx,y); y+=42; }
-    y+=22; code(tx,y); y+=76; chips(tx,y,'left',.9);
-    ctx.fillStyle='#75758A'; ctx.font='600 26px Inter, sans-serif'; ctx.textAlign='left'; ctx.fillText('Find out yours', tx, H-150);
-    ctx.fillStyle='#512ACC'; ctx.font='800 34px Inter, sans-serif'; ctx.fillText('hiredly.com/workpersonality', tx, H-112);
-  } else {
-    eyebrow(W/2,120, firstName?`${firstName}'s work personality`:'My work personality','center');
-    ctx.fillStyle='#222222'; ctx.font='700 84px Georgia, serif'; ctx.textAlign='center';
-    let y=176; for (const line of wrapText(ctx, `${art(c)}${c.name}`, W-140).slice(0,3)){ ctx.fillText(line,W/2,y); y+=92; }
-    const ch=Math.min(980, 1500-y-40), cw=ch*639/1052, cx=(W-cw)/2, cy=y+30;
-    ctx.save(); ctx.shadowColor='rgba(34,34,34,.35)'; ctx.shadowBlur=50; ctx.shadowOffsetY=24; rrect(ctx,cx,cy,cw,ch,30); ctx.fillStyle='#fff'; ctx.fill(); ctx.restore();
-    if (img){ ctx.save(); rrect(ctx,cx,cy,cw,ch,30); ctx.clip(); ctx.drawImage(img,cx,cy,cw,ch); ctx.restore(); }
-    y=cy+ch+54; code(W/2,y,'center'); y+=80; chips(W/2,y,'center',1);
-    y+=84; ctx.fillStyle='#4A4A58'; ctx.font='400 32px Inter, sans-serif'; ctx.textAlign='center';
-    for (const line of wrapText(ctx, c.subtitle, W-200).slice(0,3)){ ctx.fillText(line,W/2,y); y+=44; }
-    ctx.fillStyle='#75758A'; ctx.font='600 28px Inter, sans-serif'; ctx.fillText('Find out yours', W/2, H-170);
-    ctx.fillStyle='#512ACC'; ctx.font='800 40px Inter, sans-serif'; ctx.fillText('hiredly.com/workpersonality', W/2, H-128);
-  }
+  const img = await loadImg(`${ASSET}posters/${c.slug}.webp`);
+  const t=document.createElement('canvas'); t.width=t.height=1; const tc=t.getContext('2d'); tc.drawImage(img,0,0,1,1);
+  const px=tc.getImageData(0,0,1,1).data; ctx.fillStyle=`rgb(${px[0]},${px[1]},${px[2]})`; ctx.fillRect(0,0,W,H);
+  const ph=H-120, pw=ph*img.width/img.height, x=(W-pw)/2, y=60;
+  ctx.drawImage(img,x,y,pw,ph);
   return cv;
 }
 
@@ -926,9 +897,8 @@ function renderCard(c, isResult){
   <section class="rbody"><div class="wrap">
     <div>
       <div class="share" id="sharePanel">
-        <div class="prev" id="prev"></div>
-        <div><h2>${isResult?'Your share image is ready.':'Share this card'}</h2><p>${isResult?'Your card, your three pillars and your type, sized for Instagram and TikTok stories or the feed.':'A ready-made image of this card with its three pillars.'}</p>
-          <div class="fmt"><button class="on" data-fmt="story">Story 9:16</button><button data-fmt="square">Square 1:1</button></div>
+        <div class="prev" id="prev"><img src="${posterUrl}" alt="${esc(c.name)} poster"></div>
+        <div><h2>${isResult?'Your poster is ready to share.':'Share this card'}</h2><p>${isResult?'Your card, your three pillars, your hashtags and your work besties, all on one picture that fits an Instagram or TikTok story.':'The full poster for this card: its pillars, hashtags and work besties on one picture that fits a story.'}</p>
           <div class="sharebtns"><button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share</button></div>
           <p class="note">Instagram Story, WhatsApp, save the image, or copy a short message with the link.</p>
         </div></div>
@@ -960,7 +930,7 @@ function renderCard(c, isResult){
       <div class="panel"><h3>Work lucky charm</h3><div class="charm"><i>${CHARM[c.charm]||'✨'}</i>${esc(c.charm)}</div></div>
       <div class="panel"><h3>Work besties</h3><div class="minis">${c.besties.map(mini).join('')}</div></div>
       <div class="panel"><h3>“We just coexist”</h3><div class="minis" style="grid-template-columns:repeat(2,1fr);max-width:200px">${c.coexist.map(mini).join('')}</div></div>
-      <div class="panel"><h3>Poster</h3><img class="poster" loading="lazy" src="${posterUrl}" alt="${esc(c.name)} result poster" width="696" height="1274"><p class="muted" style="font-size:13px;margin-top:10px">Long-press (phone) or right-click (desktop) to save it.</p></div>
+      <div class="panel"><h3>Poster</h3><img class="poster" loading="lazy" src="${posterUrl}" alt="${esc(c.name)} result poster" width="696" height="1274"><p class="muted" style="font-size:13px;margin-top:10px">This is the picture the Share button sends. Long-press (phone) or right-click (desktop) to save it.</p></div>
     </aside>
   </div></section>` + footer();
   document.getElementById('flip').onclick = e => e.currentTarget.classList.toggle('flipped');
@@ -968,16 +938,15 @@ function renderCard(c, isResult){
   bindSecNav();
   getStats().then(s=>{ const el=document.getElementById('rarity'); if (el) el.innerHTML = rarityHTML(s, c.slug); }).catch(()=>{});
   {
-    let fmt='story', canvas=null, blob=null;
-    const render = async ()=>{ const prev=document.getElementById('prev'); prev.classList.toggle('sq', fmt==='square'); prev.innerHTML=''; canvas = await makeShareImage(c, firstName, fmt); blob = await new Promise(r=>canvas.toBlob(r,'image/png')); const im=document.createElement('img'); im.src=URL.createObjectURL(blob); im.alt='Your share image'; prev.appendChild(im); };
-    render().catch(()=>{ const prev=document.getElementById('prev'); prev.innerHTML=`<img src="${front(c)}" alt="">`; });
-    app.querySelectorAll('[data-fmt]').forEach(b=>b.onclick=()=>{ app.querySelectorAll('[data-fmt]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); fmt=b.dataset.fmt; render(); });
-    const file = () => blob ? new File([blob], `hiredly-work-personality-${c.slug}-${fmt}.png`, {type:'image/png'}) : null;
+    let canvas=null, blob=null;
+    const render = async ()=>{ canvas = await makeShareImage(c); blob = await new Promise(r=>canvas.toBlob(r,'image/png')); };
+    render().catch(()=>{ blob=null; });
+    const file = () => blob ? new File([blob], `hiredly-work-personality-${c.slug}.png`, {type:'image/png'}) : null;
     const canFiles = () => { const f=file(); return !!(navigator.share && navigator.canShare && f && navigator.canShare({files:[f]})); };
     const saveImage = () => {
-      if (!blob) return toast('Still drawing your image…');
+      if (!blob){ window.open(posterUrl,'_blank'); return; }
       if (HASH_MODE){ toast('In this preview, long-press or right-click the picture to save it.'); return; }
-      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`hiredly-work-personality-${c.slug}-${fmt}.png`; document.body.appendChild(a); a.click(); a.remove();
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`hiredly-work-personality-${c.slug}.png`; document.body.appendChild(a); a.click(); a.remove();
     };
     const copyLink = async ()=>{ try { await navigator.clipboard.writeText(shareMsg); toast('Message and link copied'); } catch(e){ toast(shareMsg); } };
     const closeSheet = ()=>{ const o=document.getElementById('sheet'); if (o) o.remove(); };
@@ -989,7 +958,7 @@ function renderCard(c, isResult){
         ? 'Opens your phone’s share menu with the picture. Pick Instagram, then Story.'
         : 'On a phone this opens the share menu with the picture. Here, save the image and post it from Instagram.';
       m.innerHTML=`<div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button>
-        <div class="sheet-prev"><img src="${blob?URL.createObjectURL(blob):front(c)}" alt="Share image"></div>
+        <div class="sheet-prev"><img src="${posterUrl}" alt="Your poster"></div>
         <div class="sheet-opts"><h3>Share ${isResult?'my result':'this card'}</h3>
           <button class="opt" id="o-ig"><span class="opt-ic" style="background:linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)">●</span><span><b>Instagram Story</b><small>${ig}</small></span></button>
           <a class="opt" id="o-wa" href="${wa}" target="_blank" rel="noopener"><span class="opt-ic" style="background:#25D366">●</span><span><b>WhatsApp</b><small>Sends the link with a short message.</small></span></a>
