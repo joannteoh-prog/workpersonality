@@ -419,6 +419,7 @@ footer a:hover{text-decoration:underline}
 
 /* team board */
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:16px 12px}
+@media (max-width:600px){ .tgrid{grid-template-columns:repeat(3,1fr);gap:12px 8px} .tm{font-size:12px} .tm span{font-size:11px} }
 .tm{display:grid;gap:6px;text-align:center;font-size:13px;text-decoration:none;color:inherit}
 .tm img{width:100%;aspect-ratio:639/1052;object-fit:cover;border-radius:10px;box-shadow:0 10px 22px -14px rgba(34,34,34,.5)}
 .tm b{font-weight:700}
