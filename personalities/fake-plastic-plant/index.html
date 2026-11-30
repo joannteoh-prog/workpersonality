@@ -253,7 +253,13 @@ footer a:hover{text-decoration:underline}
 /* share panel */
 .share{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-top:28px}
 @media (max-width:640px){ .share{grid-template-columns:1fr;padding:16px} .share .prev{margin:0 auto} }
-.share .prev{width:200px;aspect-ratio:696/1274;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.share .prev{width:200px;aspect-ratio:696/1274;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative;border:0;padding:0;cursor:zoom-in;display:block}
+.share .prev .zoom{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:rgba(20,16,40,.72);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;pointer-events:none}
+.big{position:fixed;inset:0;background:rgba(20,16,40,.86);z-index:70;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;padding:16px;gap:12px}
+.big img{max-height:calc(100vh - 110px);max-width:min(96vw,720px);width:auto;height:auto;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.big .big-bar{display:flex;gap:10px;padding-bottom:max(0px,env(safe-area-inset-bottom,0px))}
+.big .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.big .sheet-x{top:14px;right:14px;background:#fff}
 .share .prev img{width:100%;height:100%;object-fit:cover;display:block}
 .share h2{font-size:22px;margin-bottom:6px}
 .share p{color:var(--ink-2);font-size:14.5px;margin-bottom:14px}
@@ -898,11 +904,8 @@ function renderCard(c, isResult){
   <section class="rbody"><div class="wrap">
     <div>
       <div class="share" id="sharePanel">
-        <div class="prev" id="prev"><img src="${posterUrl}" alt="${esc(c.name)} poster"></div>
-        <div><h2>${isResult?'Your poster is ready to share.':'Share this card'}</h2><p>${isResult?'Your card, your three pillars, your hashtags and your work besties, all on one picture that fits an Instagram or TikTok story.':'The full poster for this card: its pillars, hashtags and work besties on one picture that fits a story.'}</p>
-          <div class="sharebtns"><button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share</button></div>
-          <p class="note">Instagram Story, WhatsApp, save the image, or copy a short message with the link.</p>
-        </div></div>
+        <button class="prev" id="prev" type="button" aria-label="Open the poster full size"><img src="${posterUrl}" alt="${esc(c.name)} poster"><span class="zoom">Tap to read</span></button>
+        <div><h2>${isResult?'Your poster':'The poster'}</h2><p>${isResult?'Your card, your three pillars, your hashtags and your work besties on one picture. Tap it to read it full size. The Share button above sends this poster with a short message and your link.':'This card, its three pillars, hashtags and work besties on one picture. Tap it to read it full size. The Share button above sends this poster with a short message and the link.'}</p></div></div>
       ${secNav([['overview','Overview'],['pillars','Your pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
 
       <section class="sec" id="s-overview"><p class="roast">${esc(c.roast)}</p><p class="roast">${esc(c.roast2)}</p>
@@ -931,7 +934,6 @@ function renderCard(c, isResult){
       <div class="panel"><h3>Work lucky charm</h3><div class="charm"><i>${CHARM[c.charm]||'✨'}</i>${esc(c.charm)}</div></div>
       <div class="panel"><h3>Work besties</h3><div class="minis">${c.besties.map(mini).join('')}</div></div>
       <div class="panel"><h3>“We just coexist”</h3><div class="minis" style="grid-template-columns:repeat(2,1fr);max-width:200px">${c.coexist.map(mini).join('')}</div></div>
-      <div class="panel"><h3>Poster</h3><img class="poster" loading="lazy" src="${posterUrl}" alt="${esc(c.name)} result poster" width="696" height="1274"><p class="muted" style="font-size:13px;margin-top:10px">This is the picture the Share button sends. Long-press (phone) or right-click (desktop) to save it.</p></div>
     </aside>
   </div></section>` + footer();
   document.getElementById('flip').onclick = e => e.currentTarget.classList.toggle('flipped');
@@ -979,8 +981,17 @@ function renderCard(c, isResult){
       const mo=document.getElementById('o-more'); if (mo) mo.onclick = async ()=>{ const f=file(); try { if (canFiles()) await navigator.share({files:[f], title:`${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${art(c)}${c.name}`, text:shareMsg}); closeSheet(); } catch(e){} };
     };
     const share = showSheet;
-    document.getElementById('shareImg').onclick = share;
     document.getElementById('shareTop').onclick = share;
+    const closeBig = ()=>{ const b=document.getElementById('big'); if (b) b.remove(); };
+    document.getElementById('prev').onclick = ()=>{
+      closeBig();
+      const b=document.createElement('div'); b.id='big'; b.className='big';
+      b.innerHTML=`<button class="sheet-x" aria-label="Close">×</button><img src="${posterUrl}" alt="${esc(c.name)} poster, full size"><div class="big-bar"><button class="btn btn-ink" id="bigShare">Share ${isResult?'my result':'this card'}</button><button class="btn btn-ghost" id="bigClose">Close</button></div>`;
+      document.body.appendChild(b);
+      b.querySelector('.sheet-x').onclick=closeBig; b.querySelector('#bigClose').onclick=closeBig; b.onclick=e=>{ if (e.target===b) closeBig(); };
+      b.querySelector('#bigShare').onclick=()=>{ closeBig(); share(); };
+      document.addEventListener('keydown', function esc(e){ if (e.key==='Escape'){ closeBig(); document.removeEventListener('keydown',esc); } });
+    };
   }
   toTop();
 }
