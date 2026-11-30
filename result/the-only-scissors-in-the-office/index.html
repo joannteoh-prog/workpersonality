@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Always needed, always helping, and irreplaceable in the workplace. Find out yours.">
+<link rel="canonical" href="https://joannteoh-prog.github.io/workpersonality/result/the-only-scissors-in-the-office">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiredly">
+<meta property="og:title" content="I am The Only Scissors In the Office · Hiredly Work Personality Test">
+<meta property="og:description" content="Always needed, always helping, and irreplaceable in the workplace. Find out yours.">
+<meta property="og:image" content="https://joannteoh-prog.github.io/workpersonality/assets/posters/the-only-scissors-in-the-office.webp">
+<meta property="og:url" content="https://joannteoh-prog.github.io/workpersonality/result/the-only-scissors-in-the-office">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://joannteoh-prog.github.io/workpersonality/assets/brand/hiredly-logo.png">
+<title>I am The Only Scissors In the Office · Hiredly Work Personality Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: multi-page site (home · test · personalities · pillars · result · compare · team) under hiredly.com/workpersonality.
+   Mobile-first: most people take this on a phone. House style: Georgia headings + Inter body, purple only for brand + primary CTA,
+   coral / green / pillar colours used with purpose, pastel tints, dark-ink secondary buttons. */
+:root{
+  --purple:#512ACC; --purple-ink:#3E1FA3; --coral:#FF6F61; --coral-ink:#E2503F; --green:#66BF83; --green-ink:#2F8F50;
+  --ink:#222222; --ink-2:#4A4A58; --muted:#75758A; --line:#E6E6EA; --ground:#F6F4FB; --paper:#FFFFFF; --tile:#F6F6F8;
+  --lav:#F3F0FC; --peach:#FFF1EF; --mint:#EAF7EE; --sky:#EEF3FC;
+  --shadow:0 20px 40px -24px rgba(34,34,34,.35); --radius:16px;
+  --font-head:Georgia,"Iowan Old Style","Times New Roman",serif; --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --p-prestige:#5B47C9; --p-entrepreneurism:#222222; --p-altruism:#2FB673; --p-progressive-culture:#3D52C4; --p-career-growth:#8A3FC4; --p-social-connection:#F05A45; --p-wealth:#6B6B6B;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --ink:#F2F0F7; --ink-2:#CBC8D8; --muted:#9A97AD; --line:#2E2B3C; --ground:#15131F; --paper:#1D1A2B; --tile:#242032; --lav:#262040; --peach:#3A2622; --mint:#1E3328; --sky:#1F2740; --p-entrepreneurism:#C9C4DA; --shadow:0 20px 40px -24px rgba(0,0,0,.8); color-scheme:dark } }
+:root[data-theme="dark"]{ --ink:#F2F0F7; --ink-2:#CBC8D8; --muted:#9A97AD; --line:#2E2B3C; --ground:#15131F; --paper:#1D1A2B; --tile:#242032; --lav:#262040; --peach:#3A2622; --mint:#1E3328; --sky:#1F2740; --p-entrepreneurism:#C9C4DA; --shadow:0 20px 40px -24px rgba(0,0,0,.8); color-scheme:dark }
+
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;font-family:var(--font-head);font-weight:700;line-height:1.1;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.narrow{max-width:820px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink)}
+.lead{font-size:18px;color:var(--ink-2);max-width:62ch;line-height:1.6}
+@media (max-width:640px){ .lead{font-size:16px} }
+.muted{color:var(--muted)}
+.tabnum{font-variant-numeric:tabular-nums}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;border:0;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--purple);color:#fff;box-shadow:0 14px 28px -16px rgba(81,42,204,.7)}
+.btn-primary:hover{background:var(--purple-ink)}
+.btn-ink{background:var(--ink);color:var(--ground)}
+.btn-ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.btn-sm{padding:10px 16px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+@media (max-width:480px){ .btn{padding:13px 18px;font-size:15px} }
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--font-head);font-weight:700;font-size:18px;letter-spacing:-.01em}
+.brand .mark{width:30px;height:30px;border-radius:9px;background:var(--purple);display:grid;place-items:center;color:#fff;font-family:var(--font-body);font-weight:800;font-size:14px}
+.brand small{font-family:var(--font-body);font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;line-height:1}
+.nav-links{margin-left:auto;display:flex;gap:2px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:500;font-size:14px;padding:8px 12px;border-radius:999px;color:var(--ink-2)}
+.nav-links a:hover,.nav-links a.on{background:var(--tile);color:var(--ink)}
+.nav-links a.cta{background:var(--purple);color:#fff;font-weight:600;margin-left:6px}
+.nav-links a.cta:hover{background:var(--purple-ink)}
+@media (max-width:820px){ .nav-links a:not(.cta){display:none} .brand small{display:none} .brand{font-size:16px} }
+
+/* generic sections */
+.band{padding-block:72px}
+.band.tight{padding-block:48px}
+@media (max-width:640px){ .band{padding-block:44px} }
+.band.paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.head{display:grid;gap:10px;margin-bottom:32px;max-width:720px}
+.head h2{font-size:clamp(26px,4vw,40px)}
+
+/* hero */
+.hero{padding-block:48px 36px;background:var(--paper);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media (max-width:880px){ .hero{padding-block:28px 32px} .hero .wrap{grid-template-columns:1fr;gap:12px} .fan{order:-1;height:250px;margin:0 auto} .fan img{width:120px} }
+.hero h1{font-size:clamp(34px,5.6vw,66px);line-height:1.02}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--coral-ink)}
+.hero .actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .fine{margin-top:14px;font-size:13px;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.fact b{display:block;font-family:var(--font-head);font-size:26px;line-height:1;color:var(--ink)}
+.fact span{font-size:13px;color:var(--muted)}
+.fan{position:relative;height:420px;width:min(100%,460px);justify-self:center}
+.fan img{position:absolute;left:50%;bottom:0;width:190px;aspect-ratio:639/1052;object-fit:cover;border-radius:14px;box-shadow:var(--shadow);transform-origin:50% 100%;transition:transform .3s}
+.fan img:nth-child(1){transform:translateX(-50%) rotate(-22deg) translateX(-70px)}
+.fan img:nth-child(2){transform:translateX(-50%) rotate(-11deg) translateX(-30px) translateY(-14px)}
+.fan img:nth-child(3){transform:translateX(-50%) translateY(-24px);z-index:2}
+.fan img:nth-child(4){transform:translateX(-50%) rotate(11deg) translateX(30px) translateY(-14px)}
+.fan img:nth-child(5){transform:translateX(-50%) rotate(22deg) translateX(70px)}
+@media (max-width:880px){ .fan img:nth-child(1){transform:translateX(-50%) rotate(-22deg) translateX(-45px)} .fan img:nth-child(2){transform:translateX(-50%) rotate(-11deg) translateX(-20px) translateY(-10px)} .fan img:nth-child(4){transform:translateX(-50%) rotate(11deg) translateX(20px) translateY(-10px)} .fan img:nth-child(5){transform:translateX(-50%) rotate(22deg) translateX(45px)} }
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:860px){ .steps{grid-template-columns:1fr} }
+.stepc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-rows:200px 1fr}
+.stepc .art{position:relative;overflow:hidden}
+.stepc .art img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.stepc .art.tint{display:grid;place-items:center}
+.stepc .art .cardmini{width:110px;aspect-ratio:639/1052;object-fit:cover;border-radius:10px;box-shadow:var(--shadow);height:auto}
+.stepc .art .cardmini.two{position:absolute;transform:rotate(-12deg) translateX(-70px)}
+.stepc .art .cardmini.three{position:absolute;transform:rotate(12deg) translateX(70px)}
+.stepc .art .cardmini.one{position:absolute;z-index:1;transform:translateY(8px)}
+.stepc .art .phone{width:150px;border-radius:14px;box-shadow:var(--shadow);height:auto}
+.stepc .body{padding:20px 22px 24px;display:grid;gap:8px;align-content:start}
+.stepc .n{font-family:var(--font-head);font-size:13px;font-weight:700;letter-spacing:.1em}
+.stepc h3{font-size:20px}
+.stepc p{color:var(--ink-2);font-size:15px}
+.t-coral{background:var(--peach)}.t-green{background:var(--mint)}.t-lav{background:var(--lav)}
+.c-purple{color:var(--purple)}.c-coral{color:var(--coral-ink)}.c-green{color:var(--green-ink)}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:380px 1fr;gap:40px;align-items:center}
+@media (max-width:900px){ .pillars{grid-template-columns:1fr} .wheel{max-width:300px;margin:0 auto} }
+.wheel{width:100%}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){ .plist{grid-template-columns:1fr} }
+.pcard{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;text-decoration:none;transition:transform .15s,border-color .15s}
+.pcard:hover{transform:translateY(-2px);border-color:var(--ink)}
+.pcard b{display:block;font-size:15px}
+.pcard span{font-size:13px;color:var(--muted);line-height:1.4}
+.pico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#fff;flex:none}
+.pico svg{width:24px;height:24px;fill:#fff;display:block}
+.pico svg path{fill:#fff}
+.pico.sm{width:24px;height:24px;border-radius:7px}
+.pico.sm svg{width:15px;height:15px}
+
+/* card grid */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:14px;font-weight:500;color:var(--ink-2)}
+.chip .dot{width:10px;height:10px;border-radius:50%}
+.chip.on{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 14px}
+@media (max-width:480px){ .grid{grid-template-columns:repeat(2,1fr);gap:18px 12px} }
+.tile{background:none;border:0;padding:0;text-align:left;display:grid;gap:9px;color:inherit;text-decoration:none}
+.tile img{width:100%;aspect-ratio:639/1052;object-fit:cover;border-radius:12px;box-shadow:0 12px 26px -16px rgba(34,34,34,.5);transition:transform .2s}
+.tile:hover img{transform:translateY(-5px) rotate(-1.2deg)}
+.tile b{font-size:14.5px;line-height:1.3;font-family:var(--font-head);font-weight:700}
+.tile span{font-size:12.5px;color:var(--muted);line-height:1.35;font-style:italic}
+.tile .meta{display:flex;align-items:center;gap:8px;font-style:normal}
+.tile .code{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:.12em;color:var(--ink-2)}
+.tile .dots{display:flex;gap:4px}
+.tile .dots i{width:8px;height:8px;border-radius:50%;display:block}
+
+/* FAQ */
+.faq{display:grid;gap:10px;max-width:780px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 0 16px;color:var(--ink-2);font-size:15px;max-width:65ch}
+
+/* CTA bands */
+.cta-band{background:var(--ink);color:var(--ground);border-radius:24px;padding:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+@media (max-width:760px){ .cta-band{grid-template-columns:1fr;padding:28px} }
+.cta-band h2{font-size:clamp(26px,3.6vw,38px);color:#fff}
+.cta-band p{color:rgba(255,255,255,.72);margin-top:8px;max-width:50ch}
+.cta-band .btn-primary{box-shadow:none}
+.emp{background:var(--mint);border-radius:18px;padding:22px 26px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:18px}
+@media (max-width:640px){ .emp{grid-template-columns:1fr} }
+.emp b{font-family:var(--font-head);font-size:19px;display:block;margin-bottom:4px}
+.emp span{color:var(--ink-2);font-size:14.5px}
+
+/* footer */
+footer{padding-block:40px 60px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}
+@media (max-width:760px){ footer .wrap{grid-template-columns:1fr} }
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;align-content:start}
+footer a{color:var(--ink-2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* ---------- test ---------- */
+.test{min-height:72vh;padding-block:20px 64px}
+.progress{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.progress .bar{flex:1;height:8px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:var(--purple);width:0;transition:width .35s ease}
+.progress .num{font-size:13px;font-weight:600;color:var(--muted);min-width:5ch;text-align:right}
+.q{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:start}
+@media (max-width:820px){ .q{grid-template-columns:1fr;gap:18px} .q-art{max-width:100%} .q-art img{aspect-ratio:16/10;object-position:50% 45%} }
+.q-art img{width:100%;border-radius:20px;box-shadow:var(--shadow);aspect-ratio:9/16;object-fit:cover}
+.meta{font-size:12px;font-weight:700;color:var(--coral-ink);letter-spacing:.12em;text-transform:uppercase}
+.q h2{font-size:clamp(26px,4vw,42px);margin:8px 0 12px}
+.story{display:grid;gap:10px;color:var(--ink-2);font-size:16px;line-height:1.6;margin-bottom:20px;max-width:58ch}
+.story b{color:var(--ink);font-weight:600}
+.story .ask{color:var(--ink);font-weight:600;font-family:var(--font-head);font-size:18px}
+.choices{display:grid;gap:12px}
+.choice{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;text-align:left;padding:16px 18px;border-radius:16px;background:var(--paper);border:2px solid var(--line);transition:border-color .15s,transform .15s,background .15s}
+.choice:hover{border-color:var(--ink);transform:translateX(3px)}
+.choice.picked{border-color:var(--purple);background:var(--lav)}
+.choice .em{font-size:28px;width:44px;text-align:center}
+.choice b{display:block;font-size:17px}
+.choice span{color:var(--ink-2);font-size:14.5px}
+.choice kbd{font:600 11px/1 var(--font-body);color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:5px 7px}
+@media (max-width:640px){ .choice kbd{display:none} }
+.test-foot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;gap:10px}
+.linkish{background:none;border:0;color:var(--muted);text-decoration:underline;padding:6px 2px;font-size:14px}
+.intro{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:1fr 230px;gap:28px;align-items:center}
+@media (max-width:720px){ .intro{grid-template-columns:1fr;padding:20px} .intro img{max-width:100%;aspect-ratio:16/9;object-fit:cover;order:-1} }
+.intro img{border-radius:16px;box-shadow:var(--shadow)}
+.intro h2{font-size:clamp(24px,3.6vw,36px);margin:8px 0 12px}
+.form{display:grid;gap:14px;max-width:520px}
+.field{display:grid;gap:6px}
+.field label{font-size:13px;font-weight:600;color:var(--ink-2)}
+.field input{font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+.field input:focus{border-color:var(--purple);outline:none}
+.field .err{font-size:13px;color:var(--coral-ink)}
+.consent{font-size:13px;color:var(--muted);line-height:1.5}
+.reveal{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
+@media (max-width:760px){ .reveal{grid-template-columns:1fr} .reveal .teaser{display:none} }
+.teaser{width:220px;aspect-ratio:639/1052;border-radius:16px;background:linear-gradient(160deg,var(--lav),var(--peach));border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}
+.teaser img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(14px) saturate(1.1);opacity:.75;transform:scale(1.1)}
+.teaser span{position:relative;font-family:var(--font-head);font-size:64px;color:var(--ink)}
+.resume{background:var(--lav);border-radius:14px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px;font-size:14.5px}
+.teamnote{background:var(--mint);border-radius:14px;padding:12px 16px;font-size:14px;margin-bottom:18px}
+
+/* ---------- result / personality ---------- */
+.rhero{background:var(--paper);border-bottom:1px solid var(--line);padding-block:40px 48px}
+.rhero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:center}
+@media (max-width:840px){ .rhero{padding-block:24px 36px} .rhero .wrap{grid-template-columns:1fr;gap:26px} .flip{margin:0 auto;order:-1;width:min(220px,62vw)} }
+.rhero h1{font-size:clamp(32px,5vw,60px);margin:10px 0 12px}
+.rhero .sub{font-size:18px;color:var(--ink-2);max-width:46ch}
+.rhero .tagline{margin-top:12px;font-style:italic;color:var(--muted)}
+.rhero .actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border-radius:999px;background:var(--tile);border:1px solid var(--line);font-size:13.5px;font-weight:600;text-decoration:none}
+.typecode{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:10px;background:var(--ink);color:var(--ground);font-weight:800;letter-spacing:.18em;font-size:14px}
+.typecode small{font-weight:600;letter-spacing:.08em;font-size:10px;opacity:.7}
+.flip{width:min(300px,78vw);aspect-ratio:639/1052;perspective:1400px;cursor:pointer;background:none;border:0;padding:0;position:relative}
+.flip .inner{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:18px;backface-visibility:hidden;box-shadow:var(--shadow)}
+.flip img.back{transform:rotateY(180deg)}
+.flip .hint{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);font-size:12px;color:var(--muted);white-space:nowrap}
+.rarity{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 14px 8px 10px;border-radius:999px;background:var(--lav);font-size:13.5px;font-weight:500;color:var(--ink-2)}
+.rarity b{color:var(--ink)}
+.rarity .lvl{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:var(--paper);color:var(--purple-ink)}
+.rarity .lvl.rare{background:var(--coral);color:#fff}
+
+/* share panel */
+.share{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-top:28px}
+@media (max-width:640px){ .share{grid-template-columns:1fr;padding:16px} .share .prev{margin:0 auto} }
+.share .prev{width:200px;aspect-ratio:9/16;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.share .prev img,.share .prev canvas{width:100%;height:100%;object-fit:cover;display:block}
+.share h2{font-size:22px;margin-bottom:6px}
+.share p{color:var(--ink-2);font-size:14.5px;margin-bottom:14px}
+.share .fmt{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-bottom:14px;background:var(--tile)}
+.share .fmt button{border:0;background:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted)}
+.share .fmt button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.share .prev.sq{aspect-ratio:1/1;width:200px}
+.sharebtns{display:flex;flex-wrap:wrap;gap:10px}
+.sharebtns .btn{gap:8px}
+.sharebtns svg{width:18px;height:18px;fill:currentColor}
+.share .note{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+
+.rbody{padding-block:40px}
+.rbody .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:start}
+@media (max-width:900px){ .rbody .wrap{grid-template-columns:1fr;gap:28px} }
+.roast{font-size:18px;line-height:1.55}
+.roast + .roast{margin-top:14px;color:var(--ink-2)}
+.block{margin-top:40px}
+.block h2{font-size:26px;margin-bottom:6px}
+.block .intro-line{color:var(--muted);margin-bottom:14px;font-size:15px}
+.pblock{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.pblock h3{font-size:18px;margin-bottom:6px}
+.pblock p{color:var(--ink-2);font-size:15.5px}
+.pblock .why{margin-top:10px;padding:10px 14px;background:var(--lav);border-radius:10px;font-size:13.5px;color:var(--ink-2)}
+.pblock .why b{color:var(--ink)}
+.pblock a{font-size:13.5px;font-weight:600;color:var(--purple);text-decoration:none;display:inline-block;margin-top:8px}
+.pstrip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:4px}
+.pstrip div{height:10px;border-radius:999px;background:var(--line)}
+.pstrip div.on{height:14px;margin-top:-2px}
+.pstrip-labels{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-size:10px;color:var(--muted);margin-top:6px;text-align:center;line-height:1.2}
+.side{display:grid;gap:18px;position:sticky;top:88px}
+@media (max-width:900px){ .side{position:static} }
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.panel h3{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:6px 12px;border-radius:999px;background:var(--lav);color:var(--purple-ink);font-weight:600;font-size:13.5px}
+.charm{display:flex;align-items:center;gap:12px;font-weight:600}
+.charm i{font-style:normal;font-size:26px}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini{background:none;border:0;padding:0;display:grid;gap:6px;text-align:center;font-size:12px;line-height:1.25;color:var(--ink-2);text-decoration:none}
+.mini img{width:100%;aspect-ratio:639/1052;object-fit:cover;border-radius:8px}
+.poster{border-radius:14px;box-shadow:var(--shadow)}
+.share-row{display:flex;flex-wrap:wrap;gap:10px}
+.next{background:var(--lav);border-radius:var(--radius);padding:28px;margin-top:40px;display:grid;gap:12px;justify-items:start}
+@media (max-width:640px){ .next{padding:20px} }
+.next h2{font-size:24px}
+.cmp-pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cmp-pick select,.tf{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%}
+
+/* long-form sections */
+.secnav{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin-top:28px;background:var(--ground);border-bottom:1px solid var(--line);scrollbar-width:none}
+.secnav::-webkit-scrollbar{display:none}
+.secnav button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--ink-2)}
+.secnav button:hover{border-color:var(--ink);color:var(--ink)}
+.sec{margin-top:44px;scroll-margin-top:120px}
+.sec h2{font-size:26px;margin-bottom:8px}
+.sec .lede{font-size:17px;color:var(--ink);background:var(--lav);border-radius:14px;padding:16px 18px;line-height:1.55;margin-top:22px}
+.pil{border-top:4px solid var(--pc);background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--pc);border-radius:16px;padding:24px;margin-top:18px;display:grid;gap:10px}
+.pil-h{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;margin-bottom:6px}
+.pil h3{font-size:24px}
+.pil .tag{font-style:italic;color:var(--ink-2);font-family:var(--font-head);font-size:17px;margin-top:2px}
+.pil p{color:var(--ink-2);font-size:15.5px;line-height:1.65}
+.pil h4{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pc);margin-top:10px}
+.pil .why{background:var(--lav);border-radius:10px;padding:10px 14px;font-size:13.5px}
+.pil .why b{color:var(--ink)}
+.pil .more{font-size:13.5px;font-weight:600;color:var(--purple);text-decoration:none;margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:700px){ .cols{grid-template-columns:1fr} }
+.col{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.col h3,.sub{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.sub{margin-top:22px}
+.dl{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:14.5px;color:var(--ink-2)}
+.dl li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.dl .d{width:10px;height:10px;border-radius:50%;margin-top:6px}
+.rolerows{display:grid}
+.rolerow{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.rolerow b{display:block;margin-bottom:8px;font-size:15px}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.role{padding:7px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13.5px;font-weight:500}
+.phero .ptag{font-family:var(--font-head);font-style:italic;font-size:20px;color:#fff;margin-top:10px}
+/* share fallback sheet */
+.sheet{position:fixed;inset:0;background:rgba(20,16,40,.6);z-index:60;display:grid;place-items:center;padding:16px}
+.sheet-card{background:var(--paper);border-radius:20px;max-width:720px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:20px;padding:20px;position:relative}
+@media (max-width:640px){ .sheet-card{grid-template-columns:1fr} .sheet-card img{max-height:52vh;width:auto;margin:0 auto} }
+.sheet-card img{width:100%;border-radius:12px;box-shadow:var(--shadow)}
+.sheet-txt{display:grid;gap:10px;align-content:center;font-size:14.5px;color:var(--ink-2)}
+.sheet-txt b{font-family:var(--font-head);font-size:22px;color:var(--ink)}
+.sheet-x{position:absolute;top:10px;right:12px;border:0;background:var(--tile);width:34px;height:34px;border-radius:50%;font-size:20px;line-height:1}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--ground);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:50;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+
+/* pillar page */
+.phero{padding-block:48px;color:#fff}
+.phero .wrap{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.phero h1{font-size:clamp(30px,5vw,56px)}
+.phero p{max-width:60ch;color:rgba(255,255,255,.85);margin-top:10px;font-size:17px}
+.phero .pico{width:64px;height:64px;border-radius:18px;background:rgba(255,255,255,.18)}
+.phero .pico svg{width:34px;height:34px}
+.phero a.back{color:#fff;font-size:14px;text-decoration:none;opacity:.85}
+
+/* compare page */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center;max-width:860px;margin:0 auto}
+@media (max-width:700px){ .vs{grid-template-columns:1fr 1fr;gap:12px} .vs .mid{display:none} }
+.vs .side-card{display:grid;gap:10px;justify-items:center;text-align:center}
+.vs .side-card img{width:min(240px,100%);aspect-ratio:639/1052;object-fit:cover;border-radius:16px;box-shadow:var(--shadow)}
+.vs .side-card b{font-family:var(--font-head);font-size:18px}
+.vs .mid{font-family:var(--font-head);font-size:34px;color:var(--muted)}
+.verdict{max-width:760px;margin:36px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;display:grid;gap:14px}
+@media (max-width:640px){ .verdict{padding:20px} }
+.verdict h2{font-size:26px}
+.verdict .row{display:flex;flex-wrap:wrap;gap:8px}
+.score-dots{display:flex;gap:8px;align-items:center;font-weight:700}
+.score-dots i{width:16px;height:16px;border-radius:50%;background:var(--line);display:block}
+.score-dots i.on{background:var(--green)}
+
+/* team board */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:16px 12px}
+.tm{display:grid;gap:6px;text-align:center;font-size:13px;text-decoration:none;color:inherit}
+.tm img{width:100%;aspect-ratio:639/1052;object-fit:cover;border-radius:10px;box-shadow:0 10px 22px -14px rgba(34,34,34,.5)}
+.tm b{font-weight:700}
+.tm span{color:var(--muted);font-size:12px;line-height:1.3}
+.tm.empty{border:2px dashed var(--line);border-radius:10px;aspect-ratio:639/1052;display:grid;place-items:center;color:var(--muted);font-size:12px;padding:10px}
+.tbars{display:grid;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.tbar{display:grid;grid-template-columns:150px 1fr 60px;gap:14px;align-items:center;font-size:14px}
+@media (max-width:560px){ .tbar{grid-template-columns:110px 1fr 56px} }
+.tbar .lab{display:flex;align-items:center;gap:8px;font-weight:600}
+.tbar .track{height:12px;background:var(--tile);border-radius:999px;overflow:hidden}
+.tbar .track i{display:block;height:100%;border-radius:999px}
+.tbar .n{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.tsum{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+@media (max-width:760px){ .tsum{grid-template-columns:1fr} }
+.invite{background:var(--lav);border-radius:14px;padding:16px 18px;display:grid;gap:10px}
+.invite code{font:600 13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--paper);padding:10px 12px;border-radius:10px;word-break:break-all;display:block}
+.sample{display:inline-block;background:var(--peach);color:var(--coral-ink);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:6px;margin-left:8px;vertical-align:middle}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const DATA = {"questions": [{"n": 1, "title": "The MRT Station", "image": "https://images.typeform.com/images/8favmZge5QnY", "choices": [{"emoji": "🏙️", "title": "VIP Shuttle", "quote": "I want to arrive in style."}, {"emoji": "⚡", "title": "Express Shuttle", "quote": "Risk it lah—the faster the better."}], "story": ["Wah, today so lucky—two brand new trains just waiting for you.", "One is a <b>VIP shuttle<\/b>—super atas, first-class vibes, guaranteed smooth ride. The other? <b>Express shuttle<\/b>—cepat gila, but a bit risky ’cause you're not sure where exactly it ends.", "Which one you hopping on?"]}, {"n": 2, "title": "The Nasi Lemak Stall", "image": "https://images.typeform.com/images/6CjY5G6dWE7P", "choices": [{"emoji": "👑", "title": "Nasi Lemak Premium", "quote": "I want the best things in life, okay?"}, {"emoji": "💰", "title": "Nasi Lemak Biasa", "quote": "Saving money is more important."}], "story": ["Breakfast time!", "Your usual nasi lemak aunty says got special edition today—<b>Nasi Lemak Premium<\/b>. Atas ingredients, fancy packaging—wah, macam designer bag. But of course, premium price also.", "Meanwhile, <b>Nasi Lemak Biasa<\/b> still doing its job — sedap, reliable, and most importantly - you will save a lot of money.", "Which one you tapau?"]}, {"n": 3, "title": "The Teh Tarik Office Tower", "image": "https://images.typeform.com/images/tdz449uGU8Ms", "choices": [{"emoji": "🌌", "title": "Work Desk", "quote": "Hustle now to get promoted later."}, {"emoji": "☕", "title": "Lounge", "quote": "My colleagues are my friends lah."}], "story": ["You step into the office—now got two choices.", "<b>Your Work Desk: <\/b>Time to grind and prep for your big meeting. If all goes well, maybe can naik pangkat soon.", "<b>The Lounge: <\/b>Your besties all lepak there, makan breakfast, gossiping about office drama. Join them or FOMO later.", "Where you going?"]}, {"n": 4, "title": "The Char Kway Teow Stall", "image": "https://images.typeform.com/images/PCb9axu3fj4p", "choices": [{"emoji": "💰", "title": "Super Discount", "quote": "Times are tough, gotta save where I can."}, {"emoji": "❤️", "title": "Donation Meal", "quote": "Good food and a good cause? Why not!"}], "story": ["Lunchtime, and your go-to CKT uncle has a deal for you.", "<b>Super Discounted Prawn Special<\/b> – Your fave dish, half price. Wah, like miracle, never see this before.", "<b>Flood Victims Donation Meal <\/b>– Double the price, but the extra $$ helps flood victims. Can makan and do charity at the same time.", "Which one you choose?"]}, {"n": 5, "title": "The Career Ladder Challenge", "image": "https://images.typeform.com/images/qbHg4aQZqTUc", "choices": [{"emoji": "🎖️", "title": "New, Growing Division", "quote": "I'm here to grow."}, {"emoji": "🏆", "title": "Established, Prestigious Division", "quote": "I want to be known as the best."}], "story": ["Your performance appraisal is here, and your manager offers you two career-changing choices:", "<b>New, Growing Division<\/b> – This division has no leader yet, so if you hustle, can naik pangkat fast.", "<b>Established, Prestigious Division<\/b> – If you work in this well-known division, you will be recognised as one of the best.", "Which path you taking?"]}, {"n": 6, "title": "The Golden Triangle Crossroads", "image": "https://images.typeform.com/images/p6yDPbWrre8Z", "choices": [{"emoji": "🏢", "title": "Stay in Office", "quote": "Grinding now so I can level up later."}, {"emoji": "🌆", "title": "Work Remotely", "quote": "I value flexible work culture."}], "story": ["Your friends are hanging out tonight, and you plan to join them but KL traffic is no joke. You have two choices to avoid the jam:", "<b>Stay in Office Longer <\/b>– Get extra work done, and maybe impress the boss a bit.", "Leave early, and <b>Work Remotely<\/b>—Flexible work culture is the future.", "Which move makes sense?"]}, {"n": 7, "title": "The Pasar Malam of Dreams", "image": "https://images.typeform.com/images/5Yiisp6xv2xA", "choices": [{"emoji": "🤣", "title": "Meme Mug", "quote": "Making my friends smile is worth it!"}, {"emoji": "💡", "title": "Idea Notepad", "quote": "I love being creative!"}], "story": ["Walking through the bustling pasar malam, you spot two gems, but your wallet says can only pick one.", "<b>Meme Mug <\/b>– Super funny, confirm your friends will love it. Can already imagine their reaction.", "<b>Idea Notepad <\/b>– Aesthetic, versatile, and perfect for sketching, journaling, and mapping out your creative ideas.", "Which one goes in your shopping bag?"]}, {"n": 8, "title": "The Rainforest Sanctuary", "image": "https://images.typeform.com/images/G269yVtEfZZe", "choices": [{"emoji": "🌿", "title": "Help the Animals", "quote": "Giving back makes life more meaningful."}, {"emoji": "🏙️", "title": "Work Remotely", "quote": "I value flexibility at work."}], "story": ["Your friends invite you to chill in nature, but how you spend your time is up to you.", "<b>Help the Animals <\/b>– Get hands-on, do some good, and leave knowing you made a difference.", "<b>Work Remotely at Glasshouse Ca<\/b>fé – Sip coffee, and soak in the aesthetic vibes. You like flexible work cultures.", "How do you want to spend the day?"]}], "cards": [{"slug": "jacket-nampak-pro", "name": "Jacket Nampak Pro", "article": "a", "tagline": "Wear this, look like boss. Easy peasy.", "roast": "You are instant credibility. Throw you on, and suddenly, even an intern looks like top management. You fake professionalism so well, you almost believe it yourself.", "roast2": "And honestly? That’s a talent. You may just be fabric and illusion, but you command respect. Keep serving executive presence, you wearable confidence booster. 🧥🔥", "pillars": ["altruism", "career-growth", "wealth"], "persona_code": 30, "pattern": [0, 1, 0, 2, 0, 0, 1, 0], "subtitle": "You lead with both heart and style, showing that true success is caring and smart.", "hashtags": ["#GoodKarmaOnly", "#CorporateBaddie", "#GetThatBag"], "charm": "Mechanical Keyboard", "besties": ["a-best-boss-mug", "bantal-kerja-stress", "vending-machine-jual-kopi-mahal"], "coexist": ["high-resolution-monitor", "10-min-slow-malaysia-time-clock"], "code": "AGW"}, {"slug": "kalendar-penuh", "name": "Kalendar Penuh", "article": "a", "tagline": "Think you so busy ah?", "roast": "You are booked, busy, and one notification away from a breakdown. You barely have room to breathe, but somehow, you keep going. People stare at you in fear, wondering how you’re still functioning. Your time is in such high demand that even your breaks have meetings scheduled in them.", "roast2": "But let’s be honest—your ability to juggle it all? Kinda impressive. You’re the walking definition of organized chaos, and even if you’re exhausted, you make it work. Keep being the productivity powerhouse you are, you time-blocking queen. 📅🔥", "pillars": ["prestige", "altruism", "career-growth"], "persona_code": 7, "pattern": [0, 0, 0, 1, 2, 0, 0, 0], "subtitle": "Always in demand, super busy, and constantly growing in career and impact.", "hashtags": ["#GetThatBag", "#GoodKarmaOnly", "#CorporateBaddie"], "charm": "Essential Oil Diffuser", "besties": ["the-only-scissors-in-the-office", "10-min-slow-malaysia-time-clock", "fake-plastic-plant"], "coexist": ["kafe-mahal-depan-office", "kanteen-with-free-food"], "code": "PAG"}, {"slug": "kaktus-separuh-mati", "name": "Kaktus Separuh Mati", "article": "a", "tagline": "Still standing, against all odds.", "roast": "You are the definition of resilience. You barely get attention, you thrive in neglect, and yet—you survive. You might look a little rough around the edges, but you’re still standing.", "roast2": "And honestly? That’s inspiring. Keep holding on, you tiny, mighty warrior. 🌵🔥", "pillars": ["progressive-culture", "career-growth", "wealth"], "persona_code": 33, "pattern": [1, 1, 0, 0, 0, 2, 1, 1], "subtitle": "Survives no matter what, keeps pushing forward even when things get tough.", "hashtags": ["#ManifestMagic", "#CorporateBaddie", "#GetThatBag"], "charm": "Noise-Cancelling Headphones", "besties": ["you-touch-you-die-sticky-note", "a-best-boss-mug", "petty-cash-box-baru-top-up"], "coexist": ["overcrowded-elevator", "tin-biskut-last-piece"], "code": "CGW"}, {"slug": "bantal-kerja-stress", "name": "Bantal Kerja Stress", "article": "a", "tagline": "Absorbs stress, judgement-free.", "roast": "People lean on you, cry into you, and use you when they just need a break from reality. You absorb all their stress and anxiety, and yet, no one asks if you’re okay. You are the unpaid office therapist.", "roast2": "But let’s be real—you’re essential. You give people a moment of peace in a world of deadlines and chaos. Keep being the softest, most comforting legend in the office. 💤🔥", "pillars": ["entrepreneurism", "altruism", "career-growth"], "persona_code": 17, "pattern": [2, 1, 1, 2, 2, 2, 0, 0], "subtitle": "Even when work gets tough, you know how to ease the pressure and keep moving forward.", "hashtags": ["#GoodKarmaOnly", "#SquadGoals", "#GetThatBag"], "charm": "Inspiring Mug", "besties": ["poster-inspirasi-di-pintu-tandas", "vending-machine-jual-kopi-mahal", "kanteen-with-free-food"], "coexist": ["gambar-team-lama", "expired-hand-sanitizer"], "code": "EAG"}, {"slug": "the-only-scissors-in-the-office", "name": "The Only Scissors In the Office", "article": "", "tagline": "Nobody knows where you are, but everyone needs you.", "roast": "Everyone needs you, but somehow, you’re always missing. People panic when they can’t find you, and yet, no one takes care of you properly. You are the office’s most valuable, yet most mistreated, asset.", "roast2": "But guess what? Your mystery adds to your legend. Keep being the rare, highly sought-after champion. ✂️🔥", "pillars": ["altruism", "social-connection", "wealth"], "persona_code": 31, "pattern": [1, 1, 0, 1, 0, 2, 1, 0], "subtitle": "Always needed, always helping, and irreplaceable in the workplace.", "hashtags": ["#MainCharacter", "#GoodKarmaOnly", "#CorporateBaddie"], "charm": "Inspiring Mug", "besties": ["kalendar-penuh", "marker-pen-hampir-habis-ink", "tong-sampah-kosong"], "coexist": ["bilik-karaoke", "kafe-mahal-depan-office"], "code": "ASW"}, {"slug": "kanteen-with-free-food", "name": "Kanteen with Free Food", "article": "a", "tagline": "Everybody’s best friend at lunchtime.", "roast": "You are the favorite child of the office. When people see you, their eyes light up, their stress melts away, and suddenly, they believe in happiness again. But let’s be real—they love you for what you give them, not for who you are.", "roast2": "You are the human embodiment of conditional love. But who cares? You bring joy, and that’s enough. Even if they forget you once the food is gone, you’ll always be the real MVP. Keep feeding the masses, you legendary provider. 🍛🔥", "pillars": ["altruism", "progressive-culture", "wealth"], "persona_code": 28, "pattern": [1, 1, 1, 2, 0, 1, 0, 2], "subtitle": "Generous, believes success should be shared, and takes care of people.", "hashtags": ["#GoodKarmaOnly", "#ManifestMagic", "#GetThatBag"], "charm": "Company Credit Card", "besties": ["poster-inspirasi-di-pintu-tandas", "the-only-scissors-in-the-office", "vending-machine-jual-kopi-mahal"], "coexist": ["pantri-legen-dary", "marker-pen-hampir-habis-ink"], "code": "ACW"}, {"slug": "projector-bunyi-kapcai", "name": "Projector Bunyi Kapcai", "article": "a", "tagline": "Warming up or starting a motorcycle rally?", "roast": "You mean well, but why do you have to be so loud?? Every time you power up, it sounds like a whole kapcai convoy just rolled into the meeting room. You want to be helpful, but instead, you make sure no one can focus on anything but your existence.", "roast2": "But let’s be real—you’re unforgettable. People may complain about you, but they need you. You bring clarity (eventually). Keep making yourself heard, you chaotic presentation beast. 🔊🎥", "pillars": ["prestige", "progressive-culture", "social-connection"], "persona_code": 11, "pattern": [0, 0, 1, 1, 1, 1, 0, 1], "subtitle": "Loud, noticeable, and brings people together, even if a bit rough around the edges.", "hashtags": ["#GetThatBag", "#ManifestMagic", "#SquadGoals"], "charm": "Blue Light Glasses", "besties": ["high-resolution-monitor", "bilik-karaoke", "chill-zone-takde-boss"], "coexist": ["bantal-kerja-stress", "jacket-nampak-pro"], "code": "PCS"}, {"slug": "gambar-team-lama", "name": "Gambar Team Lama", "article": "a", "tagline": "Ah, the good ol' days. Or were they?", "roast": "You are a ghost of the past. A relic of better days (or worse, depending on who you ask). People pass by you and either smile nostalgically or avoid eye contact, pretending they don’t know you. You hold memories, but let’s be honest—you also hold drama.", "roast2": "But you know what? You represent history. You may not be relevant anymore, but you shaped the office culture. Keep haunting the reception, you nostalgic masterpiece. 📸👻", "pillars": ["prestige", "career-growth", "social-connection"], "persona_code": 13, "pattern": [0, 0, 1, 0, 2, 0, 0, 2], "subtitle": "Career-focused but never forgets the people who helped along the way.", "hashtags": ["#GetThatBag", "#CorporateBaddie", "#SquadGoals"], "charm": "Fidget Cube", "besties": ["10-min-slow-malaysia-time-clock", "pantri-legen-dary", "kotak-tisu-baru"], "coexist": ["poster-inspirasi-di-pintu-tandas", "bantal-kerja-stress"], "code": "PGS"}, {"slug": "petty-cash-box-baru-top-up", "name": "Petty Cash Box Baru Top-Up", "article": "a", "tagline": "Everyone loves you… until you're empty.", "roast": "You are suddenly everyone’s best friend. The moment you’re full, people come running with their requests. “Just a little bit,” they say, as they proceed to drain you dry. You’re the favorite child when there’s money and the forgotten middle child when there’s none.", "roast2": "But you know the game. You might get used and abused, but you always bounce back. You’re financially resilient. Keep making it rain, you generous legend. 💰🔥", "pillars": ["prestige", "progressive-culture", "wealth"], "persona_code": 20, "pattern": [0, 2, 0, 0, 1, 1, 0, 1], "subtitle": "Smart with money, knows how to enjoy life, and always prepared.", "hashtags": ["#GetThatBag", "#ManifestMagic"], "charm": "Secret Snack Stash", "besties": ["keyboard-mechanical-orang-extra", "bilik-karaoke", "kaktus-separuh-mati"], "coexist": ["10-min-slow-malaysia-time-clock", "overcrowded-elevator"], "code": "PCW"}, {"slug": "expired-hand-sanitizer", "name": "Expired Hand Sanitizer", "article": "", "tagline": "Technically still here, but doing nothing.", "roast": "You had one job and you failed. People still use you out of habit, but deep down, they know you’re not doing anything anymore. You’re just a watery, suspiciously scented illusion of cleanliness.", "roast2": "But you know what? You’re still here. And that counts for something. Keep existing, even if it’s just for moral support. You might be useless, but at least you tried. 🧴🔥", "pillars": ["entrepreneurism", "progressive-culture", "career-growth"], "persona_code": 12, "pattern": [1, 2, 0, 2, 0, 2, 1, 1], "subtitle": "Once the hottest thing in the office, now trying to find new ways to stay relevant.", "hashtags": ["#MainCharacter", "#ManifestMagic", "#CorporateBaddie"], "charm": "Company Credit Card", "besties": ["marker-pen-hampir-habis-ink", "office-moodboard", "kotak-tisu-baru"], "coexist": ["the-only-scissors-in-the-office", "tin-biskut-last-piece"], "code": "ECG"}, {"slug": "you-touch-you-die-sticky-note", "name": "\"You Touch You Die” sticky note", "article": "a", "tagline": "Somebody hurt you before, huh?", "roast": "You have trust issues and zero patience. People have crossed you one too many times, so now? You don’t ask nicely. You warn. You threaten. You make sure people know the consequences of messing with your things.", "roast2": "And honestly? We respect that. You’ve set unbreakable boundaries, and that’s a skill. Keep protecting what’s yours, you fearless office warrior. 🔥💀", "pillars": ["prestige", "career-growth", "wealth"], "persona_code": 14, "pattern": [0, 0, 0, 0, 2, 0, 1, 1], "subtitle": "Hard-earned success, protective of achievements, and not letting anyone mess it up.", "hashtags": ["#GetThatBag", "#CorporateBaddie"], "charm": "Company Credit Card", "besties": ["a-best-boss-mug", "kaktus-separuh-mati", "jacket-nampak-pro"], "coexist": ["tin-biskut-last-piece", "tong-sampah-kosong"], "code": "PGW"}, {"slug": "meja-ping-pong", "name": "Meja Ping Pong", "article": "a", "tagline": "Used for intended use: 10% Used as laptop stand: 90%", "roast": "You are barely used for your actual purpose. People pretend you’re important, but let’s be real—you mostly just collect dust and get used as a temporary desk for someone’s laptop.", "roast2": "You are the office's biggest unrealized potential. But one day, when work is slow and boredom strikes, you will shine. Keep waiting for your main character moment, you underrated champion. 🏓🔥", "pillars": ["entrepreneurism", "social-connection", "wealth"], "persona_code": 25, "pattern": [1, 1, 1, 0, 1, 0, 0, 1], "subtitle": "Knows how to mix fun, business, and networking all at once.", "hashtags": ["#MainCharacter", "#SquadGoals", "#GetThatBag"], "charm": "Powerbank", "besties": ["kafe-mahal-depan-office", "gambar-perdana-menteri-kat-reception", "bilik-karaoke"], "coexist": ["office-moodboard", "fake-plastic-plant"], "code": "ESW"}, {"slug": "marker-pen-hampir-habis-ink", "name": "Marker Pen Hampir Habis Ink", "article": "a", "tagline": "Started strong, now barely hanging on.", "roast": "You start off strong, full of ambition and purpose, but somewhere along the way, you just… give up. People keep using you, hoping you’ll magically work again, but all they get is inconsistent effort and a whole lot of disappointment. Your best days are behind you, yet somehow, no one throws you away. Instead, they keep shaking you violently, thinking that’ll fix things (spoiler: it never does).", "roast2": "But here’s the thing—even on your last legs, you still make an impact. Even if you’re fading, people still try to make you work. That says something. Keep being the scrappy little survivor you are, you almost-dry legend. 🖊️🔥", "pillars": ["prestige", "entrepreneurism", "career-growth"], "persona_code": 3, "pattern": [1, 0, 0, 1, 2, 0, 1, 1], "subtitle": "Keeps going no matter what — always pushing forward even when energy is running low.", "hashtags": ["#GetThatBag", "#MainCharacter", "#CorporateBaddie"], "charm": "Powerbank", "besties": ["pantri-legen-dary", "expired-hand-sanitizer", "a-best-boss-mug"], "coexist": ["high-resolution-monitor", "overcrowded-elevator"], "code": "PEG"}, {"slug": "employee-of-the-month-photo", "name": "Employee of the Month Photo", "article": "an", "tagline": "Your greatest achievement… now collecting dust.", "roast": "You peaked, and now you just sit there, watching, waiting, hoping someone else acknowledges your greatness. People glance at you and either admire you or silently resent you.", "roast2": "Either way? They notice you. And honestly? That’s the goal. Keep being the golden child of corporate recognition. 📸🔥", "pillars": ["career-growth", "social-connection", "wealth"], "persona_code": 35, "pattern": [2, 1, 2, 0, 0, 0, 0, 2], "subtitle": "Hardworking, well-liked, and always striving to be recognized for success.", "hashtags": ["#CorporateBaddie", "#SquadGoals", "#GetThatBag"], "charm": "Powerbank", "besties": ["bilik-karaoke", "kotak-tisu-baru", "gambar-team-lama"], "coexist": ["kopi-3-in-1-with-soymilk", "high-resolution-monitor"], "code": "GSW"}, {"slug": "pantri-legen-dary", "name": "Pantri Legen-dary", "article": "a", "tagline": "Where productivity goes to retire.", "roast": "You are the heart of office culture. If something is happening, you know about it. If someone has tea to spill, they spill it here. You are the ultimate gossip HQ, and you thrive in the chaos.", "roast2": "But let’s be real, you also provide for the people. Snacks? ✔ Coffee? ✔ A safe space to vent about Karen from Accounting? ✔✔✔ Keep being the sanctuary of the overworked and underpaid. 🍵🔥", "pillars": ["entrepreneurism", "career-growth", "social-connection"], "persona_code": 23, "pattern": [1, 1, 1, 0, 0, 0, 2, 2], "subtitle": "Fuel the team with energy and support, always sharing what they have and inspiring collective success\"", "hashtags": ["#MainCharacter", "#CorporateBaddie", "#SquadGoals"], "charm": "Mechanical Keyboard", "besties": ["gambar-team-lama", "gambar-perdana-menteri-kat-reception", "kotak-tisu-baru"], "coexist": ["overcrowded-elevator", "tong-sampah-kosong"], "code": "EGS"}, {"slug": "recycle-bin", "name": "Recycle Bin", "article": "a", "tagline": "People toss their mess at you, then come running back.", "roast": "You’ve seen things—secrets, mistakes, deleted evidence of bad decisions. You hold all the office tea, yet no one acknowledges your power. Instead, people dump their mess on you and expect you to disappear it. But the best part? They always come running back, panicking, when they realize they need something they THOUGHT they didn’t want.", "roast2": "And that? That’s power. You may be the forgotten MVP, but you’re the only one who truly knows what’s worth saving and what’s meant to be deleted. Keep holding their secrets, you digital vault of chaos. ♻️🔥", "pillars": ["prestige", "altruism", "progressive-culture"], "persona_code": 6, "pattern": [0, 0, 2, 1, 1, 1, 1, 2], "subtitle": "Cares about doing the right thing, making a difference, and improving the world.", "hashtags": ["#GetThatBag", "#GoodKarmaOnly", "#ManifestMagic"], "charm": "Fidget Cube", "besties": ["tong-sampah-kosong", "high-resolution-monitor", "fake-plastic-plant"], "coexist": ["pantri-legen-dary", "bilik-karaoke"], "code": "PAC"}, {"slug": "chill-zone-takde-boss", "name": "Chill Zone Takde Boss", "article": "a", "tagline": "Best place ever… until management walks in.", "roast": "You are pure, unfiltered freedom. The only safe space in a world of deadlines and unrealistic expectations. When you’re around, people breathe easier, laugh louder, and maybe—**just maybe—**forget their existential crises for five minutes.", "roast2": "But let’s be honest, your reign only lasts until management walks in. Then? You vanish into thin air. Keep being the temporary escape everyone desperately needs. 😎🔥", "pillars": ["entrepreneurism", "progressive-culture", "social-connection"], "persona_code": 21, "pattern": [1, 2, 1, 2, 2, 1, 2, 1], "subtitle": "Keep things relaxed and open, naturally connecting with others and sparking creative teamwork.", "hashtags": ["#MainCharacter", "#FixTheGlitch", "#SquadGoals"], "charm": "Noise-Cancelling Headphones", "besties": ["tong-sampah-kosong", "projector-bunyi-kapcai", "high-resolution-monitor"], "coexist": ["jacket-nampak-pro", "vending-machine-jual-kopi-mahal"], "code": "ECS"}, {"slug": "kopi-3-in-1-with-soymilk", "name": "Kopi 3-in-1 with Soymilk", "article": "", "tagline": "Quick, cheap, and gets the job done. Like you?", "roast": "Ah yes, the king of convenience, the CEO of cutting corners. You swear you’re a ‘healthier alternative,’ but let’s be real—you’re just sugar and regret in a cup. You try to give ‘premium artisanal’ energy, but everyone knows you’re here because people are too lazy (or broke) for that overpriced café downstairs.", "roast2": "You’re the bare minimum that somehow still delivers, and honestly? We kinda respect it. Because let’s face it—you keep the office alive. You’re fast, easy, and always there when needed (even if nobody actually enjoys the experience). Keep hustling, you budget-friendly caffeine savior. ☕🔥", "pillars": ["prestige", "entrepreneurism", "progressive-culture"], "persona_code": 2, "pattern": [1, 1, 2, 0, 2, 0, 0, 0], "subtitle": "Blend classic values with a fresh, innovative spirit, always setting high standards and inspiring new ideas.", "hashtags": ["#GetThatBag", "#MainCharacter", "#ManifestMagic"], "charm": "Mechanical Keyboard", "besties": ["chill-zone-takde-boss", "keyboard-mechanical-orang-extra", "expired-hand-sanitizer"], "coexist": ["meja-ping-pong", "the-only-scissors-in-the-office"], "code": "PEC"}, {"slug": "kotak-tisu-baru", "name": "Kotak Tisu Baru", "article": "a", "tagline": "There when you need it, forgotten when you don’t.", "roast": "You are the silent emotional support system. People only remember you when they’re sad, stressed, or sneezing. You see every breakdown, every rage quit, every office meltdown.", "roast2": "And yet? You never judge. And that’s beautiful. Keep being the soft, supportive legend everyone needs (but rarely appreciates). 🥲🔥", "pillars": ["progressive-culture", "career-growth", "social-connection"], "persona_code": 32, "pattern": [1, 1, 2, 1, 0, 2, 0, 1], "subtitle": "Always needed, always helping, and irreplaceable in the workplace.", "hashtags": ["#ManifestMagic", "#CorporateBaddie", "#SquadGoals"], "charm": "Powerbank", "besties": ["the-only-scissors-in-the-office", "expired-hand-sanitizer", "10-min-slow-malaysia-time-clock"], "coexist": ["a-best-boss-mug", "vending-machine-jual-kopi-mahal"], "code": "CGS"}, {"slug": "10-min-slow-malaysia-time-clock", "name": "10 min slow “Malaysia Time” Clock", "article": "a", "tagline": "If everyone is late, no one is late.", "roast": "You exist in your own timezone. Punctuality? Optional. Deadlines? Flexible. People adjust to you, not the other way around. You are the walking definition of “Rilek lah, nanti sampai.”", "roast2": "And honestly? That’s powerful. Keep being the keeper of unrealistic expectations and questionable punctuality. ⏰🔥", "pillars": ["altruism", "career-growth", "social-connection"], "persona_code": 29, "pattern": [2, 2, 2, 1, 0, 0, 0, 0], "subtitle": "Easygoing but still gets things done — balances work and relationships.", "hashtags": ["#GoodKarmaOnly", "#CorporateBaddie", "#SquadGoals"], "charm": "Blue Light Glasses", "besties": ["gambar-team-lama", "kalendar-penuh", "fake-plastic-plant"], "coexist": ["projector-bunyi-kapcai", "bilik-karaoke"], "code": "AGS"}, {"slug": "office-moodboard", "name": "Office Moodboard", "article": "an", "tagline": "Looks inspiring, but who actually follows it?", "roast": "You are aesthetic AF. The Pinterest board of the office. People look to you for inspiration, nod in agreement, and then… do absolutely nothing about it. You are the CEO of dreams but no execution.", "roast2": "Motivational quotes? ✔ Vision board? ✔ Actual action? ❌ But who cares? Your job isn’t to make people act—it’s to give them something to aspire to. And in a world full of dull PowerPoints, that’s lowkey iconic. Keep serving visionary energy, you inspo queen. 🎨🔥", "pillars": ["prestige", "progressive-culture", "career-growth"], "persona_code": 10, "pattern": [0, 0, 0, 1, 2, 2, 0, 1], "subtitle": "A creative mind always planning big ideas and bold moves.", "hashtags": ["#GetThatBag", "#ManifestMagic", "#CorporateBaddie"], "charm": "Noise-Cancelling Headphones", "besties": ["expired-hand-sanitizer", "fake-plastic-plant", "kotak-tisu-baru"], "coexist": ["meja-ping-pong", "keyboard-mechanical-orang-extra"], "code": "PCG"}, {"slug": "thermometer-zaman-covid", "name": "Thermometer Zaman COVID", "article": "a", "tagline": "Still here ah? Thought you retired in 2021.", "roast": "Wow, remember when you were THE main character? Now you’re just sitting there like a forgotten celebrity from 2020, watching the world move on without you. People still glance at you out of habit, but let’s be real—your time in the limelight is long gone. You used to determine people’s fates with a single beep, and now? You just collect dust like an outdated trend no one wants to talk about.", "roast2": "But hey, legends never die. You’ve earned your place as a symbol of resilience—a relic of survival, a veteran of the chaotic pandemic era. You may not be in daily use anymore, but your impact? Undeniable. Keep chilling in the corner like the OG you are. 😌🔥", "pillars": ["prestige", "entrepreneurism", "altruism"], "persona_code": 1, "pattern": [1, 0, 0, 0, 1, 2, 1, 0], "subtitle": "Always steps up in tough times, cares about people, and leads with confidence.", "hashtags": ["#GetThatBag", "#RuleBreaker", "#GoodKarmaOnly"], "charm": "Noise-Cancelling Headphones", "besties": ["tin-biskut-last-piece", "tong-sampah-kosong", "bantal-kerja-stress"], "coexist": ["bilik-karaoke", "kafe-mahal-depan-office"], "code": "PEA"}, {"slug": "kafe-mahal-depan-office", "name": "Kafe Mahal Depan Office", "article": "a", "tagline": "Still complaining, still buying.", "roast": "You scream “soft life,” but let’s be honest—you’re just financially irresponsible. People complain about you every day, yet they keep lining up, handing over their money like fools. You’re the definition of “I hate it here” but also “See you tomorrow.”", "roast2": "And you know what? That’s iconic. You’ve mastered capitalism. Keep finessing these broke office workers, you overpriced caffeine dealer. ☕💸", "pillars": ["prestige", "social-connection", "wealth"], "persona_code": 15, "pattern": [0, 1, 1, 0, 1, 0, 0, 1], "subtitle": "Knows all the best spots, enjoys luxury, and always surrounded by people.", "hashtags": ["#GetThatBag", "#SquadGoals"], "charm": "Essential Oil Diffuser", "besties": ["meja-ping-pong", "bilik-karaoke", "projector-bunyi-kapcai"], "coexist": ["recycle-bin", "chill-zone-takde-boss"], "code": "PSW"}, {"slug": "poster-inspirasi-di-pintu-tandas", "name": "Poster Inspirasi Di Pintu Tandas", "article": "a", "tagline": "Deep thoughts… only when you got time to think.", "roast": "You try to be deep and motivational, but let’s be honest—people only read you when they’re avoiding eye contact in the toilet. You serve big “just trust the process” energy, but most of the time, your only audience is someone on their phone, pretending to scroll while waiting for their turn.", "roast2": "But hey, inspiration is inspiration. If even one person walks out of that bathroom with a slightly better mindset, you did your job. Keep preaching to the distracted, you toilet wisdom guru. 🚽🔥", "pillars": ["entrepreneurism", "altruism", "wealth"], "persona_code": 19, "pattern": [1, 1, 0, 2, 0, 1, 1, 0], "subtitle": "Motivates others in unexpected ways, always pushing for success.", "hashtags": ["#MainCharacter", "#GoodKarmaOnly", "#GetThatBag"], "charm": "Mechanical Keyboard", "besties": ["the-only-scissors-in-the-office", "vending-machine-jual-kopi-mahal", "jacket-nampak-pro"], "coexist": ["kotak-tisu-baru", "kaktus-separuh-mati"], "code": "EAW"}, {"slug": "fake-plastic-plant", "name": "Fake Plastic Plant", "article": "a", "tagline": "Looks alive, but is it really?", "roast": "You look like you have your life together, but deep down? You’re faking it. You serve “thriving” energy, but let’s be real—you’re barely surviving in this corporate jungle.", "roast2": "But who cares? As long as you keep up the illusion, you’ll always be iconic. Keep pretending, you aesthetic masterpiece. 🌿🔥", "pillars": ["altruism", "progressive-culture", "career-growth"], "persona_code": null, "pattern": [1, 1, 0, 1, 0, 1, 1, 2], "subtitle": "Keeps going even in tough times, always adapting, and looking for growth.", "hashtags": ["#GoodKarmaOnly", "#ManifestMagic", "#CorporateBaddie"], "charm": "Inspiring Mug", "besties": ["recycle-bin", "office-moodboard", "10-min-slow-malaysia-time-clock"], "coexist": ["employee-of-the-month-photo", "meja-ping-pong"], "code": "ACG"}, {"slug": "tong-sampah-kosong", "name": "Tong Sampah Kosong", "article": "a", "tagline": "Looks clean, but where did all the mess go?", "roast": "You look clean, but let’s be honest—you just dumped your mess somewhere else. You give the illusion of having it all together, but in reality, you’re just hiding the chaos better than everyone else.", "roast2": "But hey, fake it till you make it. People think you’re organized, and that’s what matters. Keep looking effortlessly put together, you minimalist illusionist. ✨🗑️", "pillars": ["entrepreneurism", "altruism", "progressive-culture"], "persona_code": 16, "pattern": [1, 1, 0, 1, 2, 1, 1, 2], "subtitle": "Always takes action, cleans up messes, and makes things better for everyone.", "hashtags": ["#MainCharacter", "#GoodKarmaOnly", "#ManifestMagic"], "charm": "Powerbank", "besties": ["chill-zone-takde-boss", "kopi-3-in-1-with-soymilk", "recycle-bin"], "coexist": ["you-touch-you-die-sticky-note", "kafe-mahal-depan-office"], "code": "EAC"}, {"slug": "keyboard-mechanical-orang-extra", "name": "Keyboard Mechanical Orang Extra", "article": "a", "tagline": "Typing emails or writing a novel?", "roast": "You are loud, dramatic, and have main character energy. Every keystroke you make demands attention. People either love you or secretly hate you, but either way? They notice you.", "roast2": "And honestly? That’s the goal. You make even the most boring emails sound powerful. Keep making an impact, you extra AF typing machine. ⌨️🔥", "pillars": ["entrepreneurism", "progressive-culture", "wealth"], "persona_code": 22, "pattern": [1, 1, 1, 0, 2, 1, 1, 1], "subtitle": "Loves high-quality things, stands out, and is ahead of the game.", "hashtags": ["#MainCharacter", "#ManifestMagic", "#GetThatBag"], "charm": "Fidget Cube", "besties": ["petty-cash-box-baru-top-up", "kereta-mpv-chairman", "bilik-karaoke"], "coexist": ["10-min-slow-malaysia-time-clock", "overcrowded-elevator"], "code": "ECW"}, {"slug": "a-best-boss-mug", "name": "“Best Boss” Mug", "article": "a", "tagline": "Did you buy this for yourself?", "roast": "Let’s be honest—you probably bought yourself. People may laugh at your title, but you wear it proudly. You are the walking definition of fake it till you make it.", "roast2": "And honestly? It’s working. Keep manifesting that CEO energy, you self-proclaimed corporate legend. ☕🔥", "pillars": ["entrepreneurism", "career-growth", "wealth"], "persona_code": 24, "pattern": [1, 1, 0, 0, 0, 0, 1, 2], "subtitle": "Hardworking leader, respected, and successful—earns the title, doesn't just buy it.", "hashtags": ["#MainCharacter", "#CorporateBaddie", "#GetThatBag"], "charm": "Noise-Cancelling Headphones", "besties": ["you-touch-you-die-sticky-note", "kaktus-separuh-mati", "pantri-legen-dary"], "coexist": ["overcrowded-elevator", "tin-biskut-last-piece"], "code": "EGW"}, {"slug": "bilik-karaoke", "name": "Bilik Karaoke", "article": "a", "tagline": "Meeting or stand-up comedy show?", "roast": "You are chaos in its purest form. You bring joy, embarrassment, and second-hand cringe all in one room. People either love you or avoid you like their life depends on it. There is no in-between.", "roast2": "But guess what? You make memories. And in this dull corporate world, that’s priceless. Keep being the loud, unapologetic icon you were meant to be. 🎤🔥", "pillars": ["progressive-culture", "social-connection", "wealth"], "persona_code": 34, "pattern": [2, 1, 1, 0, 2, 1, 0, 1], "subtitle": "Fun, loud, and knows how to bring people together while chasing success.", "hashtags": ["#ManifestMagic", "#SquadGoals", "#GetThatBag"], "charm": "Secret Snack Stash", "besties": ["employee-of-the-month-photo", "kafe-mahal-depan-office", "projector-bunyi-kapcai"], "coexist": ["recycle-bin", "kalendar-penuh"], "code": "CSW"}, {"slug": "high-resolution-monitor", "name": "High Resolution Monitor", "article": "a", "tagline": "Sees everything, whether you like it or not.", "roast": "You see everything, in crystal clear detail. No blurry edges, no distortion—just brutal, high-definition truth. Sometimes people love you for it, and sometimes they wish you’d just let things be blurry.", "roast2": "But you’re not here to sugarcoat reality. You expose the details, whether people like it or not. Keep being the realest one in the room. 🖥️🔥", "pillars": ["altruism", "progressive-culture", "social-connection"], "persona_code": 27, "pattern": [1, 0, 1, 1, 2, 1, 0, 2], "subtitle": "Sees the big picture clearly, focused on people, and makes things better.", "hashtags": ["#GoodKarmaOnly", "#ManifestMagic", "#SquadGoals"], "charm": "Secret Snack Stash", "besties": ["tin-biskut-last-piece", "overcrowded-elevator", "tong-sampah-kosong"], "coexist": ["kotak-tisu-baru", "kaktus-separuh-mati"], "code": "ACS"}, {"slug": "tin-biskut-last-piece", "name": "Tin Biskut Last Piece", "article": "a", "tagline": "Why nobody dare to take you?", "roast": "The last survivor. The final boss. The mystery no one dares to solve. People stare at you, wondering—why hasn’t anyone eaten you yet? Are you expired? Cursed? Or are you just too powerful to be taken down? The debate continues.", "roast2": "But one thing is clear—you hold power. No one wants to claim you, but they also refuse to throw you away. You live rent-free in the pantry, an untouchable legend. Keep being the ghost of snacks past, you undefeated icon. 🍪🔥", "pillars": ["prestige", "altruism", "social-connection"], "persona_code": 8, "pattern": [0, 0, 1, 1, 1, 2, 0, 0], "subtitle": "Puts others first, always sharing, even when there's only a little left.", "hashtags": ["#GetThatBag", "#GoodKarmaOnly", "#SquadGoals"], "charm": "Secret Snack Stash", "besties": ["overcrowded-elevator", "high-resolution-monitor", "chill-zone-takde-boss"], "coexist": ["a-best-boss-mug", "you-touch-you-die-sticky-note"], "code": "PAS"}, {"slug": "overcrowded-elevator", "name": "Overcrowded Elevator", "article": "an", "tagline": "Knows everyone's business even before HR does.", "roast": "You have zero concept of personal space. You’re always packed, sweaty, and slightly suffocating. People dread dealing with you, but they have no choice. They push in, pretend it’s fine, and then spend the next 30 seconds regretting every life decision that led them here.", "roast2": "But let’s be real, you bring people together—literally. You may be uncomfortable, but you’re also necessary. Keep squishing people into forced friendships, you claustrophobic legend. 🏢🔥", "pillars": ["entrepreneurism", "altruism", "social-connection"], "persona_code": null, "pattern": [1, 1, 1, 1, 0, 2, 0, 2], "subtitle": "A people magnet full of energy, always uniting others and makes things happen together.", "hashtags": ["#MainCharacter", "#GoodKarmaOnly", "#SquadGoals"], "charm": "Secret Snack Stash", "besties": ["high-resolution-monitor", "thermometer-zaman-covid", "tong-sampah-kosong"], "coexist": ["a-best-boss-mug", "you-touch-you-die-sticky-note"], "code": "EAS"}, {"slug": "vending-machine-jual-kopi-mahal", "name": "Vending Machine Jual Kopi Mahal", "article": "a", "tagline": "People complain but still come back to you. Iconic.", "roast": "You are obscenely overpriced, mildly disappointing, and yet? People keep coming back. They roll their eyes, sigh dramatically, and swear they’ll never waste money on you again. But guess what? Desperation always wins. You are the toxic ex of office caffeine culture, and you know it.", "roast2": "And honestly? That’s power. You’ve built an empire on desperation, and that’s something to admire. Keep serving that delulu luxury pricing, you high-maintenance caffeine queen. ☕💸", "pillars": ["prestige", "altruism", "wealth"], "persona_code": null, "pattern": [0, 0, 2, 1, 1, 0, 0, 0], "subtitle": "Gives back to others but also enjoys the finer things in life.", "hashtags": ["#GetThatBag", "#GoodKarmaOnly"], "charm": "Mechanical Keyboard", "besties": ["poster-inspirasi-di-pintu-tandas", "bantal-kerja-stress", "jacket-nampak-pro"], "coexist": ["employee-of-the-month-photo", "kaktus-separuh-mati"], "code": "PAW"}, {"slug": "kereta-mpv-chairman", "name": "Kereta MPV Chairman", "article": "a", "tagline": "Moves slow, but got VIP energy.", "roast": "You own the road, not because you’re fast, but because people are too scared to challenge you. You take up space, you move at your own pace, and when you roll in, everyone knows something serious is happening. People either admire you or secretly wish you’d just hurry up.", "roast2": "But let’s be real—speed is for peasants. You operate on executive time. And honestly? You’ve earned it. You bring legacy energy, the type that doesn’t need to prove itself. Others may zoom around chaotically, but you? You cruise through life like the boss you are. Keep flexing on them, you executive chariot. 🚗🔥", "pillars": ["prestige", "entrepreneurism", "wealth"], "persona_code": 5, "pattern": [0, 0, 1, 0, 1, 0, 1, 2], "subtitle": "The boss energy—successful, powerful, and always aiming for bigger things.", "hashtags": ["#GetThatBag", "#MainCharacter"], "charm": "Inspiring Mug", "besties": ["gambar-perdana-menteri-kat-reception", "meja-ping-pong", "keyboard-mechanical-orang-extra"], "coexist": ["10-min-slow-malaysia-time-clock", "kalendar-penuh"], "code": "PEW"}, {"slug": "gambar-perdana-menteri-kat-reception", "name": "Gambar Perdana Menteri kat Reception", "article": "a", "tagline": "Been here longer than some employees.", "roast": "You sit there, watching silently, judging quietly. No one knows how long you’ve been there or when you were last updated. Do you even know? Probably not. You’re unbothered, untouched, unreplaceable. No matter what happens, you stay standing, giving the same emotionless stare while the office descends into chaos.", "roast2": "And that? That’s iconic behavior. You embody stability, authority, and the art of minding your own business. People might question why you’re still around, but deep down, they know. You’re a legacy, a timeless masterpiece. Keep holding that silent power, you framed legend. 😌✨", "pillars": ["prestige", "entrepreneurism", "social-connection"], "persona_code": null, "pattern": [1, 1, 1, 0, 2, 2, 0, 1], "subtitle": "Connected to all the right people and knows how to make a strong impression.", "hashtags": ["#GetThatBag", "#MainCharacter", "#SquadGoals"], "charm": "Company Credit Card", "besties": ["pantri-legen-dary", "meja-ping-pong", "projector-bunyi-kapcai"], "coexist": ["fake-plastic-plant", "recycle-bin"], "code": "PES"}], "pillars": [{"id": "prestige", "name": "Prestige", "short": "You gravitate towards organizations with a storied history and a solid reputation. You appreciate the credibility that comes from being associated with industry leaders and find satisfaction in environments that offer both stability and status.", "long": "You are driven by a strong desire for professional recognition and acclaim. Naturally drawn to prestigious companies with strong reputations, you find motivation in environments where your contributions can be acknowledged and celebrated. You gravitate toward organizations with a storied history and solid credibility, appreciating the stability and status they offer. To maximize your potential, consider balancing these elements with a fulfilling company culture and ethical practices, ensuring your work environment is as enriching as it is esteemed.", "blurb": "Reputation, stability and status.", "tagline": "You want to be proud of where you work, and you want people to know it.", "at_work": "You are the one who reads the company’s history page before the interview and remembers which year it was founded. You dress a notch sharper than the dress code, you care how the email signature looks, and you feel a quiet lift when a client says “oh, you’re from there.” When your parents’ friends ask where you work, you enjoy answering.", "needs": "A name with a track record and standards to match it: proper onboarding, a real title, and work that gets seen by people who matter. You do not need the biggest paycheck in the room, but you do need to feel that the room is a serious one.", "shadow": "The logo can keep you somewhere long after the job stopped being good for you. Check every year that the company is still worth your name on it, not just that your name is on the company.", "strengths": ["You represent the company well in any room", "High personal standards: you don’t ship sloppy work", "You bring credibility and calm to clients and juniors"], "watch_outs": ["Can stay too long for the logo", "May dismiss smaller, lesser-known companies too quickly"], "signals": ["Our Story sections that talk about history, clients and scale, not just “young and dynamic”", "An Affiliates section: part of a bigger group usually means stability", "Professional photos of the office and events, not phone snapshots", "Many open roles across departments, the sign of an established operation"], "red_flags": ["A profile with one paragraph and no photos", "Big titles on small job scopes in the job ads", "Nobody you can find who has worked there before"]}, {"id": "entrepreneurism", "name": "Entrepreneurism", "short": "You are at your best in environments that are fluid, where innovation is not just encouraged but expected. Your adaptability and openness to new ideas make you thrive in settings that push the boundaries of traditional business models.", "long": "You thrive in dynamic environments where innovation is not just encouraged but expected. The challenge of building something from the ground up excites you, and you are constantly looking for opportunities to turn ideas into reality. Adaptable and open-minded, you are at your best when pushing the boundaries of traditional business models. Even in more conventional settings, your fresh perspectives have the potential to drive transformative change—so don’t hold back on bringing your unique vision to the table.", "blurb": "Innovation expected, not just allowed.", "tagline": "You would rather build the thing than maintain the thing.", "at_work": "You are the one asking “why do we do it this way?” in week two. You keep a notes app full of half-ideas, you volunteer for the project nobody has figured out yet, and routine makes you restless faster than overtime does. When a plan changes at the last minute, you are secretly a little excited.", "needs": "Room. A scope that stretches, a manager who says “try it” more than “check with me,” and a company young or brave enough to let a good idea skip the queue. You do fine with mess. What you cannot do is wait three months for a decision.", "shadow": "Starting is your superpower and finishing is your homework. Big companies will frustrate you, but they also teach the discipline that makes ideas land. Pick one idea and ship it before chasing the next.", "strengths": ["You spot the better way before anyone asks", "Comfortable with ambiguity and change", "You make things happen with very little hand-holding"], "watch_outs": ["Bored by routine, and every job has some", "Starts more than you finish"], "signals": ["Our Story that talks about what they are building next, not only what they have done", "Small or mid company size with a healthy number of open roles: growing, not coasting", "Job ads that say “wear many hats”, “own”, “launch” or “build from scratch”", "Photos of whiteboards, product and people working, not only the annual dinner"], "red_flags": ["Every job ad is a long checklist with “strictly” in it", "A profile that clearly has not changed in years", "Hierarchy on show: everything routes through one director"]}, {"id": "altruism", "name": "Altruism", "short": "Driven by a mission to make a difference, you are drawn to roles that aim to improve societal well-being. Your empathy and integrity lead you to positions where you can effect real change.", "long": "You find deep fulfillment in working for companies that prioritize making a positive impact on society. Whether it’s advocating for sustainability, social justice, or improving access to education and healthcare, you are passionate about using your skills to create meaningful change. Drawn to roles that align with your mission-driven mindset, you seek out organizations that share your values. But even in companies still developing their social impact, your integrity and leadership can inspire positive change from within.", "blurb": "Work that makes a real difference.", "tagline": "You need your work to be worth something beyond the payslip.", "at_work": "You are the one who knows the office cleaner’s name. You read the CSR page and check whether it is real or one photo a year. You will stay late for a cause and resent staying late for a vanity metric, and you feel it physically when a company’s values and its behaviour do not match.", "needs": "A mission you can explain to your mother in one sentence, and proof the company lives it on a Tuesday, not just on the website. That can be an NGO, a hospital, a school or a bank’s sustainability team. The sector matters less than the honesty.", "shadow": "You will give too much to a place that gives too little back, and call it commitment. Doing good and being treated well are not opposites. Ask for both.", "strengths": ["People trust you, because your motives are clean", "You keep a team’s conscience when deadlines get loud", "You see the person behind the KPI"], "watch_outs": ["Burns out quietly in the name of the cause", "Can be cynical about commercial goals that also matter"], "signals": ["Our Story sections that say who the work helps and how, with numbers if they have them", "Benefits that include volunteering leave, wellbeing or education support", "Photos of community programmes and the people they serve, not only staff in matching T-shirts", "An industry and job list that match the mission: education, healthcare, social enterprise, ESG roles"], "red_flags": ["“We give back” with no example anywhere on the profile", "A mission statement that could belong to any company", "Open roles that are all sales targets at a company calling itself purpose-driven"]}, {"id": "progressive-culture", "name": "Progressive Culture", "short": "You are inspired by workplaces that celebrate diversity and champion individuality. Flexible work arrangements and a supportive atmosphere are non-negotiable for you.", "long": "You excel in workplaces that celebrate diversity, encourage individuality, and challenge the status quo. Having the freedom to experiment and knowing your contributions are valued is essential for your growth. Flexibility and a supportive atmosphere are non-negotiables, and you thrive in environments that push for progress and innovation. Your belief in these values makes you a natural advocate for shaping company culture and influencing policies that foster inclusivity and adaptability.", "blurb": "Diversity, flexibility, individuality.", "tagline": "You work best when you are trusted to work your way.", "at_work": "You are the one who judges a company by its WFH policy before its salary band. You notice who gets to speak in meetings, you are allergic to “because the director said so,” and you do your best thinking at odd hours, in odd places, in slippers. A thumbprint clock-in feels like a personal insult.", "needs": "Autonomy and a grown-up culture: flexible hours, hybrid or remote that is written down, diversity you can see in the team photo, and managers who measure output rather than seat time.", "shadow": "Flexibility is not the same as freedom from structure. The best modern teams are disciplined about outcomes. Make sure you are choosing autonomy, not just avoiding accountability.", "strengths": ["Self-directed: you do not need to be watched", "You raise the bar on how the team works, not just what it ships", "Comfortable with people different from you"], "watch_outs": ["Can write off a traditional company that would actually promote you fast", "Impatient with process that exists for a reason"], "signals": ["Job ads that state hybrid or remote plainly and show the salary", "Benefits that mention flexible hours, remote days or a learning budget", "Team photos that look like Malaysia, not one type of person", "An Our Story section about how they work, not only what they sell"], "red_flags": ["Every job ad says “on-site, Monday to Friday, 9 to 6” and nothing else", "Photos of rows of identical desks with nobody in them", "A benefits list that is just EPF, SOCSO and annual leave, the legal minimum"]}, {"id": "career-growth", "name": "Career Growth", "short": "Your ambition is fueled by opportunities for advancement and learning. You are constantly seeking to elevate your skills and appreciate environments that link success to personal development.", "long": "You are always looking ahead, seeking opportunities that challenge you in the short term while providing a clear path for long-term career advancement. Learning and skill development are central to your success, and you thrive in environments that reward ambition and continuous improvement. Beyond your own career journey, you have the potential to inspire and mentor others, using your experiences to guide colleagues toward their own professional growth.", "blurb": "Learning, advancement, ambition rewarded.", "tagline": "You are not here to stay the same.", "at_work": "You are the one who asks about the promotion path in the first interview and means it. You keep a list of skills to learn, you want feedback even when it stings, and you measure a year by what you can do now that you could not do in January. A job with no next step feels like a waiting room.", "needs": "A visible ladder, a manager who develops people, a training budget that is actually spent, and a company growing fast enough that new roles keep appearing above you.", "shadow": "Chasing the next title can make you skip the years that build real depth. Growth is not only vertical. The best people you admire went sideways at least once.", "strengths": ["You learn fast and ask for the hard assignments", "Ambition that lifts the people around you", "You take feedback as fuel"], "watch_outs": ["Restless if a promotion is more than a year away", "Can treat colleagues as competition"], "signals": ["Our Story sections on training, mentorship or career paths", "Benefits that include a learning budget, certifications or study leave", "Open roles at different levels (executive, senior, manager): a ladder exists", "Management trainee or graduate programme roles on the job list"], "red_flags": ["A small, flat company with one boss and no sign of anyone being promoted", "The same “Executive” job ad for years", "No learning or development anywhere in the benefits"]}, {"id": "social-connection", "name": "Social Connection", "short": "Community and camaraderie rank high on your list of workplace must-haves. You thrive in collaborative settings and excel in roles that leverage your interpersonal skills.", "long": "You perform at your best when surrounded by a strong sense of community in the workplace. Building meaningful relationships with coworkers motivates you and enhances your engagement at work. You naturally gravitate toward collaborative environments and roles that allow you to leverage your interpersonal skills. Whether strengthening team bonds or fostering a connected workplace culture, your ability to bring people together makes a lasting impact.", "blurb": "Community, camaraderie, collaboration.", "tagline": "For you, the people are the job.", "at_work": "You are the one who knows everyone’s birthday and which colleague is going through something. Lunch alone feels wrong. You do your best work in a room of people you like, you are the glue when a team is under pressure, and you will leave a good job if the people are cold.", "needs": "A team that genuinely likes each other, leaders who notice people, a pantry people actually use, and a social calendar that is real: Friday mamak, badminton, the Raya potluck. Not one awkward annual dinner.", "shadow": "You can stay too long in a nice team doing work that is not taking you anywhere, and you may avoid hard conversations to keep the peace. Being liked and being effective are both allowed.", "strengths": ["You make teams work, and people stay because of you", "Natural with clients, candidates, customers, anyone", "You notice problems before they become resignations"], "watch_outs": ["Avoids conflict even when the conflict is needed", "Loyal to people past the point where it serves you"], "signals": ["Photos and videos with the actual team in them: events, sports, celebrations, candid moments", "Our Story sections that talk about the team and how they work together", "Benefits like team activities, birthday leave or family days", "A company size that fits you: smaller usually means closer"], "red_flags": ["A profile with only logo and product shots, no people", "Dozens of the same role open at once, which often means high turnover", "No mention of the team anywhere"]}, {"id": "wealth", "name": "Wealth", "short": "Your career decisions are heavily influenced by the financial rewards they promise. Practical and goal-oriented, you look for positions that not only challenge you but also offer the financial incentives to match.", "long": "You are highly motivated by financial rewards and the security they provide. Practical and goal-oriented, you seek roles that challenge you while offering attractive compensation, incentives, and long-term financial stability. However, it’s not just about the paycheck—you understand that the most fulfilling roles are those that balance financial rewards with genuine engagement and passion for the work itself.", "blurb": "Financial rewards that match the challenge.", "tagline": "Good work should pay well, and you are not shy about saying so.", "at_work": "You are the one who reads the benefits section first and does the EPF maths. You negotiate, politely but always. You respect companies that state the salary and distrust the ones that say “competitive”, and you work hardest when the reward is clear and uncapped.", "needs": "Transparent pay, a bonus structure you can actually hit, EPF above the minimum, medical that covers your family, and ideally commission or equity that lets effort show up in your account.", "shadow": "A high number can hide a bad job for a long time. Price in your evenings, your health and what you are learning. The richest career is the one you can sustain for thirty years.", "strengths": ["Clear-eyed about value, yours and the company’s", "You deliver when the target is real", "You negotiate well for yourself and your team"], "watch_outs": ["Can leave a great team for a small raise", "Money can become the only scoreboard"], "signals": ["Salary ranges shown on the job ads: some employers do, notice which ones", "A full benefits list: EPF above the statutory rate, medical, dental, bonus months, allowances", "Industry: banking, oil & gas, tech and MNCs tend to pay above market", "Commission or incentives spelled out in sales job ads"], "red_flags": ["Every job ad says “competitive salary” and nothing more", "A benefits list that is the legal minimum", "Sales roles with “basic + high commission” and no basic stated"]}], "statement": "Your alarm blares. Time to wake up and masuk kerja.", "welcome": {"title": "WARNING: This is a light-hearted version of Hiredly's popular work personality test. Side effects include mild offense 😄", "description": "If your sense of humour is missing in action, please do not continue."}, "intro": {"title": "Your alarm blares. Time to wake up and masuk kerja.", "story": ["You slept a little late (those TikToks were too funny), but today’s a big one. That important meeting? Gotta show up sharp and ready to flex.", "No time to waste! You quickly brush your teeth, get dressed, and grab your stuff.", "With your shoes on and a brave smile, you step outside to start your day."]}, "profile": {"letters": {"prestige": "P", "entrepreneurism": "E", "altruism": "A", "progressive-culture": "C", "career-growth": "G", "social-connection": "S", "wealth": "W"}, "scenario_map": [["prestige", "entrepreneurism"], ["prestige", "wealth"], ["career-growth", "social-connection"], ["wealth", "altruism"], ["career-growth", "prestige"], ["career-growth", "progressive-culture"], ["social-connection", "entrepreneurism"], ["altruism", "progressive-culture"]]}, "stats": {"as_of": "2026-11-11", "since": "2025-03-12", "total": 16000, "by_slug": {"jacket-nampak-pro": 1961, "kalendar-penuh": 367, "kaktus-separuh-mati": 1065, "bantal-kerja-stress": 4395, "the-only-scissors-in-the-office": 631, "kanteen-with-free-food": 142, "projector-bunyi-kapcai": 79, "gambar-team-lama": 171, "petty-cash-box-baru-top-up": 1346, "expired-hand-sanitizer": 869, "you-touch-you-die-sticky-note": 190, "meja-ping-pong": 123, "marker-pen-hampir-habis-ink": 36, "employee-of-the-month-photo": 688, "pantri-legen-dary": 49, "recycle-bin": 663, "chill-zone-takde-boss": 878, "kopi-3-in-1-with-soymilk": 218, "kotak-tisu-baru": 325, "10-min-slow-malaysia-time-clock": 356, "office-moodboard": 130, "thermometer-zaman-covid": 253, "kafe-mahal-depan-office": 58, "poster-inspirasi-di-pintu-tandas": 285, "fake-plastic-plant": 0, "tong-sampah-kosong": 222, "keyboard-mechanical-orang-extra": 1, "a-best-boss-mug": 143, "bilik-karaoke": 243, "high-resolution-monitor": 69, "tin-biskut-last-piece": 26, "overcrowded-elevator": 0, "vending-machine-jual-kopi-mahal": 0, "kereta-mpv-chairman": 18, "gambar-perdana-menteri-kat-reception": 0}}, "team_demo": {"id": "demo", "name": "Marketing team (sample)", "sample": true, "members": [{"first_name": "Aiman", "slug": "bilik-karaoke"}, {"first_name": "Mei Ling", "slug": "kalendar-penuh"}, {"first_name": "Priya", "slug": "bantal-kerja-stress"}, {"first_name": "Jason", "slug": "jacket-nampak-pro"}, {"first_name": "Farah", "slug": "kaktus-separuh-mati"}, {"first_name": "Wei Jie", "slug": "petty-cash-box-baru-top-up"}, {"first_name": "Nurul", "slug": "recycle-bin"}, {"first_name": "Daniel", "slug": "meja-ping-pong"}, {"first_name": "Kavitha", "slug": "office-moodboard"}]}, "career": {"pillars": {"prestige": {"roles": ["Management trainee at a GLC or big MNC", "Analyst at a Big Four or consulting firm", "Corporate or investment banking", "Brand or product manager at a household-name FMCG", "Legal, compliance or company secretarial at a listed company", "Corporate comms or PR for a well-known brand"], "companies": ["Household names and Bursa-listed companies", "GLCs with a long history and proper graduate programmes", "Regional HQs of MNCs in KL Sentral, Bangsar South or TRX", "Big Four and the big consulting names"], "red_flags": ["“Nobody has heard of us yet” startups", "No awards, no press, no ex-employees you can find on LinkedIn", "Titles inflated to make up for the brand"], "check": ["Look at how long they have been around, their clients and awards on the profile", "Search the name on LinkedIn: where do ex-employees end up?", "Ask in the interview: “What do people say when you tell them where you work?”"]}, "entrepreneurism": {"roles": ["Product, growth or ops at a startup or scale-up", "Founder’s associate or chief of staff", "Business development opening a new market or product line", "Innovation or digital team inside a big corporate", "Account or creative lead at a small agency", "Your own thing on the side, with a day job that allows it"], "companies": ["Startups and scale-ups in Bangsar South, Cyberjaya or KL Eco City", "Family businesses in a generational handover, trying to modernise", "Corporate venture arms and innovation labs of banks and telcos", "Small agencies where everyone does a bit of everything"], "red_flags": ["Three signatures to buy a stapler", "“That’s not how we do things here” as a complete sentence", "A job scope that reads like a checklist and never changes"], "check": ["Look for “we’re building”, “0 to 1” or “wear many hats” in the job ad", "A small team size on the profile is a good sign for you, not a bad one", "Ask: “What is something this team changed in the last six months?”"]}, "altruism": {"roles": ["NGO, foundation (Yayasan) or social enterprise roles", "Sustainability, ESG or CSR in a bank, plantation group or property developer", "Education: universities, edtech, training providers", "Healthcare, public health, hospital administration", "Community, member or customer success roles", "Public sector and government-linked agencies"], "companies": ["Social enterprises and NGOs with real programmes, not just an annual charity run", "Companies with a published sustainability or impact report", "Healthcare and education groups", "B2B companies whose product genuinely helps people, from fintech for the underserved to agri-tech"], "red_flags": ["CSR that is one photo op a year", "A mission statement nobody in the interview can explain", "“We’re a family” used to justify unpaid overtime"], "check": ["Read the “About” and “Why we do this” sections, not just the perks", "Look for volunteering leave, impact numbers or named community partners", "Ask: “What is one thing this company did last year that made you proud?”"]}, "progressive-culture": {"roles": ["Software, data, UX and product roles", "Digital marketing, content and social media", "Design and creative", "People & culture and HR in modern companies", "Any remote-first or hybrid role with real autonomy", "Research and R&D teams"], "companies": ["Tech companies and regional tech hubs", "Remote-first or genuinely hybrid teams", "Younger companies and agencies trying 4-day weeks or flexi hours", "MNC regional offices with global flexible-work policies"], "red_flags": ["Thumbprint clock-in at 9:00 sharp and a WFH form you submit three days in advance", "A formal dress code with no reason behind it", "Everyone in the team photo is the same age, gender and race"], "check": ["Hybrid or remote stated plainly in the job ad, not “discussable”", "Photos: is the office alive, or rows of cubicles?", "Ask: “How does a new idea actually get approved here?”"]}, "career-growth": {"roles": ["Management trainee and graduate programmes (banks, GLCs, FMCG)", "Audit and advisory at a Big Four", "Sales roles with a clear ladder from executive to manager", "Consulting", "Tech roles in companies with published job levels", "Operations and retail management tracks (store → area → region)"], "companies": ["Companies with a training budget and visible promotion paths", "Fast-growing companies where new teams open every year", "MNCs with regional mobility", "Firms that promote from within and say so"], "red_flags": ["A flat company where the next manager is the boss’s son", "“We’ll see” when you ask about a promotion timeline", "No training budget, no mentor, no reviews"], "check": ["Look for a career path or learning section on the profile", "Count how many people on LinkedIn got promoted inside the company", "Ask: “Where were the last two people in this role promoted to?”"]}, "social-connection": {"roles": ["Sales, account management and client servicing", "Events, hospitality and F&B management", "HR, people & culture and employer branding", "Customer success and community management", "Teaching, training and facilitation", "Agency account servicing"], "companies": ["Close-knit teams where lunch is a group activity", "Companies with a real social calendar, not just the annual dinner", "Hospitality, retail and events groups", "Agencies and sales teams with a strong team culture"], "red_flags": ["Everyone on headphones, lunch at the desk", "Team bonding = one Zoom quiz a year", "High turnover, so your friends keep leaving"], "check": ["Team photos and videos on the profile: do people look like they actually like each other?", "Look for team activities, sports clubs, a pantry people use", "Ask: “What does the team do together outside of work?”"]}, "wealth": {"roles": ["Sales with commission: property, insurance, B2B, medical devices", "Finance, banking and treasury", "Tech and enterprise sales", "Oil & gas, engineering and quantity surveying", "In-demand tech: data, cybersecurity, cloud", "Trading and procurement"], "companies": ["Oil & gas, banks and MNCs that pay above market", "Commission-heavy sales organisations with uncapped earnings", "Companies that publish salary ranges and bonus structures", "Firms with EPF above the statutory rate, medical, dental and a 13th month"], "red_flags": ["“Competitive salary” with no number", "Bonus “depending on company performance” with no track record", "Overtime that is expected but never paid"], "check": ["A salary range stated in the job ad", "The benefits section: EPF rate, medical, bonus months", "Ask: “What did the average person in this role earn last year, all in?”"]}}, "cards": {"10-min-slow-malaysia-time-clock": "You want work that matters, people you actually like, and a ladder you can climb at your own pace. An NGO, a university, a healthcare group or a GLC with a strong team culture suits you far better than a cut-throat sales floor.", "a-best-boss-mug": "You want to build something, get promoted for it, and get paid for it. A scale-up, a corporate innovation team or a commission-driven role in a growing company; not a sleepy department where nothing changes.", "bantal-kerja-stress": "You want to grow by fixing things that matter. Social enterprises, edtech and healthtech startups, or the sustainability team inside a big corporate give you both the mission and the room to move up.", "bilik-karaoke": "You want a workplace that is fun, flexible and pays properly. A tech company or agency with a proper team culture and hybrid days, not a quiet corporate floor where everyone eats lunch at their desk.", "chill-zone-takde-boss": "You want freedom, friends and a bit of chaos. Small startups, creative agencies and remote-first teams where nobody counts your hours but everyone shows up for mamak after work.", "employee-of-the-month-photo": "You want recognition, a good team and a good paycheck. Sales teams with a real ladder, retail or F&B management tracks, and companies that celebrate wins loudly and pay for them.", "expired-hand-sanitizer": "You want to keep moving: new things to build, the flexibility to do it your way, and promotions that follow. Scale-ups and tech teams with clear levels, not a legacy company still printing memos.", "fake-plastic-plant": "You want meaningful work, a modern culture and a path forward. Education, healthcare and impact-driven companies that have grown up enough to have flexi hours and a training budget.", "gambar-perdana-menteri-kat-reception": "You want a respected name, interesting people and room to try things. The business development or partnerships side of a big brand, a well-known agency, or a GLC’s new-ventures team.", "gambar-team-lama": "You want a company you are proud to name, colleagues who become old friends and a steady climb. Established MNCs, banks and GLCs with graduate programmes and long-tenured teams.", "high-resolution-monitor": "You want to do good, with good people, in a place that treats adults like adults. NGOs and social enterprises, modern healthcare or education groups, and purpose-driven tech teams.", "jacket-nampak-pro": "You want to make a difference and be rewarded for it. ESG and sustainability roles in banks and plantation groups, healthcare management, or a fast-growing impact company that pays properly.", "kafe-mahal-depan-office": "You want the good brand, the good people and the good money. Client-facing roles at a prestigious firm: consulting, private banking, luxury and hospitality groups, or a big-name agency.", "kaktus-separuh-mati": "You want flexibility, progress and a fair wage, and you will survive anything to get there. Tech companies and MNC regional hubs with hybrid work, published job levels and real salary bands.", "kalendar-penuh": "You want to be busy with work that matters, at a name people respect, and to move up for it. GLCs, public-sector agencies, universities, hospitals and the sustainability teams of big corporates.", "kanteen-with-free-food": "You want generous, modern and purpose-driven, and to be paid fairly for sharing the load. Impact companies that actually have money: fintech for the underserved, healthcare, well-funded social enterprises.", "kereta-mpv-chairman": "You want status, deals and money. Business development at a big brand, property and corporate sales, family conglomerates expanding into new businesses, or a bank’s new-ventures arm.", "keyboard-mechanical-orang-extra": "You want to build cool things, your way, for good money. Product and engineering roles at funded startups and tech companies, or tech sales where the commission is uncapped.", "kopi-3-in-1-with-soymilk": "You want a respected name that still moves fast and works flexibly. The digital or innovation arm of a bank, telco or established brand, or an MNC regional hub with startup energy.", "kotak-tisu-baru": "You want a supportive team, flexibility and a clear way up. Modern companies with real people & culture teams, hybrid tech firms, and agencies that promote from within.", "marker-pen-hampir-habis-ink": "You want to make your name by building something at a company people recognise. Management trainee programmes that rotate you into new businesses, consulting, or a big brand’s growth team.", "meja-ping-pong": "You want fun, hustle and commission. Startups with a strong team vibe, tech or B2B sales floors with uncapped earnings, and events or agency teams that work hard and play hard.", "office-moodboard": "You want a respected, modern company where you can climb. MNC regional offices, design-led tech companies and established brands with hybrid policies and visible career paths.", "overcrowded-elevator": "You want to be in the middle of things, with people, doing good. Community-driven startups, NGOs, events and partnerships roles where knowing everyone is the job.", "pantri-legen-dary": "You want to keep a team going while building something and moving up. Operations and people roles in scale-ups, agencies, hospitality groups and fast-growing SMEs.", "petty-cash-box-baru-top-up": "You want a good name, a modern culture and to be paid well. MNC regional hubs, fintechs backed by big banks, and established tech companies with proper benefits.", "poster-inspirasi-di-pintu-tandas": "You want to build things that matter and get paid for it. Fintech and healthtech startups, social enterprises with real revenue, and corporate sustainability ventures.", "projector-bunyi-kapcai": "You want to be seen, at a company people know, with people you like. Marketing, events and comms roles at big brands, well-known agencies, media and hospitality groups.", "recycle-bin": "You want to do good at a respected, modern organisation. ESG teams in listed companies, the foundations of big corporates, universities, and purpose-led MNCs with flexible work.", "the-only-scissors-in-the-office": "You want to be useful to people and fairly paid for it. Customer success, HR, healthcare and account management in companies that look after their staff and say thank you in ringgit.", "thermometer-zaman-covid": "You want to step up when it counts, at a name that matters, for a cause that matters. Public-sector and GLC transformation teams, and the health or sustainability ventures of big corporates.", "tin-biskut-last-piece": "You want to give, to belong and to be proud of where you work. Foundations, universities, hospitals and long-established companies with a strong giving culture and close teams.", "tong-sampah-kosong": "You want to fix things, do good and work your own way. Social enterprises, climate and sustainability startups, and remote-first impact teams.", "vending-machine-jual-kopi-mahal": "You want to do good, at a good name, for good money. ESG and sustainability roles in banks and plantation groups, healthcare groups, and well-funded foundations.", "you-touch-you-die-sticky-note": "You want the title, the climb and the paycheck. Banks, Big Four, consulting and MNC graduate programmes where the ladder is visible and the bonus is real."}}};
+const CONFIG = {
+  basePath: '/workpersonality',
+  publicOrigin: 'https://joannteoh-prog.github.io',
+  apiBase: null,   // static staging copy: no Worker   // bundled Cloudflare Worker: result · stats · team
+  signup: 'end',                     // 'end' = answer first, name + email to reveal · 'start' = Typeform order
+  exploreUrl: 'https://my.hiredly.com/companies',
+  jobsUrl: 'https://my.hiredly.com/jobs',
+  employerUrl: 'https://employer.hiredly.com/register/?country=my&env=prod&origin=jobseeker',
+  utm: 'utm_source=work_personality_test&utm_medium=app&utm_campaign=work_persona_v3'
+};
+const HASH_MODE = (()=>{ try { return !location.pathname.startsWith(CONFIG.basePath) || location.protocol==='file:'; } catch(e){ return true; } })();
+const DEMO = HASH_MODE || !CONFIG.apiBase;   // no Worker behind the page (preview or static staging): counts and team boards live in this browser only
+const ASSET = HASH_MODE ? 'assets/' : CONFIG.basePath + '/assets/';
+const PILLARS = Object.fromEntries(DATA.pillars.map(p=>[p.id,p]));
+const PORDER = DATA.pillars.map(p=>p.id);
+const LETTER = DATA.profile.letters, SMAP = DATA.profile.scenario_map;
+const PCOLOR = id => `var(--p-${id})`;
+const PHEX = {'prestige':'#5B47C9','entrepreneurism':'#222222','altruism':'#2FB673','progressive-culture':'#3D52C4','career-growth':'#8A3FC4','social-connection':'#F05A45','wealth':'#6B6B6B'};
+const PSVG = {
+ 'prestige':'<svg viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16H5zm3-12h2V7H8v2zm0 4h2v-2H8v2zm0 4h2v-2H8v2zm6-8h2V7h-2v2zm0 4h2v-2h-2v2zm0 4h2v-2h-2v2z"/></svg>',
+ 'entrepreneurism':'<svg viewBox="0 0 24 24"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2zm2 12.5V16h-4v-1.5l-.6-.4A5 5 0 1 1 14.6 14l-.6.5z"/></svg>',
+ 'altruism':'<svg viewBox="0 0 24 24"><path d="M12 3a1 1 0 0 1 1 1v1h5l3 7a4 4 0 0 1-8 0l2.3-5H13v11h4v2H7v-2h4V7H8.7L11 12a4 4 0 0 1-8 0l3-7h5V4a1 1 0 0 1 1-1zM5 12h4L7 7.4 5 12zm10 0h4l-2-4.6L15 12z"/></svg>',
+ 'progressive-culture':'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm-3.5-9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm7 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM7.5 14h9a4.5 4.5 0 0 1-9 0z"/></svg>',
+ 'career-growth':'<svg viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4V4a2 2 0 0 1 2-2zm0 4h4V4h-4v2zm-6 7h16V8H4v5zm0 2v4h16v-4H4z"/></svg>',
+ 'social-connection':'<svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm0 2c-3.3 0-7 1.7-7 4v3h14v-3c0-2.3-3.7-4-7-4zm9.5-9a3 3 0 0 0-2.4 1.2l-.1.2-.1-.2A3 3 0 0 0 11 6.3c0 .5.1 1 .4 1.4L16 12l4.6-4.3c.3-.4.4-.9.4-1.4a3 3 0 0 0-2.5-2.3z"/></svg>',
+ 'wealth':'<svg viewBox="0 0 24 24"><path d="M9 2h6l1 3h-8l1-3zm-2.6 5h11.2C19.6 9.8 21 13 21 16a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6c0-3 1.4-6.2 3.4-9zm5.1 3v1.1c-1.3.2-2.3 1-2.3 2.2 0 1.3 1 1.9 2.6 2.3 1.1.3 1.5.5 1.5.9 0 .5-.5.8-1.3.8-.9 0-1.5-.3-1.6-1H8.8c.1 1.3 1.1 2.1 2.7 2.4V20h1.3v-1.3c1.4-.2 2.4-1 2.4-2.3 0-1.4-1-2-2.7-2.4-1-.3-1.4-.5-1.4-.9s.4-.7 1.1-.7c.8 0 1.3.3 1.4.9h1.6c-.1-1.2-1-2-2.4-2.2V10h-1.3z"/></svg>'
+};
+const CHARM = {'Mechanical Keyboard':'⌨️','Essential Oil Diffuser':'🌫️','Noise-Cancelling Headphones':'🎧','Inspiring Mug':'☕','Company Credit Card':'💳','Blue Light Glasses':'👓','Fidget Cube':'🎲','Secret Snack Stash':'🍪','Powerbank':'🔋'};
+const CARDS = DATA.cards; const BY = Object.fromEntries(CARDS.map(c=>[c.slug,c]));
+const SORTED = [...CARDS].sort((a,b)=>a.name.localeCompare(b.name));
+const Q = DATA.questions;
+const app = document.getElementById('app');
+const esc = s => String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const art = c => c.article ? c.article+' ' : '';
+const front = c => `${ASSET}cards/${c.slug}-front.webp`, back = c => `${ASSET}cards/${c.slug}-back.webp`;
+const pico = (id,sm) => `<span class="pico${sm?' sm':''}" style="background:${PCOLOR(id)}">${PSVG[id]}</span>`;
+const ext = url => url + (url.includes('?')?'&':'?') + CONFIG.utm;
+const store = { get(k){ try { return JSON.parse(sessionStorage.getItem(k)||'null'); } catch(e){ return null; } }, set(k,v){ try { sessionStorage.setItem(k, JSON.stringify(v)); } catch(e){} }, del(k){ try { sessionStorage.removeItem(k); } catch(e){} } };
+const local = { get(k){ try { return JSON.parse(localStorage.getItem(k)||'null'); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+
+/* ---------- router ---------- */
+const toToken = path => path.replace(/^\//,'').replace(/\//g,'~') || 'home';
+const fromToken = tok => '/' + (tok==='home' ? '' : tok.replace(/~/g,'/'));
+/* In preview (hash) mode the route lives in a variable, so navigation never depends on the frame letting the URL change. */
+let memPath = null;
+function currentPath(){
+  if (HASH_MODE){ if (memPath) return memPath; let h=''; try { h=(location.hash||'').slice(1); } catch(e){} return fromToken(h||'home'); }
+  let p = location.pathname.slice(CONFIG.basePath.length).replace(/\/index\.html$/,'').replace(/\/$/,'');
+  return p || '/';
+}
+const href = path => HASH_MODE ? '#'+toToken(path) : CONFIG.basePath + (path==='/'?'/':path);
+const publicUrl = path => HASH_MODE ? location.href.split('#')[0] + href(path) : CONFIG.publicOrigin + href(path);
+function go(path){
+  if (HASH_MODE){ memPath = path; try { history.replaceState(null, '', '#'+toToken(path)); } catch(e){} route(); return; }
+  try { history.pushState({}, '', href(path)); } catch(e){} route();
+}
+window.addEventListener('hashchange', ()=>{ if (HASH_MODE){ memPath = null; route(); } });
+window.addEventListener('popstate', ()=>{ if (!HASH_MODE) route(); });
+document.addEventListener('click', e=>{
+  const a = e.target.closest('a[data-link]'); if (!a) return;
+  if (e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+  e.preventDefault(); go(a.getAttribute('data-link'));   // handled in code in both modes: the preview frame swallows plain #links
+});
+const L = (path, label, cls='') => `<a href="${href(path)}" data-link="${path}" class="${cls}">${label}</a>`;
+
+function route(){
+  document.onkeydown = null;
+  const p = currentPath(); let m;
+  document.title = 'Work Personality Test · Hiredly';
+  if (p==='/') return renderHome();
+  if (p==='/test') return renderTest();
+  if (p==='/personalities') return renderCatalogue();
+  if (p==='/pillars') return renderPillars();
+  if (p==='/compare') return renderCompare(null,null);
+  if (p==='/team') return renderTeamHome();
+  if ((m=p.match(/^\/personalities\/([a-z0-9-]+)$/)) && BY[m[1]]) return renderCard(BY[m[1]], false);
+  if ((m=p.match(/^\/result\/([a-z0-9-]+)$/)) && BY[m[1]]) return renderCard(BY[m[1]], true);
+  if ((m=p.match(/^\/pillars\/([a-z-]+)$/)) && PILLARS[m[1]]) return renderPillar(PILLARS[m[1]]);
+  if ((m=p.match(/^\/compare\/([a-z0-9-]+)\/([a-z0-9-]+)$/)) && BY[m[1]] && BY[m[2]]) return renderCompare(BY[m[1]], BY[m[2]]);
+  if ((m=p.match(/^\/team\/([a-z0-9-]+)\/join$/))) { store.set('wpt.team', m[1]); return go('/test'); }
+  if ((m=p.match(/^\/team\/([a-z0-9-]+)$/))) return renderTeam(m[1]);
+  return renderHome();
+}
+
+/* ---------- state ---------- */
+const state = { name:'', email:'', answers:[], step:0 };
+try { const s = local.get('wpt.session'); if (s) Object.assign(state,{name:s.name||'',email:s.email||''}); } catch(e){}
+const save = () => local.set('wpt.session', {name:state.name,email:state.email});
+
+/* ---------- scoring ----------
+   The Typeform's own table: every card has an 8-scene signature (wants answer 0, wants answer 1, or 2 = doesn't mind).
+   Most points wins. Ties: more exact matches, then a stable hash of the email, so all 35 cards are reachable and the
+   same person always gets the same card. (The Typeform broke ties by list order → Bantal Kerja Stress was 22% of results.) */
+function scoreAnswers(answers, seed){
+  const rows = CARDS.map((c,i)=>({ i,
+    total: c.pattern.reduce((s,p,q)=> s + ((p===2 || p===answers[q]) ? 1 : 0), 0),
+    exact: c.pattern.reduce((s,p,q)=> s + (p===answers[q] ? 1 : 0), 0) }));
+  rows.sort((a,b)=> (b.total-a.total) || (b.exact-a.exact) || (a.i-b.i));
+  const tied = rows.filter(r => r.total===rows[0].total && r.exact===rows[0].exact);
+  let h=0; for (const ch of String(seed||'')) h=(h*31+ch.charCodeAt(0))>>>0;
+  return { card: CARDS[tied[h % tied.length].i], matched: rows[0].total };
+}
+/* which scene choices pointed at each pillar (shown as "why" under the pillar) */
+function evidence(answers){
+  const by = {}; PORDER.forEach(p=>by[p]=[]);
+  SMAP.forEach((pair,q)=>{ if (answers && answers[q]!=null){ const p=pair[answers[q]]; by[p].push({scene:Q[q].title, pick:Q[q].choices[answers[q]].title}); } });
+  return by;
+}
+
+/* ---------- api ---------- */
+async function api(path, opts){ const r = await fetch(CONFIG.apiBase + path, opts); if (!r.ok) throw new Error('api '+r.status); return r.json(); }
+async function submitResult(payload){
+  if (DEMO){
+    const q = local.get('wpt.results')||[]; q.push(payload); local.set('wpt.results', q.slice(-50));
+    const counts = local.get('wpt.demo_counts')||{}; counts[payload.slug]=(counts[payload.slug]||0)+1; local.set('wpt.demo_counts', counts);
+    if (payload.team_id){ const teams = local.get('wpt.teams')||{}; const t = teams[payload.team_id]; if (t){ t.members.push({first_name:(payload.name||'').split(' ')[0], slug:payload.slug, code:payload.type_code, taken_at:payload.taken_at}); local.set('wpt.teams', teams); } }
+    console.info('[WPT] demo mode, result kept locally:', payload); return {ok:true, demo:true};
+  }
+  try { return await api('/result',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true}); } catch(e){ return {ok:false,error:String(e)}; }
+}
+let liveStats = null;
+async function getStats(){
+  if (liveStats) return liveStats;
+  const base = { total: DATA.stats.total, by: {...DATA.stats.by_slug} };
+  if (DEMO){ const d = local.get('wpt.demo_counts')||{}; for (const k in d){ base.by[k]=(base.by[k]||0)+d[k]; base.total+=d[k]; } liveStats = base; return base; }
+  try { const s = await api('/stats'); for (const k in s.by_slug){ base.by[k]=(base.by[k]||0)+s.by_slug[k]; } base.total += s.total||0; } catch(e){}
+  liveStats = base; return base;
+}
+function rarityHTML(stats, slug){
+  const n = stats.by[slug]||0, pct = stats.total ? 100*n/stats.total : 0;
+  const lvl = n===0 ? 'first' : pct<1.5 ? 'rare' : pct<4 ? 'uncommon' : 'common';
+  const label = {first:'First ever', rare:'Rare', uncommon:'Uncommon', common:'Popular'}[lvl];
+  const text = n===0 ? `<b>Nobody</b> has got this card before you. Not one person out of ${stats.total.toLocaleString()}.`
+    : pct<0.1 ? `Only <b>${n}</b> of ${stats.total.toLocaleString()} people ever got this card. Fewer than 1 in 1,000.`
+    : `<b>${pct<1?pct.toFixed(1):Math.round(pct)}%</b> of ${stats.total.toLocaleString()} people got this card${n<50?` (only ${n} of them)`:''}.`;
+  return `<span class="rarity"><span class="lvl ${lvl==='rare'||lvl==='first'?'rare':''}">${label}</span><span>${text}</span></span>`;
+}
+
+/* ---------- chrome ---------- */
+const nav = (on) => `<header class="nav"><div class="wrap">
+  <a class="brand" href="${href('/')}" data-link="/"><span class="mark">W</span><span>Work Personality Test<small>by Hiredly</small></span></a>
+  <nav class="nav-links">${L('/personalities','Personalities',on==='personalities'?'on':'')}${L('/pillars','The 7 pillars',on==='pillars'?'on':'')}${L('/compare','Compare',on==='compare'?'on':'')}${L('/team','Teams',on==='team'?'on':'')}${L('/test','Take the test','cta')}</nav>
+</div></header>`;
+const footer = () => `<footer><div class="wrap">
+  <div><p style="font-weight:700;color:var(--ink);margin-bottom:8px">Hiredly</p><p>Hiredly is a leading recruitment platform in Malaysia, specialising in professional and executive talent. Our rich-media job portal helps employers of all sizes build their brand and attract top-tier candidates. With AI-powered Job Discovery and deeper insights into company culture, jobseekers can find the right fit faster.</p><p style="margin-top:10px">© 2014–2026 Agensi Pekerjaan Wobb Sdn. Bhd.</p></div>
+  <div class="links"><a href="https://my.hiredly.com/about-us" target="_blank" rel="noopener">About Us</a><a href="https://my.hiredly.com/jobs" target="_blank" rel="noopener">Find Jobs</a><a href="https://my.hiredly.com/companies" target="_blank" rel="noopener">Companies</a><a href="${CONFIG.employerUrl}" target="_blank" rel="noopener">Start Hiring</a><a href="https://x.hiredly.com/" target="_blank" rel="noopener">Hiredly X</a><a href="https://my.hiredly.com/advice" target="_blank" rel="noopener">Advice</a><a href="https://my.hiredly.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><a href="https://my.hiredly.com/terms-and-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a></div>
+</div></footer>`;
+const ctaBand = () => `<section class="band tight"><div class="wrap"><div class="cta-band"><div><h2>So, what's your work personality?</h2><p>Eight very Malaysian scenes, two minutes, one brutally accurate office item. Free, and your result is saved to your Hiredly profile.</p></div>${L('/test','Take the test','btn btn-primary')}</div>
+  <div class="emp"><div><b>Hiring? Show candidates what it's really like to work with you.</b><span>Hiredly company profiles carry your story, culture, photos and videos, so the right people recognise themselves before they apply.</span></div><a class="btn btn-ink btn-sm" href="${ext(CONFIG.employerUrl)}" target="_blank" rel="noopener">Talk to Hiredly</a></div></div></section>`;
+function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove('show'),2400); }
+const toTop = () => window.scrollTo(0,0);
+const tile = c => `<a class="tile" href="${href('/personalities/'+c.slug)}" data-link="/personalities/${c.slug}"><img loading="lazy" src="${front(c)}" alt="${esc(c.name)} card" width="639" height="1052"><b>${esc(c.name)}</b><span>${esc(c.tagline)}</span><span class="meta"><span class="code">${c.code}</span><span class="dots">${c.pillars.map(p=>`<i style="background:${PCOLOR(p)}" title="${esc(PILLARS[p].name)}"></i>`).join('')}</span></span></a>`;
+const typeBadge = c => `<span class="typecode" title="Your three pillars: ${c.pillars.map(p=>PILLARS[p].name).join(', ')}"><small>TYPE</small>${c.code}</span>`;
+const companiesBlock = (isResult) => `<div class="next"><h2>Now go look at the companies, not just the job titles</h2><p class="lead" style="font-size:16px">Every company on Hiredly has a profile: their story, what they say they stand for, photos and videos of the actual office and team. Read a few with your pillars in mind and you will feel quickly which ones match what you're looking for.</p>
+  <div class="share-row"><a class="btn btn-primary" href="${ext(CONFIG.exploreUrl)}" target="_blank" rel="noopener">Explore company profiles</a><a class="btn btn-ghost" href="${ext(CONFIG.jobsUrl)}" target="_blank" rel="noopener">Browse jobs</a>${isResult?L('/test','Retake the test','btn btn-ghost'):''}</div></div>`;
+
+function wheelSVG(active){
+  const n=7, R=150, r=62, cx=170, cy=170; let out='';
+  PORDER.forEach((id,i)=>{
+    const a0=(i/n)*2*Math.PI - Math.PI/2, a1=((i+1)/n)*2*Math.PI - Math.PI/2, g=0.035;
+    const p=(ang,rad)=>[cx+rad*Math.cos(ang), cy+rad*Math.sin(ang)];
+    const [x0,y0]=p(a0+g,R),[x1,y1]=p(a1-g,R),[x2,y2]=p(a1-g,r),[x3,y3]=p(a0+g,r);
+    const on = !active || active.includes(id);
+    out+=`<path d="M${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1} L${x2} ${y2} A${r} ${r} 0 0 0 ${x3} ${y3} Z" fill="${PCOLOR(id)}" opacity="${on?1:.18}"/>`;
+    const [tx,ty]=p((a0+a1)/2,(R+r)/2);
+    out+=`<g transform="translate(${tx-12} ${ty-12})" fill="#fff" opacity="${on?1:.5}">${PSVG[id].replace('<svg viewBox="0 0 24 24">','<svg viewBox="0 0 24 24" width="24" height="24">')}</g>`;
+  });
+  return `<svg class="wheel" viewBox="0 0 340 340" role="img" aria-label="Hiredly's 7 Employer Branding Pillars">${out}<circle cx="${cx}" cy="${cy}" r="${r-8}" fill="var(--paper)"/><text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="var(--ink)">7</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" letter-spacing="1.5" fill="var(--muted)">PILLARS</text></svg>`;
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+  const fan = ['bilik-karaoke','kalendar-penuh','bantal-kerja-stress','jacket-nampak-pro','kaktus-separuh-mati'].map(s=>BY[s]);
+  const preview = ['marker-pen-hampir-habis-ink','meja-ping-pong','petty-cash-box-baru-top-up','overcrowded-elevator','tong-sampah-kosong','kereta-mpv-chairman'].map(s=>BY[s]);
+  const faq = [
+    ['How long does it take?','About two minutes: 8 short scenes from one very Malaysian workday, two choices each. You only type your name and email at the end.'],
+    ['Is it free?','Yes. Your result is saved to a free Hiredly profile.'],
+    ['What do you do with my email?','We create (or find) your Hiredly jobseeker profile and attach your work personality to it. No spam list. You can delete your account any time.'],
+    ['Is this actually scientific?','It is a light-hearted test built on a serious frame: Hiredly’s 7 Employer Branding Pillars, the traits that describe a company culture. Each card is a combination of three pillars, and your answers decide which three fit you.'],
+    ['Can I get a different card?','Retake it any time. Answer honestly, not aspirationally. There are 35 cards and every single one can be won.'],
+    ['Why office items?','Because “ENFP” does not get sent to the group chat. “Bantal Kerja Stress” does.']
+  ];
+  app.innerHTML = nav('home') + `
+  <section class="hero"><div class="wrap">
+    <div>
+      <p class="eyebrow">Free · 2 minutes · 35 possible results</p>
+      <h1 style="margin-top:14px"><em>Probably</em> the most popular work personality test in Malaysia</h1>
+      <p class="lead" style="margin-top:18px">One workday in KL, eight small decisions, and we tell you exactly which office item you are, and which kind of workplace you would actually thrive in. Chaotically accurate.</p>
+      <div class="actions">${L('/test','Take the test','btn btn-primary')}${L('/personalities','Browse the 35 personalities','btn btn-ghost')}</div>
+      <p class="fine">Warning: this is the light-hearted version. Side effects include mild offence. 😄</p>
+      <div class="facts"><div class="fact"><b class="tabnum">30,000+</b><span>Malaysians tested</span></div><div class="fact"><b>35</b><span>personalities</span></div><div class="fact"><b>7</b><span>workplace pillars behind it</span></div></div>
+    </div>
+    <div class="fan" aria-hidden="true">${fan.map(c=>`<img src="${front(c)}" alt="">`).join('')}</div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><p class="eyebrow">How it works</p><h2>One workday. Eight decisions. One card.</h2></div>
+    <div class="steps">
+      <article class="stepc"><div class="art"><img src="${ASSET}questions/q1.webp" alt=""></div><div class="body"><span class="n c-purple">STEP 01</span><h3>Live through a KL workday</h3><p>Your alarm blares. The MRT, the nasi lemak aunty, the lounge versus your desk, the CKT uncle's deal. Eight scenes, two choices each. Pick whichever is really you.</p></div></article>
+      <article class="stepc"><div class="art tint t-coral"><img class="cardmini two" src="${front(BY['recycle-bin'])}" alt=""><img class="cardmini one" src="${front(BY['bilik-karaoke'])}" alt=""><img class="cardmini three" src="${front(BY['kalendar-penuh'])}" alt=""></div><div class="body"><span class="n c-coral">STEP 02</span><h3>Get your card</h3><p>One of 35 office items, roasted lovingly, with the three workplace pillars that drive you and a share image made for Instagram Stories and WhatsApp.</p></div></article>
+      <article class="stepc"><div class="art tint t-green">${wheelSVG().replace('class="wheel"','class="wheel" style="width:170px"')}</div><div class="body"><span class="n c-green">STEP 03</span><h3>Find a company that fits</h3><p>Read company profiles on Hiredly with your pillars in mind: their story, culture, photos and videos. You will feel quickly which ones match.</p></div></article>
+    </div>
+  </div></section>
+
+  <section class="band paper"><div class="wrap">
+    <div class="pillars">
+      ${wheelSVG()}
+      <div>
+        <p class="eyebrow">The science bit</p>
+        <h2 style="font-size:clamp(26px,4vw,40px);margin:10px 0 14px">Yes, there's <em style="color:var(--coral-ink);font-weight:400">some</em> science behind it</h2>
+        <p class="lead" style="margin-bottom:22px">The test is built on Hiredly's 7 Employer Branding Pillars, the traits you find in companies and their work culture. Every company typically has 2 to 3 dominant pillars, and so do you. 35 personalities is exactly every way of picking three pillars out of seven. There is no best pillar; the dream is a workplace whose pillars match your values.</p>
+        <div class="plist">${DATA.pillars.map(p=>`<a class="pcard" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}">${pico(p.id)}<span><b>${esc(p.name)} <span class="code" style="font-size:11px;letter-spacing:.1em;color:var(--muted)">${LETTER[p.id]}</span></b><span>${esc(p.blurb)}</span></span></a>`).join('')}</div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><p class="eyebrow">The catalogue</p><h2>Meet a few of the 35 personalities</h2><p class="lead">Each one is a real office item, lovingly roasted. Tap any card to read its full personality.</p></div>
+    <div class="grid">${preview.map(tile).join('')}</div>
+    <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">${L('/personalities','See all 35 personalities','btn btn-ink')}${L('/compare','Compare two personalities','btn btn-ghost')}${L('/team','Make a team board','btn btn-ghost')}</div>
+  </div></section>
+
+  <section class="band paper"><div class="wrap">
+    <div class="head"><p class="eyebrow">Questions people ask</p><h2>Before you start</h2></div>
+    <div class="faq">${faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><div class="a">${esc(a)}</div></details>`).join('')}</div>
+  </div></section>
+  ${ctaBand()}` + footer();
+  toTop();
+}
+
+/* ---------- catalogue ---------- */
+let catFilter = null;
+function renderCatalogue(keepScroll){
+  document.title = 'The 35 Work Personalities · Hiredly';
+  const list = catFilter ? SORTED.filter(c=>c.pillars.includes(catFilter)) : SORTED;
+  app.innerHTML = nav('personalities') + `
+  <section class="band"><div class="wrap">
+    <div class="head"><p class="eyebrow">The catalogue</p><h2>The 35 Work Personalities</h2><p class="lead">Filter by the pillar you care about most, or just scroll and find the one that is painfully you. The three letters under each card are its pillar type.</p></div>
+    <div class="chips"><button class="chip ${!catFilter?'on':''}" data-f="">All 35</button>${DATA.pillars.map(p=>`<button class="chip ${catFilter===p.id?'on':''}" data-f="${p.id}"><span class="dot" style="background:${PCOLOR(p.id)}"></span>${esc(p.name)}</button>`).join('')}</div>
+    <p class="muted" style="font-size:13px;margin-bottom:16px">${list.length} personalit${list.length===1?'y':'ies'}${catFilter?` with <b>${esc(PILLARS[catFilter].name)}</b> as one of their pillars`:''}</p>
+    <div class="grid">${list.map(tile).join('')}</div>
+  </div></section>${ctaBand()}` + footer();
+  app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ catFilter=b.dataset.f||null; renderCatalogue(true); });
+  if (!keepScroll) toTop();
+}
+
+/* ---------- pillars ---------- */
+function renderPillars(){
+  document.title = "Hiredly's 7 Employer Branding Pillars";
+  app.innerHTML = nav('pillars') + `
+  <section class="band"><div class="wrap">
+    <div class="pillars">${wheelSVG()}<div><p class="eyebrow">The science bit</p><h2 style="font-size:clamp(26px,4vw,40px);margin:10px 0 14px">The 7 Employer Branding Pillars</h2><p class="lead">All companies typically have 2 to 3 dominant pillars, the values they prioritise most. Every pillar has its own strengths, and there is no one-size-fits-all. What we like about a company is subjective to our own values. The dream is to work somewhere whose pillars and your values align.</p></div></div>
+    <div class="plist" style="margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">${DATA.pillars.map(p=>`<a class="pcard" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}" style="padding:20px">${pico(p.id)}<span><b style="font-size:18px;font-family:var(--font-head)">${esc(p.name)}</b><span style="font-size:14px;color:var(--ink-2);display:block;margin-top:6px">${esc(p.short)}</span><span style="display:block;margin-top:10px;font-weight:600;color:var(--purple)">${CARDS.filter(c=>c.pillars.includes(p.id)).length} personalities →</span></span></a>`).join('')}</div>
+  </div></section>${ctaBand()}` + footer();
+  toTop();
+}
+function renderPillar(p){
+  document.title = `${p.name} · Work Personality Test`;
+  const list = SORTED.filter(c=>c.pillars.includes(p.id));
+  app.innerHTML = nav('pillars') + `
+  <section class="phero" style="background:${PCOLOR(p.id)}"><div class="wrap"><span class="pico">${PSVG[p.id]}</span><div><a class="back" href="${href('/pillars')}" data-link="/pillars">← All 7 pillars</a><p class="eyebrow" style="color:rgba(255,255,255,.75);margin-top:10px">Pillar ${LETTER[p.id]} of 7</p><h1>${esc(p.name)}</h1><p class="ptag">${esc(p.tagline)}</p></div></div></section>
+  <section class="band" style="padding-top:28px"><div class="wrap narrow">
+    ${secNav([['what','What it is'],['inyou','In you'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['people','Personalities']])}
+    <section class="sec" id="s-what"><h2>What it is</h2><p class="lead">${esc(p.short)}</p><p class="lead" style="margin-top:12px">${esc(p.long)}</p></section>
+    <section class="sec" id="s-inyou"><h2>If this is one of your pillars</h2>
+      <article class="pil" style="--pc:${PCOLOR(p.id)}"><h4>How it shows up at work</h4><p>${esc(p.at_work)}</p><h4>What you need from a company</h4><p>${esc(p.needs)}</p><h4>Watch out</h4><p>${esc(p.shadow)}</p></article></section>
+    <section class="sec" id="s-strengths"><h2>Strengths &amp; watch-outs</h2>${strengthsHTML([p.id], 9)}</section>
+    <section class="sec" id="s-career"><h2>Career paths</h2>${careerPathsHTML([p.id], 9, 9)}</section>
+    <section class="sec" id="s-lookfor"><h2>What to look for on a company profile</h2>${lookForHTML([p.id], 9, 9)}</section>
+    <section class="sec" id="s-people"><h2>${list.length} personalities carry ${esc(p.name)}</h2><p class="intro-line">Every one of them shares this pillar with you.</p><div class="grid">${list.map(tile).join('')}</div></section>
+  </div></section>${ctaBand()}` + footer();
+  bindSecNav();
+  toTop();
+}
+
+/* ---------- test ---------- */
+const stepsTotal = () => 1 + Q.length + 1;      // intro · 8 scenes · signup
+function stepKind(step){
+  const first = CONFIG.signup==='start', total = stepsTotal();
+  if (first){ if (step===0) return 'signup'; if (step===1) return 'intro'; return 'q'; }
+  if (step===0) return 'intro'; if (step===total-1) return 'signup'; return 'q';
+}
+const qIndex = step => step - (CONFIG.signup==='start' ? 2 : 1);
+function renderTest(){
+  document.title='Take the test · Work Personality Test';
+  const prog = store.get('wpt.progress');
+  state.answers=[]; state.step=0;
+  if (prog && prog.step>0){ Object.assign(state,{answers:prog.answers||[],step:prog.step}); renderTestStep(true); }
+  else renderTestStep();
+  toTop();
+}
+function persist(){ store.set('wpt.progress',{answers:state.answers,step:state.step}); }
+function renderTestStep(resumed){
+  const total = stepsTotal(), pct = Math.round((state.step/total)*100), kind = stepKind(state.step);
+  const team = store.get('wpt.team'); const teamName = team ? (teamLookupName(team)||'your team') : null;
+  let body='';
+  if (kind==='intro'){
+    body = `<div class="intro"><div><p class="eyebrow">Scene 1 of ${Q.length+1} · The morning</p><h2>${esc(DATA.intro.title)}</h2><div class="story">${DATA.intro.story.map(s=>`<p>${s}</p>`).join('')}<p class="ask">Ready? Let's see how your day goes.</p></div><button class="btn btn-primary" id="next">Start the day</button></div><img src="${ASSET}questions/intro.webp" alt="" width="720" height="1280"></div>`;
+  } else if (kind==='signup'){
+    const last = CONFIG.signup!=='start';
+    body = `<div class="reveal"><div>
+      <p class="eyebrow">${last?'Last step':'Before we start'}</p><h2 style="font-size:clamp(24px,3.6vw,38px);margin:8px 0 10px">${last?'Your card is ready.':'First, who are you?'}</h2>
+      <p class="lead" style="font-size:16px;margin-bottom:18px">${last?'Tell us who you are to reveal it. ':''}We save your result to your Hiredly profile. No Hiredly account yet? We'll create one with this email.</p>
+      <form class="form" id="signup" novalidate>
+        <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" value="${esc(state.name)}" required placeholder="e.g. Ashley Tan"><span class="err" id="e-name"></span></div>
+        <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" value="${esc(state.email)}" required placeholder="you@example.com"><span class="err" id="e-email"></span></div>
+        <p class="consent">By continuing you agree to Hiredly's <a href="https://my.hiredly.com/terms-and-conditions" target="_blank" rel="noopener">Terms</a> and <a href="https://my.hiredly.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+        <div><button class="btn btn-primary" type="submit">${last?'Reveal my work personality':'Start the test'}</button></div>
+      </form></div>
+      <div class="teaser"><img src="${front(BY['bilik-karaoke'])}" alt=""><span>?</span></div></div>`;
+  } else {
+    const qi = qIndex(state.step), q = Q[qi];
+    const story = q.story.slice(); const ask = story.length>1 && /\?\s*$/.test(story[story.length-1]) ? story.pop() : null;
+    body = `<div class="q"><div class="q-art"><img src="${ASSET}questions/q${qi+1}.webp" alt="" width="720" height="1280"></div><div>
+      <p class="meta">Scene ${qi+2} of ${Q.length+1}</p><h2>${esc(q.title)}</h2>
+      <div class="story">${story.map(s=>`<p>${s}</p>`).join('')}${ask?`<p class="ask">${ask}</p>`:''}</div>
+      <div class="choices">${q.choices.map((c,ci)=>`<button class="choice ${state.answers[qi]===ci?'picked':''}" data-pick="${ci}"><span class="em">${c.emoji}</span><span><b>${esc(c.title)}</b><span>“${esc(c.quote)}”</span></span><kbd>${ci+1}</kbd></button>`).join('')}</div>
+    </div></div>`;
+  }
+  app.innerHTML = nav() + `<section class="test"><div class="wrap narrow">
+    ${team && kind==='intro' ? `<div class="teamnote">You're taking this for <b>${esc(teamName)}</b>'s team board. Your card and first name will show on the board.</div>`:''}
+    ${resumed?`<div class="resume"><span>Welcome back. We kept your answers so far.</span><button class="linkish" id="restart" style="text-decoration:none;font-weight:600;color:var(--purple)">Start over instead</button></div>`:''}
+    <div class="progress" aria-label="Progress"><div class="bar"><i style="width:${pct}%"></i></div><span class="num tabnum">${pct}%</span></div>${body}
+    <div class="test-foot">${state.step>0?`<button class="linkish" id="back">← Back</button>`:'<span></span>'}<a class="linkish" href="${href('/')}" data-link="/">Exit test</a></div>
+  </div></section>`;
+  const backB = document.getElementById('back'); if (backB) backB.onclick = ()=>{ state.step--; persist(); renderTestStep(); };
+  const next = document.getElementById('next'); if (next) next.onclick = ()=>{ state.step++; persist(); renderTestStep(); toTop(); };
+  const rs = document.getElementById('restart'); if (rs) rs.onclick = ()=>{ store.del('wpt.progress'); renderTest(); };
+  const form = document.getElementById('signup');
+  if (form) form.onsubmit = (e)=>{
+    e.preventDefault();
+    const name=form.name.value.trim(), email=form.email.value.trim(); let ok=true;
+    document.getElementById('e-name').textContent = name.length>1 ? '' : (ok=false,'Please tell us your name.');
+    document.getElementById('e-email').textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? '' : (ok=false,'That email doesn\'t look right.');
+    if (!ok) return;
+    state.name=name; state.email=email; save();
+    if (CONFIG.signup==='start'){ state.step=1; persist(); renderTestStep(); toTop(); } else finishTest();
+  };
+  const pick = ci => {
+    state.answers[qIndex(state.step)] = ci;
+    const b=app.querySelector(`[data-pick="${ci}"]`); if (b) b.classList.add('picked');
+    setTimeout(()=>{ state.step++; persist(); if (CONFIG.signup==='start' && state.step===total) finishTest(); else { renderTestStep(); toTop(); } }, 200);
+  };
+  app.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>pick(Number(b.dataset.pick))));
+  document.onkeydown = (e)=>{ if (kind==='q' && (e.key==='1'||e.key==='2')) pick(Number(e.key)-1); };
+}
+function finishTest(){
+  document.onkeydown=null;
+  const {card, matched} = scoreAnswers(state.answers, state.email.toLowerCase());
+  const team = store.get('wpt.team');
+  const payload = { name:state.name, email:state.email, work_persona_name:card.name, work_persona_result: card.persona_code ? `work-persona-${card.persona_code}` : null, slug:card.slug, type_code:card.code, answers:state.answers.slice(), matched, team_id: team||null, source:'wpt-app', taken_at:new Date().toISOString() };
+  store.set('wpt.last', {slug:card.slug, name:state.name, answers:state.answers.slice(), team:team||null}); store.del('wpt.progress'); store.del('wpt.team');
+  liveStats = null;
+  submitResult(payload);
+  go('/result/'+card.slug);
+}
+
+/* ---------- share image (made in the browser, 1080×1920 story + 1080×1080 square) ---------- */
+function loadImg(src){ return new Promise((res,rej)=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=src; }); }
+function wrapText(ctx, text, maxW){ const words=text.split(' '), lines=[]; let cur=''; for (const w of words){ const t=cur?cur+' '+w:w; if (ctx.measureText(t).width>maxW && cur){ lines.push(cur); cur=w; } else cur=t; } if (cur) lines.push(cur); return lines; }
+function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+async function makeShareImage(c, firstName, fmt){
+  const W=1080, H= fmt==='square' ? 1080 : 1920;
+  const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const ctx=cv.getContext('2d');
+  const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#F6F4FB'); g.addColorStop(1,'#EFE9FB'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  const img = await loadImg(front(c)).catch(()=>null);
+  const serif='700 italic 0px Georgia'; ctx.textBaseline='top';
+  const eyebrow=(x,y,t,align='left')=>{ ctx.fillStyle='#E2503F'; ctx.font='700 26px Inter, sans-serif'; ctx.textAlign=align; ctx.fillText(t.toUpperCase().split('').join(String.fromCharCode(8202)), x, y); };
+  const chips=(x,y,align='left',size=1)=>{ ctx.font=`600 ${26*size}px Inter, sans-serif`; let cx=x; const items=c.pillars.map(p=>({p,w:ctx.measureText(PILLARS[p].name).width+ (62*size)})); const total=items.reduce((s,i)=>s+i.w+12*size,-12*size); if (align==='center') cx=x-total/2; for (const it of items){ ctx.fillStyle='#FFFFFF'; rrect(ctx,cx,y,it.w,44*size,22*size); ctx.fill(); ctx.fillStyle=PHEX[it.p]; ctx.beginPath(); ctx.arc(cx+22*size,y+22*size,12*size,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#222222'; ctx.textAlign='left'; ctx.fillText(PILLARS[it.p].name, cx+42*size, y+8*size); cx+=it.w+12*size; } };
+  const code=(x,y,align='left')=>{ ctx.font='800 28px Inter, sans-serif'; const t='TYPE  '+c.code.split('').join(' '); const w=ctx.measureText(t).width+40; const bx= align==='center'? x-w/2 : x; ctx.fillStyle='#222222'; rrect(ctx,bx,y,w,52,12); ctx.fill(); ctx.fillStyle='#FFFFFF'; ctx.textAlign='left'; ctx.fillText(t,bx+20,y+12); };
+  if (fmt==='square'){
+    const cw=400, ch=cw*1052/639, cx=72, cy=(H-ch)/2;
+    ctx.save(); ctx.shadowColor='rgba(34,34,34,.35)'; ctx.shadowBlur=40; ctx.shadowOffsetY=20; rrect(ctx,cx,cy,cw,ch,26); ctx.fillStyle='#fff'; ctx.fill(); ctx.restore();
+    if (img){ ctx.save(); rrect(ctx,cx,cy,cw,ch,26); ctx.clip(); ctx.drawImage(img,cx,cy,cw,ch); ctx.restore(); }
+    const tx=cx+cw+56, tw=W-tx-64; let y=150;
+    eyebrow(tx,y, firstName?`${firstName} is`:'I am'); y+=50;
+    ctx.fillStyle='#222222'; ctx.font='700 72px Georgia, serif'; ctx.textAlign='left';
+    for (const line of wrapText(ctx, `${art(c)}${c.name}`, tw)){ ctx.fillText(line,tx,y); y+=78; }
+    y+=14; ctx.fillStyle='#4A4A58'; ctx.font='400 30px Inter, sans-serif';
+    for (const line of wrapText(ctx, c.subtitle, tw).slice(0,4)){ ctx.fillText(line,tx,y); y+=42; }
+    y+=22; code(tx,y); y+=76; chips(tx,y,'left',.9);
+    ctx.fillStyle='#75758A'; ctx.font='600 26px Inter, sans-serif'; ctx.textAlign='left'; ctx.fillText('Find out yours', tx, H-150);
+    ctx.fillStyle='#512ACC'; ctx.font='800 34px Inter, sans-serif'; ctx.fillText('hiredly.com/workpersonality', tx, H-112);
+  } else {
+    eyebrow(W/2,120, firstName?`${firstName}'s work personality`:'My work personality','center');
+    ctx.fillStyle='#222222'; ctx.font='700 84px Georgia, serif'; ctx.textAlign='center';
+    let y=176; for (const line of wrapText(ctx, `${art(c)}${c.name}`, W-140).slice(0,3)){ ctx.fillText(line,W/2,y); y+=92; }
+    const ch=Math.min(980, 1500-y-40), cw=ch*639/1052, cx=(W-cw)/2, cy=y+30;
+    ctx.save(); ctx.shadowColor='rgba(34,34,34,.35)'; ctx.shadowBlur=50; ctx.shadowOffsetY=24; rrect(ctx,cx,cy,cw,ch,30); ctx.fillStyle='#fff'; ctx.fill(); ctx.restore();
+    if (img){ ctx.save(); rrect(ctx,cx,cy,cw,ch,30); ctx.clip(); ctx.drawImage(img,cx,cy,cw,ch); ctx.restore(); }
+    y=cy+ch+54; code(W/2,y,'center'); y+=80; chips(W/2,y,'center',1);
+    y+=84; ctx.fillStyle='#4A4A58'; ctx.font='400 32px Inter, sans-serif'; ctx.textAlign='center';
+    for (const line of wrapText(ctx, c.subtitle, W-200).slice(0,3)){ ctx.fillText(line,W/2,y); y+=44; }
+    ctx.fillStyle='#75758A'; ctx.font='600 28px Inter, sans-serif'; ctx.fillText('Find out yours', W/2, H-170);
+    ctx.fillStyle='#512ACC'; ctx.font='800 40px Inter, sans-serif'; ctx.fillText('hiredly.com/workpersonality', W/2, H-128);
+  }
+  return cv;
+}
+
+/* ---------- long-form result sections (Myers-Briggs style) ---------- */
+const CAREER = DATA.career;
+const dl = items => `<ul class="dl">${items.map(i=>`<li><span class="d" style="background:${PCOLOR(i.p)}"></span><span>${esc(i.t)}</span></li>`).join('')}</ul>`;
+const pickFrom = (pillars, getter, n) => pillars.flatMap(p => getter(p).slice(0,n).map(t=>({p,t})));
+function secNav(items){ return `<nav class="secnav" aria-label="Sections">${items.map(([id,l])=>`<button type="button" data-sec="${id}">${esc(l)}</button>`).join('')}</nav>`; }
+function bindSecNav(){ app.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{ const el=document.getElementById('s-'+b.dataset.sec); if (el) el.scrollIntoView({behavior:'smooth',block:'start'}); }); }
+function pillarNarrative(p, ev){
+  return `<article class="pil" style="--pc:${PCOLOR(p.id)}">
+    <header class="pil-h">${pico(p.id)}<div><p class="eyebrow" style="color:var(--pc)">Pillar ${LETTER[p.id]}</p><h3>${esc(p.name)}</h3><p class="tag">${esc(p.tagline)}</p></div></header>
+    <p>${esc(p.long)}</p>
+    <h4>How it shows up at work</h4><p>${esc(p.at_work)}</p>
+    <h4>What you need from a company</h4><p>${esc(p.needs)}</p>
+    <h4>Watch out</h4><p>${esc(p.shadow)}</p>
+    ${ev && ev.length ? `<p class="why">Your day said so: ${ev.map(e=>`<b>${esc(e.pick)}</b> at ${esc(e.scene)}`).join(', ')}.</p>` : ''}
+    <a class="more" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}">Everyone with ${esc(p.name)} →</a>
+  </article>`;
+}
+function strengthsHTML(pillars, n){
+  return `<div class="cols"><div class="col"><h3>Strengths</h3>${dl(pickFrom(pillars, p=>PILLARS[p].strengths, n))}</div><div class="col"><h3>Watch-outs</h3>${dl(pickFrom(pillars, p=>PILLARS[p].watch_outs, n))}</div></div>`;
+}
+function careerPathsHTML(pillars, nRoles, nCo){
+  return `<div class="rolerows">${pillars.map(p=>`<div class="rolerow">${pico(p)}<div><b>${esc(PILLARS[p].name)}</b><div class="roles">${CAREER.pillars[p].roles.slice(0,nRoles).map(t=>`<span class="role">${esc(t)}</span>`).join('')}</div></div></div>`).join('')}</div>
+    <h3 class="sub">Companies to look for</h3>${dl(pickFrom(pillars, p=>CAREER.pillars[p].companies, nCo))}`;
+}
+function lookForHTML(pillars, nSig, nRed){
+  return `<p class="intro-line">Every company on Hiredly has a profile: the Our Story sections they wrote themselves, photos and videos, a benefits list, company size, industry and their open jobs. Read it with your pillars in mind.</p>
+    <div class="cols"><div class="col"><h3>Good signs</h3>${dl(pickFrom(pillars, p=>PILLARS[p].signals, nSig))}</div><div class="col"><h3>Red flags</h3>${dl(pickFrom(pillars, p=>PILLARS[p].red_flags, nRed))}</div></div>`;
+}
+
+/* ---------- result + personality page ---------- */
+function renderCard(c, isResult){
+  document.title = `${isResult?'You are ':''}${art(c)}${c.name} · Work Personality Test`;
+  const last = store.get('wpt.last'); const mine = last && last.slug===c.slug ? last : null;
+  const firstName = mine && mine.name ? mine.name.split(' ')[0] : '';
+  const shareUrl = publicUrl('/result/'+c.slug);
+  const shareText = `I took Hiredly's Work Personality Test and I'm ${art(c)}${c.name} (type ${c.code}). ${c.subtitle} Find out yours:`;
+  const wa = 'https://wa.me/?text=' + encodeURIComponent(shareText+' '+shareUrl);
+  const mini = s => { const m=BY[s]; return m?`<a class="mini" href="${href('/personalities/'+m.slug)}" data-link="/personalities/${m.slug}"><img loading="lazy" src="${front(m)}" alt=""><span>${esc(m.name)}</span></a>`:''; };
+  const posterUrl = `${ASSET}posters/${c.slug}.webp`;
+  const others = SORTED.filter(x=>x.slug!==c.slug);
+  const why = mine ? evidence(mine.answers) : null;
+  const canNativeShare = !!(navigator.share) && !HASH_MODE;
+  app.innerHTML = nav(isResult?'':'personalities') + `
+  <section class="rhero"><div class="wrap">
+    <div>
+      <p class="eyebrow">${isResult ? (firstName?esc(firstName)+', your work personality is':'Your work personality is') : 'Work personality'}</p>
+      <h1>${isResult?'You are ':''}${art(c)}${esc(c.name)}</h1>
+      <p class="sub">${esc(c.subtitle)}</p>
+      <p class="tagline">“${esc(c.tagline)}”</p>
+      <div class="pills">${typeBadge(c)}${c.pillars.map(p=>`<a class="pill" href="${href('/pillars/'+p)}" data-link="/pillars/${p}">${pico(p,true)}${esc(PILLARS[p].name)}</a>`).join('')}</div>
+      <div id="rarity"></div>
+      <div class="actions">${isResult
+        ? `<button class="btn btn-primary" id="shareTop"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share to Instagram Story</button><a class="btn btn-ghost" href="${wa}" target="_blank" rel="noopener">WhatsApp</a>`
+        : `${L('/test','Take the test','btn btn-primary')}<button class="btn btn-ghost" id="shareTop">Share this card</button>`}</div>
+    </div>
+    <button class="flip" id="flip" aria-label="Flip the card"><div class="inner"><img class="front" src="${front(c)}" alt="${esc(c.name)} card, front"><img class="back" src="${back(c)}" alt="${esc(c.name)} card, back"></div><span class="hint">Tap the card to flip it</span></button>
+  </div></section>
+
+  <section class="rbody"><div class="wrap">
+    <div>
+      <div class="share" id="sharePanel">
+        <div class="prev" id="prev"></div>
+        <div><h2>${isResult?'Post it. Tag us. Start a fight in the group chat.':'Share this card'}</h2><p>${isResult?'We made you a share image with your card and your three pillars.':'A ready-made image of this card with its three pillars.'} Story size for Instagram and TikTok, square for the feed.</p>
+          <div class="fmt"><button class="on" data-fmt="story">Story 9:16</button><button data-fmt="square">Square 1:1</button></div>
+          <div class="sharebtns">
+            <button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>${canNativeShare?'Share to Instagram, TikTok…':'Share'}</button>
+            <button class="btn btn-ghost" id="saveImg">Save image</button>
+            <a class="btn btn-ghost" href="${wa}" target="_blank" rel="noopener">WhatsApp</a>
+            <button class="btn btn-ghost" id="copyLink">Copy link</button>
+          </div>
+          <p class="note" id="shareNote">${canNativeShare?'Opens your phone’s share sheet. Pick Instagram → Add to story, or TikTok.':'On a phone this opens the share sheet for Instagram Stories and TikTok. On a computer: save the image, then post it from your phone.'}</p>
+        </div></div>
+      ${secNav([['overview','Overview'],['pillars','Your pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
+
+      <section class="sec" id="s-overview"><p class="roast">${esc(c.roast)}</p><p class="roast">${esc(c.roast2)}</p>
+        <p class="lede">${esc(CAREER.cards[c.slug]||'')}</p>
+        <p class="intro-line" style="margin-top:18px">Type ${c.code}: ${c.pillars.map(p=>PILLARS[p].name).join(' · ')}. Every card is a combination of three of Hiredly's 7 Employer Branding Pillars.</p>
+        <div class="pstrip">${PORDER.map(p=>`<div class="${c.pillars.includes(p)?'on':''}" style="${c.pillars.includes(p)?`background:${PCOLOR(p)}`:''}"></div>`).join('')}</div>
+        <div class="pstrip-labels">${PORDER.map(p=>`<span>${esc(PILLARS[p].name)}</span>`).join('')}</div></section>
+
+      <section class="sec" id="s-pillars"><h2>Okay, but on a serious note: your three pillars</h2><p class="intro-line">Read these and try telling us it's not you.</p>
+        ${c.pillars.map(p=>pillarNarrative(PILLARS[p], why ? why[p] : null)).join('')}</section>
+
+      <section class="sec" id="s-strengths"><h2>Strengths &amp; watch-outs</h2><p class="intro-line">What ${art(c)}${esc(c.name)} brings to a team, and where to keep an eye on yourself. Colours show which pillar each one comes from.</p>${strengthsHTML(c.pillars, 2)}</section>
+
+      <section class="sec" id="s-career"><h2>Career paths</h2><p class="intro-line">Roles and companies where people with your three pillars tend to do well. Not a rule, a head start.</p>${careerPathsHTML(c.pillars, 3, 2)}</section>
+
+      <section class="sec" id="s-lookfor"><h2>What to look for on a company profile</h2>${lookForHTML(c.pillars, 2, 1)}</section>
+
+      <section class="sec" id="s-compare"><h2>Compare with a friend</h2><p class="intro-line">Pick their card and see whether you would be work besties or just coexist.</p>
+        <div class="cmp-pick"><select id="cmp" aria-label="Friend's personality"><option value="">Choose their work personality…</option>${others.map(o=>`<option value="${o.slug}">${esc(o.name)} (${o.code})</option>`).join('')}</select><button class="btn btn-ink btn-sm" id="cmpgo">Compare</button></div>
+        <p class="intro-line" style="margin-top:14px">Whole team? ${L('/team','Make a team board','')} and see everyone's cards together.</p></section>
+
+      ${companiesBlock(isResult)}
+    </div>
+    <aside class="side">
+      <div class="panel"><h3>Hashtags</h3><div class="tags">${c.hashtags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>
+      <div class="panel"><h3>Work lucky charm</h3><div class="charm"><i>${CHARM[c.charm]||'✨'}</i>${esc(c.charm)}</div></div>
+      <div class="panel"><h3>Work besties</h3><div class="minis">${c.besties.map(mini).join('')}</div></div>
+      <div class="panel"><h3>“We just coexist”</h3><div class="minis" style="grid-template-columns:repeat(2,1fr);max-width:200px">${c.coexist.map(mini).join('')}</div></div>
+      <div class="panel"><h3>Poster</h3><img class="poster" loading="lazy" src="${posterUrl}" alt="${esc(c.name)} result poster" width="696" height="1274"><p class="muted" style="font-size:13px;margin-top:10px">Long-press (phone) or right-click (desktop) to save it.</p></div>
+    </aside>
+  </div></section>` + footer();
+  document.getElementById('flip').onclick = e => e.currentTarget.classList.toggle('flipped');
+  document.getElementById('cmpgo').onclick = ()=>{ const v=document.getElementById('cmp').value; if (!v) return toast('Pick a personality first'); go(`/compare/${c.slug}/${v}`); };
+  bindSecNav();
+  getStats().then(s=>{ const el=document.getElementById('rarity'); if (el) el.innerHTML = rarityHTML(s, c.slug); }).catch(()=>{});
+  {
+    let fmt='story', canvas=null, blob=null;
+    const render = async ()=>{ const prev=document.getElementById('prev'); prev.classList.toggle('sq', fmt==='square'); prev.innerHTML=''; canvas = await makeShareImage(c, firstName, fmt); blob = await new Promise(r=>canvas.toBlob(r,'image/png')); const im=document.createElement('img'); im.src=URL.createObjectURL(blob); im.alt='Your share image'; prev.appendChild(im); };
+    render().catch(()=>{ const prev=document.getElementById('prev'); prev.innerHTML=`<img src="${front(c)}" alt="">`; });
+    app.querySelectorAll('[data-fmt]').forEach(b=>b.onclick=()=>{ app.querySelectorAll('[data-fmt]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); fmt=b.dataset.fmt; render(); });
+    const file = () => blob ? new File([blob], `hiredly-work-personality-${c.slug}-${fmt}.png`, {type:'image/png'}) : null;
+    const showSheet = ()=>{   // fallback when the phone share sheet is not available: big image + instructions
+      const old=document.getElementById('sheet'); if (old) old.remove();
+      const m=document.createElement('div'); m.id='sheet'; m.className='sheet';
+      m.innerHTML=`<div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button><img src="${blob?URL.createObjectURL(blob):front(c)}" alt="Share image"><div class="sheet-txt"><b>Save it, then post it.</b><span>${HASH_MODE?'Long-press (phone) or right-click (computer) the image and save it. Then open Instagram → your story → pick it from your gallery. On the live site the share sheet opens directly.':'Tap Save image, then open Instagram → your story → pick it from your gallery.'}</span><div class="share-row">${HASH_MODE?'':'<button class="btn btn-ink btn-sm" id="sheetSave">Save image</button>'}<button class="btn btn-ghost btn-sm" id="sheetLink">Copy link</button></div></div></div>`;
+      document.body.appendChild(m);
+      m.querySelector('.sheet-x').onclick=()=>m.remove(); m.onclick=e=>{ if (e.target===m) m.remove(); };
+      const sv=document.getElementById('sheetSave'); if (sv) sv.onclick=()=>document.getElementById('saveImg').click();
+      document.getElementById('sheetLink').onclick=async()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
+    };
+    const share = async ()=>{
+      const f = file();
+      if (navigator.share){
+        try { if (f && navigator.canShare && navigator.canShare({files:[f]})) await navigator.share({files:[f], title:`${isResult?"I'm":'Meet'} ${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${isResult?"I'm":'Meet'} ${art(c)}${c.name}`, text:shareText, url:shareUrl}); return; }
+        catch(e){ if (e && e.name==='AbortError') return; }
+      }
+      showSheet();
+    };
+    document.getElementById('shareImg').onclick = share;
+    document.getElementById('shareTop').onclick = share;
+    document.getElementById('saveImg').onclick = ()=>{
+      if (!blob) return toast('Still drawing your image…');
+      if (HASH_MODE){ toast('Long-press or right-click the preview to save it (downloads are off in this preview).'); return; }
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`hiredly-work-personality-${c.slug}-${fmt}.png`; document.body.appendChild(a); a.click(); a.remove();
+    };
+    document.getElementById('copyLink').onclick = async ()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
+  }
+  toTop();
+}
+
+/* ---------- compare ---------- */
+function renderCompare(a, b){
+  document.title = a && b ? `${a.name} vs ${b.name} · Work Personality Test` : 'Compare work personalities · Hiredly';
+  const last = store.get('wpt.last');
+  const sel = (id, val) => `<select id="${id}" aria-label="Personality"><option value="">Choose…</option>${SORTED.map(o=>`<option value="${o.slug}" ${val===o.slug?'selected':''}>${esc(o.name)} (${o.code})</option>`).join('')}</select>`;
+  let verdict = '';
+  if (a && b){
+    const shared = a.pillars.filter(p=>b.pillars.includes(p));
+    const onlyA = a.pillars.filter(p=>!shared.includes(p)), onlyB = b.pillars.filter(p=>!shared.includes(p));
+    const n = shared.length;
+    const title = n===3 ? 'Same card. Are you the same person?' : n===2 ? 'Work besties material.' : n===1 ? 'You’ll survive each other.' : 'We just coexist.';
+    const text = n===3 ? `Identical pillars. Either you are soulmates or one of you copied the other’s answers.`
+      : n===2 ? `You agree on what matters most at work (${shared.map(p=>PILLARS[p].name).join(' and ')}), and the third pillar is where the lunch debates come from.`
+      : n===1 ? `One thing in common: ${PILLARS[shared[0]].name}. Everything else is a negotiation. Good news: opposites make good teams.`
+      : `Not a single pillar in common. You want different things from a workplace, which is completely fine, as long as nobody has to share a desk.`;
+    verdict = `<div class="verdict"><div class="score-dots">${[0,1,2].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}<span>${n} of 3 pillars in common</span></div><h2>${title}</h2><p class="lead" style="font-size:16px">${text}</p>
+      ${shared.length?`<div><p class="eyebrow" style="margin-bottom:8px">Shared</p><div class="row">${shared.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}
+      <div class="row" style="gap:24px">${onlyA.length?`<div><p class="eyebrow" style="margin-bottom:8px">Only ${esc(a.name)}</p><div class="row">${onlyA.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}${onlyB.length?`<div><p class="eyebrow" style="margin-bottom:8px">Only ${esc(b.name)}</p><div class="row">${onlyB.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}</div>
+      <div class="share-row" style="margin-top:6px"><button class="btn btn-ink btn-sm" id="cshare">Copy this comparison</button>${L('/test','Take the test','btn btn-ghost btn-sm')}</div></div>`;
+  }
+  const side = c => c ? `<a class="side-card" href="${href('/personalities/'+c.slug)}" data-link="/personalities/${c.slug}" style="text-decoration:none;color:inherit"><img src="${front(c)}" alt="${esc(c.name)}"><b>${esc(c.name)}</b><span class="code" style="font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted)">${c.code}</span></a>` : `<div class="side-card"><div class="teaser" style="width:min(240px,100%)"><span>?</span></div><b class="muted">Pick a card</b></div>`;
+  app.innerHTML = nav('compare') + `
+  <section class="band"><div class="wrap">
+    <div class="head" style="margin-inline:auto;text-align:center;justify-items:center"><p class="eyebrow">Compare</p><h2>Would you two survive the same office?</h2><p class="lead">Pick two work personalities. The more pillars they share, the fewer passive-aggressive sticky notes.</p></div>
+    <div class="cmp-pick" style="justify-content:center;margin-bottom:34px">${sel('ca', a?a.slug:(last?last.slug:''))}<span class="muted">vs</span>${sel('cb', b?b.slug:'')}<button class="btn btn-ink btn-sm" id="cgo">Compare</button></div>
+    <div class="vs">${side(a)}<div class="mid">vs</div>${side(b)}</div>
+    ${verdict}
+  </div></section>${ctaBand()}` + footer();
+  document.getElementById('cgo').onclick = ()=>{ const x=document.getElementById('ca').value, y=document.getElementById('cb').value; if (!x||!y) return toast('Pick both personalities'); go(`/compare/${x}/${y}`); };
+  const cs = document.getElementById('cshare'); if (cs) cs.onclick = async ()=>{ const u = publicUrl(`/compare/${a.slug}/${b.slug}`); try { await navigator.clipboard.writeText(u); toast('Link copied'); } catch(e){ toast(u); } };
+  toTop();
+}
+
+/* ---------- team board ---------- */
+function teamLookupName(id){ if (id==='demo') return DATA.team_demo.name; const t=(local.get('wpt.teams')||{})[id]; return t?t.name:null; }
+async function loadTeam(id){
+  if (id==='demo') return {...DATA.team_demo, members: DATA.team_demo.members.map(m=>({...m, code: BY[m.slug].code}))};
+  if (DEMO){ const t=(local.get('wpt.teams')||{})[id]; return t ? {id, ...t} : null; }
+  try { const t = await api('/team/'+id); return t.ok ? t : null; } catch(e){ return null; }
+}
+async function createTeam(name){
+  if (DEMO){ const id='t'+Math.random().toString(36).slice(2,8); const teams=local.get('wpt.teams')||{}; teams[id]={name, members:[], created_at:new Date().toISOString()}; local.set('wpt.teams',teams); return id; }
+  const r = await api('/team',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name})}); return r.id;
+}
+function renderTeamHome(){
+  document.title = 'Team board · Work Personality Test';
+  const mine = local.get('wpt.teams')||{};
+  app.innerHTML = nav('team') + `
+  <section class="band"><div class="wrap">
+    <div class="head"><p class="eyebrow">Teams</p><h2>Put your whole team on one board</h2><p class="lead">Make a board, send the link to your team, and watch the cards come in. You get everyone's work personality side by side, your team's pillar mix, and the pillars nobody on the team cares about (useful to know before your next hire).</p></div>
+    <div class="tsum">
+      <div class="panel"><h3>Start a board</h3><form id="mk" class="form"><div class="field"><label for="tn">Team name</label><input id="tn" class="tf" placeholder="e.g. Marketing, Finance, The whole company" maxlength="60" required></div><div><button class="btn btn-primary" type="submit">Create board</button></div></form>${DEMO?'<p class="muted" style="font-size:13px;margin-top:12px">Staging mode: boards you create here are saved in this browser only. On the live site they are shared by link.</p>':''}</div>
+      <div class="panel"><h3>See an example</h3><p style="color:var(--ink-2);font-size:15px;margin-bottom:14px">A sample nine-person team, so you can see what the board looks like before you make one.</p>${L('/team/demo','Open the sample board','btn btn-ink btn-sm')}
+        ${Object.keys(mine).length?`<h3 style="margin-top:20px">Your boards</h3><div class="share-row">${Object.entries(mine).map(([id,t])=>L('/team/'+id, esc(t.name)+' ('+t.members.length+')','btn btn-ghost btn-sm')).join('')}</div>`:''}</div>
+    </div>
+  </div></section>${ctaBand()}` + footer();
+  document.getElementById('mk').onsubmit = async e=>{ e.preventDefault(); const name=document.getElementById('tn').value.trim(); if (!name) return; try { const id = await createTeam(name); go('/team/'+id); } catch(err){ toast('Could not create the board. Try again.'); } };
+  toTop();
+}
+async function renderTeam(id){
+  app.innerHTML = nav('team') + `<section class="band"><div class="wrap"><p class="muted">Loading board…</p></div></section>`;
+  const t = await loadTeam(id);
+  if (!t){ app.innerHTML = nav('team') + `<section class="band"><div class="wrap"><div class="head"><h2>Board not found</h2><p class="lead">That link doesn't match a team board. ${L('/team','Make a new one','')}.</p></div></div></section>` + footer(); return; }
+  document.title = `${t.name} · Team board`;
+  const members = (t.members||[]).filter(m=>BY[m.slug]);
+  const counts = {}; PORDER.forEach(p=>counts[p]=0); members.forEach(m=>BY[m.slug].pillars.forEach(p=>counts[p]++));
+  const ranked = [...PORDER].sort((a,b)=>counts[b]-counts[a]);
+  const top3 = ranked.slice(0,3).filter(p=>counts[p]>0);
+  const teamCard = top3.length===3 ? CARDS.find(c=>top3.every(p=>c.pillars.includes(p))) : null;
+  const missing = PORDER.filter(p=>counts[p]===0);
+  const invite = publicUrl(`/team/${id}/join`);
+  const dup = {}; members.forEach(m=>dup[m.slug]=(dup[m.slug]||0)+1); const twins = Object.entries(dup).filter(([,n])=>n>1);
+  app.innerHTML = nav('team') + `
+  <section class="band"><div class="wrap">
+    <div class="head"><p class="eyebrow">Team board</p><h2>${esc(t.name)}${t.sample?'<span class="sample">Sample</span>':''}</h2><p class="lead">${members.length} ${members.length===1?'person has':'people have'} taken the test for this board.</p></div>
+    <div class="tsum" style="margin-bottom:34px">
+      <div class="invite"><b>Invite your team</b><span class="muted" style="font-size:13.5px">Anyone who takes the test from this link lands on the board with their first name and card.</span><code id="inv">${esc(invite)}</code><div class="share-row"><button class="btn btn-ink btn-sm" id="copyInv">Copy invite link</button><a class="btn btn-ghost btn-sm" href="https://wa.me/?text=${encodeURIComponent(`Take Hiredly's Work Personality Test for our team board: ${invite}`)}" target="_blank" rel="noopener">Send on WhatsApp</a>${L(`/team/${id}/join`,'Take it myself','btn btn-ghost btn-sm')}</div></div>
+      <div class="panel"><h3>Together, you are…</h3>${teamCard ? `<div style="display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:center"><img src="${front(teamCard)}" alt="" style="border-radius:10px;width:90px;aspect-ratio:639/1052;object-fit:cover"><div><b style="font-family:var(--font-head);font-size:22px;display:block">${art(teamCard)}${esc(teamCard.name)}</b><span class="muted" style="font-size:14px">Your three most common pillars are ${top3.map(p=>PILLARS[p].name).join(', ')}, which is exactly this card.</span><div style="margin-top:8px">${L('/personalities/'+teamCard.slug,'Read the team card →','')}</div></div></div>` : `<p class="muted">Needs at least three pillars on the board. Invite a few more people.</p>`}</div>
+    </div>
+
+    ${members.length ? `<div class="head"><h2 style="font-size:24px">Who's who</h2></div>
+    <div class="tgrid">${members.map(m=>`<a class="tm" href="${href('/personalities/'+m.slug)}" data-link="/personalities/${m.slug}"><img loading="lazy" src="${front(BY[m.slug])}" alt=""><b>${esc(m.first_name||'Someone')}</b><span>${esc(BY[m.slug].name)}<br>${BY[m.slug].code}</span></a>`).join('')}<div class="tm empty">Waiting for the next person…</div></div>` : `<div class="tm empty" style="max-width:160px">Nobody yet. Send the invite link.</div>`}
+
+    <div class="tsum" style="margin-top:36px">
+      <div><div class="head" style="margin-bottom:14px"><h2 style="font-size:24px">Team pillar mix</h2><p class="muted" style="font-size:14px">How many people on the team carry each pillar.</p></div>
+        <div class="tbars">${ranked.map(p=>`<div class="tbar"><span class="lab">${pico(p,true)}${esc(PILLARS[p].name)}</span><span class="track"><i style="width:${members.length?Math.round(100*counts[p]/members.length):0}%;background:${PCOLOR(p)}"></i></span><span class="n">${counts[p]} of ${members.length}</span></div>`).join('')}</div></div>
+      <div><div class="head" style="margin-bottom:14px"><h2 style="font-size:24px">What this tells you</h2></div>
+        <div class="panel" style="display:grid;gap:12px;font-size:15px;color:var(--ink-2)">
+          ${top3.length?`<p><b style="color:var(--ink)">Your strength:</b> ${esc(PILLARS[top3[0]].name)} runs through ${counts[top3[0]]} of ${members.length} people. ${esc(PILLARS[top3[0]].blurb)}</p>`:''}
+          ${missing.length?`<p><b style="color:var(--ink)">Your blind spot:</b> nobody here is driven by ${missing.map(p=>PILLARS[p].name).join(' or ')}. Worth remembering when you hire next, or when a project needs exactly that.</p>`:`<p><b style="color:var(--ink)">Nice spread:</b> every pillar has at least one person. Balanced team.</p>`}
+          ${twins.length?`<p><b style="color:var(--ink)">Twins:</b> ${twins.map(([s,n])=>`${n} × ${BY[s].name}`).join(', ')}. Seat them apart or together, your call.</p>`:''}
+          <p>${L('/compare','Compare any two of them →','')}</p>
+        </div></div>
+    </div>
+  </div></section>${ctaBand()}` + footer();
+  document.getElementById('copyInv').onclick = async ()=>{ try { await navigator.clipboard.writeText(invite); toast('Invite link copied'); } catch(e){ toast(invite); } };
+  toTop();
+}
+
+route();
+</script>
+</body>
+</html>
