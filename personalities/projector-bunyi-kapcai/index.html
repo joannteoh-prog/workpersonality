@@ -1073,7 +1073,7 @@ function manageCard(p, d){
     <h4>How to grow them</h4><ul class="dl plain">${g.grow.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`;
 }
 function personLines(d){
-  return `<div class="plines">${d.members.map(m=>{ const c=BY[m.slug]; const lead=c.pillars.find(p=>d.top3.includes(p))||c.pillars[0]; return `<div class="pline"><img src="${front(c)}" alt=""><div><b>${esc(m.first_name||'Someone')}</b> <span class="muted">${esc(c.name)} · ${c.code}</span><div class="pills" style="margin-top:6px">${c.pillars.map(p=>`<span class="pill" style="padding:3px 10px 3px 4px;font-size:12px">${pico(p,true)}${esc(nm(p))}</span>`).join('')}</div><p>${esc(TG[lead].motivate[0])}. ${esc(TG[lead].feedback.split('. ')[0])}.</p></div></div>`; }).join('')}</div>`;
+  return `<div class="plines">${d.members.map(m=>{ const c=BY[m.slug]; const lead=c.pillars.slice().sort((a,b)=>d.counts[a]-d.counts[b])[0]; return `<div class="pline"><img src="${front(c)}" alt=""><div><b>${esc(m.first_name||'Someone')}</b> <span class="muted">${esc(c.name)} · ${c.code}</span><div class="pills" style="margin-top:6px">${c.pillars.map(p=>`<span class="pill" style="padding:3px 10px 3px 4px;font-size:12px">${pico(p,true)}${esc(nm(p))}</span>`).join('')}</div><p>${esc(TG[lead].motivate[0])}. ${esc(TG[lead].feedback.split('. ')[0])}.</p></div></div>`; }).join('')}</div>`;
 }
 function teamMessageText(d, invite){
   const n=d.members.length;
@@ -1106,7 +1106,7 @@ async function renderTeam(id){
 
     ${members.length ? `<div class="head" style="margin-top:44px"><p class="eyebrow">For the manager</p><h2 style="font-size:26px">Managing this team</h2><p class="lead">How to motivate, give feedback to and grow the people on this board, by what drives them. Share it with the team too: it works just as well as a conversation starter.</p></div>
     <div class="mgrid">${top3.map(p=>manageCard(p,d)).join('')}</div>
-    <div class="head" style="margin-top:36px"><h2 style="font-size:22px">One line per person</h2><p class="muted" style="font-size:14px">The first thing to remember about each of them, from their strongest shared pillar.</p></div>
+    <div class="head" style="margin-top:36px"><h2 style="font-size:22px">One line per person</h2><p class="muted" style="font-size:14px">The first thing to remember about each of them, from the pillar that makes them different on this team.</p></div>
     ${personLines(d)}
     <div class="next" style="margin-top:30px"><h2>Take this into your next 1:1</h2><p class="lead" style="font-size:16px">The full guide has everything on this page plus questions to ask each pillar, ready to print or save as a PDF.</p>
       <div class="share-row">${L(`/team/${id}/guide`,'Open the manager’s guide','btn btn-primary')}<button class="btn btn-ghost" id="copyMsg">Copy a message for the team</button><button class="btn btn-ghost" id="copyBoard">Copy board link</button></div></div>` : ''}
@@ -1123,7 +1123,7 @@ async function renderTeamGuide(id){
   const {t,members,counts,present,top3,teamCard,missing} = d; const n=members.length;
   document.title = `Managing ${t.name} · Work Personality Test`;
   const today = new Date().toLocaleDateString('en-MY',{day:'numeric',month:'long',year:'numeric'});
-  const lines = members.map(m=>{ const c=BY[m.slug]; const lead=c.pillars.find(p=>top3.includes(p))||c.pillars[0]; return {m,c,lead}; });
+  const lines = members.map(m=>{ const c=BY[m.slug]; const lead=c.pillars.slice().sort((a,b)=>counts[a]-counts[b])[0]; return {m,c,lead}; });
   app.innerHTML = nav('team') + `
   <section class="band" style="padding-top:28px"><div class="wrap">
     <div class="share-row noprint" style="margin-bottom:22px">${L('/team/'+id,'← Back to the board','btn btn-ghost btn-sm')}<button class="btn btn-primary btn-sm" id="printGuide">Print or save as PDF</button><button class="btn btn-ghost btn-sm" id="copyGuide">Copy as text</button></div>
