@@ -268,6 +268,9 @@ footer a:hover{text-decoration:underline}
 
 .rbody{padding-block:40px}
 .rbody .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:start}
+.rbody .wrap>*{min-width:0}
+.rhero .wrap>*{min-width:0}
+.tsum>*,.cols>*,.mgrid>*,.q>*,.steps>*,.pillars>*{min-width:0}
 @media (max-width:900px){ .rbody .wrap{grid-template-columns:1fr;gap:28px} }
 .roast{font-size:18px;line-height:1.55}
 .roast + .roast{margin-top:14px;color:var(--ink-2)}
@@ -280,10 +283,12 @@ footer a:hover{text-decoration:underline}
 .pblock .why{margin-top:10px;padding:10px 14px;background:var(--lav);border-radius:10px;font-size:13.5px;color:var(--ink-2)}
 .pblock .why b{color:var(--ink)}
 .pblock a{font-size:13.5px;font-weight:600;color:var(--purple);text-decoration:none;display:inline-block;margin-top:8px}
-.pstrip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:4px}
+.pstrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:4px;min-width:0}
 .pstrip div{height:10px;border-radius:999px;background:var(--line)}
 .pstrip div.on{height:14px;margin-top:-2px}
-.pstrip-labels{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-size:10px;color:var(--muted);margin-top:6px;text-align:center;line-height:1.2}
+.pstrip-labels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;font-size:10px;color:var(--muted);margin-top:6px;text-align:center;line-height:1.2;min-width:0}
+.pstrip-labels span{min-width:0;overflow-wrap:anywhere}
+@media (max-width:600px){ .pstrip-labels{display:none} }
 .side{display:grid;gap:18px;position:sticky;top:88px}
 @media (max-width:900px){ .side{position:static} }
 .panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
