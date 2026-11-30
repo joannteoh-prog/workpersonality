@@ -488,6 +488,7 @@ const PSVG = {
 };
 const CHARM = {'Mechanical Keyboard':'⌨️','Essential Oil Diffuser':'🌫️','Noise-Cancelling Headphones':'🎧','Inspiring Mug':'☕','Company Credit Card':'💳','Blue Light Glasses':'👓','Fidget Cube':'🎲','Secret Snack Stash':'🍪','Powerbank':'🔋'};
 const CARDS = DATA.cards; const BY = Object.fromEntries(CARDS.map(c=>[c.slug,c]));
+const BYCODE = Object.fromEntries(CARDS.map(c=>[c.code.toLowerCase(),c]));   // short share links: /r/csw
 const SORTED = [...CARDS].sort((a,b)=>a.name.localeCompare(b.name));
 const Q = DATA.questions;
 const app = document.getElementById('app');
@@ -535,6 +536,8 @@ function route(){
   if (p==='/compare') return renderCompare(null,null);
   if (p==='/team') return renderTeamHome();
   if ((m=p.match(/^\/personalities\/([a-z0-9-]+)$/)) && BY[m[1]]) return renderCard(BY[m[1]], false);
+  if ((m=p.match(/^\/r\/([a-z]{3})$/i)) && BYCODE[m[1].toLowerCase()]) return renderCard(BYCODE[m[1].toLowerCase()], true);
+  if ((m=p.match(/^\/p\/([a-z]{3})$/i)) && BYCODE[m[1].toLowerCase()]) return renderCard(BYCODE[m[1].toLowerCase()], false);
   if ((m=p.match(/^\/result\/([a-z0-9-]+)$/)) && BY[m[1]]) return renderCard(BY[m[1]], true);
   if ((m=p.match(/^\/pillars\/([a-z-]+)$/)) && PILLARS[m[1]]) return renderPillar(PILLARS[m[1]]);
   if ((m=p.match(/^\/compare\/([a-z0-9-]+)\/([a-z0-9-]+)$/)) && BY[m[1]] && BY[m[2]]) return renderCompare(BY[m[1]], BY[m[2]]);
@@ -893,9 +896,12 @@ function renderCard(c, isResult){
   document.title = `${isResult?'You are ':''}${art(c)}${c.name} · Work Personality Test`;
   const last = store.get('wpt.last'); const mine = last && last.slug===c.slug ? last : null;
   const firstName = mine && mine.name ? mine.name.split(' ')[0] : '';
-  const shareUrl = publicUrl('/result/'+c.slug);
-  const shareText = `I took Hiredly's Work Personality Test and I'm ${art(c)}${c.name} (type ${c.code}). ${c.subtitle} Find out yours:`;
-  const wa = 'https://wa.me/?text=' + encodeURIComponent(shareText+' '+shareUrl);
+  const shareUrl = publicUrl((isResult?'/r/':'/p/')+c.code.toLowerCase());   // short link, e.g. /r/csw
+  const shareText = isResult
+    ? `I just took Hiredly's Work Personality Test and apparently I'm ${art(c)}${c.name} \ud83d\ude02 ${c.subtitle} It takes 2 minutes and it is very Malaysian. See what office item you are:`
+    : `Have you seen Hiredly's Work Personality Test? It tells you which office item you are at work. This one is ${art(c)}${c.name}: ${c.subtitle} Take it and see what you get:`;
+  const shareMsg = shareText + ' ' + shareUrl;
+  const wa = 'https://wa.me/?text=' + encodeURIComponent(shareMsg);
   const mini = s => { const m=BY[s]; return m?`<a class="mini" href="${href('/personalities/'+m.slug)}" data-link="/personalities/${m.slug}"><img loading="lazy" src="${front(m)}" alt=""><span>${esc(m.name)}</span></a>`:''; };
   const posterUrl = `${ASSET}posters/${c.slug}.webp`;
   const others = SORTED.filter(x=>x.slug!==c.slug);
@@ -924,7 +930,7 @@ function renderCard(c, isResult){
         <div><h2>${isResult?'Your share image is ready.':'Share this card'}</h2><p>${isResult?'Your card, your three pillars and your type, sized for Instagram and TikTok stories or the feed.':'A ready-made image of this card with its three pillars.'}</p>
           <div class="fmt"><button class="on" data-fmt="story">Story 9:16</button><button data-fmt="square">Square 1:1</button></div>
           <div class="sharebtns"><button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share</button></div>
-          <p class="note">Instagram Story, WhatsApp, save the image or copy the link.</p>
+          <p class="note">Instagram Story, WhatsApp, save the image, or copy a short message with the link.</p>
         </div></div>
       ${secNav([['overview','Overview'],['pillars','Your pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
 
@@ -973,7 +979,7 @@ function renderCard(c, isResult){
       if (HASH_MODE){ toast('In this preview, long-press or right-click the picture to save it.'); return; }
       const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`hiredly-work-personality-${c.slug}-${fmt}.png`; document.body.appendChild(a); a.click(); a.remove();
     };
-    const copyLink = async ()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
+    const copyLink = async ()=>{ try { await navigator.clipboard.writeText(shareMsg); toast('Message and link copied'); } catch(e){ toast(shareMsg); } };
     const closeSheet = ()=>{ const o=document.getElementById('sheet'); if (o) o.remove(); };
     const showSheet = ()=>{
       closeSheet();
@@ -1000,7 +1006,7 @@ function renderCard(c, isResult){
       };
       document.getElementById('o-save').onclick = saveImage;
       document.getElementById('o-copy').onclick = ()=>{ copyLink(); closeSheet(); };
-      const mo=document.getElementById('o-more'); if (mo) mo.onclick = async ()=>{ const f=file(); try { if (canFiles()) await navigator.share({files:[f], title:`${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${art(c)}${c.name}`, text:shareText, url:shareUrl}); closeSheet(); } catch(e){} };
+      const mo=document.getElementById('o-more'); if (mo) mo.onclick = async ()=>{ const f=file(); try { if (canFiles()) await navigator.share({files:[f], title:`${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${art(c)}${c.name}`, text:shareMsg}); closeSheet(); } catch(e){} };
     };
     const share = showSheet;
     document.getElementById('shareImg').onclick = share;
