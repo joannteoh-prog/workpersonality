@@ -606,13 +606,13 @@ const footer = () => `<footer><div class="wrap">
   <div><p style="font-weight:700;color:var(--ink);margin-bottom:8px">Hiredly</p><p>Hiredly is a leading recruitment platform in Malaysia, specialising in professional and executive talent. Our rich-media job portal helps employers of all sizes build their brand and attract top-tier candidates. With AI-powered Job Discovery and deeper insights into company culture, jobseekers can find the right fit faster.</p><p style="margin-top:10px">© 2014–2026 Agensi Pekerjaan Wobb Sdn. Bhd.</p></div>
   <div class="links"><a href="https://my.hiredly.com/about-us" target="_blank" rel="noopener">About Us</a><a href="https://my.hiredly.com/jobs" target="_blank" rel="noopener">Find Jobs</a><a href="https://my.hiredly.com/companies" target="_blank" rel="noopener">Companies</a><a href="${CONFIG.employerUrl}" target="_blank" rel="noopener">Start Hiring</a><a href="https://x.hiredly.com/" target="_blank" rel="noopener">Hiredly X</a><a href="https://my.hiredly.com/advice" target="_blank" rel="noopener">Advice</a><a href="https://my.hiredly.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><a href="https://my.hiredly.com/terms-and-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a></div>
 </div></footer>`;
-const ctaBand = () => `<section class="band tight"><div class="wrap"><div class="cta-band"><div><h2>So, what's your work personality?</h2><p>Eight very Malaysian scenes, two minutes, one brutally accurate office item. Free, and your result is saved to your Hiredly profile.</p></div>${L('/test','Take the test','btn btn-primary')}</div>
+const ctaBand = () => `<section class="band tight"><div class="wrap"><div class="cta-band"><div><h2>So, what's your work personality?</h2><p>Eight very Malaysian scenes, two minutes, one brutally accurate office item. Free${DEMO?'':', and your result is saved to your Hiredly profile'}.</p></div>${L('/test','Take the test','btn btn-primary')}</div>
   <div class="emp"><div><b>Hiring? Show candidates what it's really like to work with you.</b><span>Hiredly company profiles carry your story, culture, photos and videos, so the right people recognise themselves before they apply.</span></div><a class="btn btn-ink btn-sm" href="${ext(CONFIG.employerUrl)}" target="_blank" rel="noopener">Talk to Hiredly</a></div></div></section>`;
 function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove('show'),2400); }
 const toTop = () => window.scrollTo(0,0);
 const tile = c => `<a class="tile" href="${href('/personalities/'+c.slug)}" data-link="/personalities/${c.slug}"><img loading="lazy" src="${front(c)}" alt="${esc(c.name)} card" width="639" height="1052"><b>${esc(c.name)}</b><span>${esc(c.tagline)}</span><span class="meta"><span class="code">${c.code}</span><span class="dots">${c.pillars.map(p=>`<i style="background:${PCOLOR(p)}" title="${esc(PILLARS[p].name)}"></i>`).join('')}</span></span></a>`;
 const typeBadge = c => `<span class="typecode" title="Your three pillars: ${c.pillars.map(p=>PILLARS[p].name).join(', ')}"><small>TYPE</small>${c.code}</span>`;
-const companiesBlock = (isResult) => `<div class="next"><h2>Now go look at the companies, not just the job titles</h2><p class="lead" style="font-size:16px">Every company on Hiredly has a profile: their story, what they say they stand for, photos and videos of the actual office and team. Read a few with your pillars in mind and you will feel quickly which ones match what you're looking for.</p>
+const companiesBlock = (isResult) => `<div class="next"><h2>${isResult?'Now go find a job that fits this':'Now go find a job that fits'}</h2><p class="lead" style="font-size:16px">Browse the jobs on Hiredly with ${isResult?'your':'these'} three pillars in mind. Every job links to the company's profile: their story, what they say they stand for, and photos and videos of the real office and team. Read a few and you will feel quickly which ones match what ${isResult?'you are':'this type is'} looking for.</p>
   <div class="share-row"><a class="btn btn-primary" href="${ext(CONFIG.jobsUrl)}" target="_blank" rel="noopener">Browse jobs</a><a class="btn btn-ghost" href="${ext(CONFIG.exploreUrl)}" target="_blank" rel="noopener">Explore company profiles</a>${isResult?L('/test','Retake the test','btn btn-ghost'):''}</div></div>`;
 
 function wheelSVG(active){
@@ -826,7 +826,8 @@ async function makeShareImage(c){
   const W=1080, H=1920;
   const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const ctx=cv.getContext('2d');
   const img = await loadImg(`${ASSET}posters/${c.slug}.webp`);
-  const t=document.createElement('canvas'); t.width=t.height=1; const tc=t.getContext('2d'); tc.drawImage(img,0,0,1,1);
+  // margin colour = the poster's own purple, sampled from the top middle of the artwork (the corners are white, outside its rounded edge)
+  const t=document.createElement('canvas'); t.width=t.height=1; const tc=t.getContext('2d'); tc.drawImage(img, img.width*0.5, img.height*0.03, 4, 4, 0, 0, 1, 1);
   const px=tc.getImageData(0,0,1,1).data; ctx.fillStyle=`rgb(${px[0]},${px[1]},${px[2]})`; ctx.fillRect(0,0,W,H);
   const ph=H-120, pw=ph*img.width/img.height, x=(W-pw)/2, y=60;
   ctx.drawImage(img,x,y,pw,ph);
@@ -961,9 +962,9 @@ function renderCard(c, isResult){
         <div class="sheet-prev"><img src="${posterUrl}" alt="Your poster"></div>
         <div class="sheet-opts"><h3>Share ${isResult?'my result':'this card'}</h3>
           <button class="opt" id="o-ig"><span class="opt-ic" style="background:linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)">●</span><span><b>Instagram Story</b><small>${ig}</small></span></button>
-          <a class="opt" id="o-wa" href="${wa}" target="_blank" rel="noopener"><span class="opt-ic" style="background:#25D366">●</span><span><b>WhatsApp</b><small>Sends the link with a short message.</small></span></a>
+          <a class="opt" id="o-wa" href="${wa}" target="_blank" rel="noopener"><span class="opt-ic" style="background:#25D366">●</span><span><b>WhatsApp</b><small>Opens WhatsApp with a short message and the link, ready to send.</small></span></a>
           <button class="opt" id="o-save"><span class="opt-ic" style="background:var(--ink)">↓</span><span><b>Save image</b><small>${HASH_MODE?'In this preview, long-press or right-click the picture.':'Saves the picture to your phone or computer.'}</small></span></button>
-          <button class="opt" id="o-copy"><span class="opt-ic" style="background:var(--purple)">⧉</span><span><b>Copy link</b><small>${esc(shareUrl)}</small></span></button>
+          <button class="opt" id="o-copy"><span class="opt-ic" style="background:var(--purple)">⧉</span><span><b>Copy message and link</b><small>${esc(shareText)} ${esc(shareUrl)}</small></span></button>
           ${phone?`<button class="opt" id="o-more"><span class="opt-ic" style="background:#6B6B6B">…</span><span><b>More</b><small>TikTok, Telegram, Messages and everything else on your phone.</small></span></button>`:''}
         </div></div>`;
       document.body.appendChild(m);
