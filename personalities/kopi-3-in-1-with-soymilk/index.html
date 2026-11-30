@@ -323,8 +323,8 @@ footer a:hover{text-decoration:underline}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:700px){ .cols{grid-template-columns:1fr} }
 .col{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.col h3,.sub{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.sub{margin-top:22px}
+.col h3,.subh{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.subh{margin-top:22px}
 .dl{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:14.5px;color:var(--ink-2)}
 .dl li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
 .dl .d{width:10px;height:10px;border-radius:50%;margin-top:6px}
@@ -818,7 +818,7 @@ function strengthsHTML(pillars, n){
 }
 function careerPathsHTML(pillars, nRoles, nCo){
   return `<div class="rolerows">${pillars.map(p=>`<div class="rolerow">${pico(p)}<div><b>${esc(PILLARS[p].name)}</b><div class="roles">${CAREER.pillars[p].roles.slice(0,nRoles).map(t=>`<span class="role">${esc(t)}</span>`).join('')}</div></div></div>`).join('')}</div>
-    <h3 class="sub">Companies to look for</h3>${dl(pickFrom(pillars, p=>CAREER.pillars[p].companies, nCo))}`;
+    <h3 class="subh">Companies to look for</h3>${dl(pickFrom(pillars, p=>CAREER.pillars[p].companies, nCo))}`;
 }
 function lookForHTML(pillars, nSig, nRed){
   return `<p class="intro-line">Every company on Hiredly has a profile: the Our Story sections they wrote themselves, photos and videos, a benefits list, company size, industry and their open jobs. Read it with your pillars in mind.</p>
