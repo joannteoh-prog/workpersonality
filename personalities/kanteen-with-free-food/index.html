@@ -308,6 +308,19 @@ footer a:hover{text-decoration:underline}
 .cmp-pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .cmp-pick select,.tf{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%}
 
+
+.sheet{align-items:end}
+@media (min-width:641px){ .sheet{align-items:center} }
+.sheet-card{grid-template-columns:150px 1fr;max-width:640px;border-radius:22px}
+@media (max-width:640px){ .sheet{padding:0} .sheet-card{grid-template-columns:1fr;border-radius:22px 22px 0 0;max-height:90vh;padding:18px 16px max(18px,env(safe-area-inset-bottom,0px))} .sheet-prev{display:none} }
+.sheet-prev img{width:100%;border-radius:12px;box-shadow:var(--shadow)}
+.sheet-opts{display:grid;gap:8px;align-content:start}
+.sheet-opts h3{font-size:22px;margin:0 0 6px}
+.opt{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;text-align:left;padding:12px 12px;border-radius:14px;border:1px solid var(--line);background:var(--paper);text-decoration:none;color:inherit;font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--ink)}
+.opt b{display:block;font-size:15px}
+.opt small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;overflow-wrap:anywhere}
+.opt-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:16px;font-weight:700}
 /* long-form sections */
 .secnav{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin-top:28px;background:var(--ground);border-bottom:1px solid var(--line);scrollbar-width:none}
 .secnav::-webkit-scrollbar{display:none}
@@ -898,7 +911,7 @@ function renderCard(c, isResult){
       <div class="pills">${typeBadge(c)}${c.pillars.map(p=>`<a class="pill" href="${href('/pillars/'+p)}" data-link="/pillars/${p}">${pico(p,true)}${esc(PILLARS[p].name)}</a>`).join('')}</div>
       <div id="rarity"></div>
       <div class="actions">${isResult
-        ? `<button class="btn btn-primary" id="shareTop"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share to Instagram Story</button><a class="btn btn-ghost" href="${wa}" target="_blank" rel="noopener">WhatsApp</a>`
+        ? `<button class="btn btn-primary" id="shareTop"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share my result</button>${L('/test','Retake','btn btn-ghost')}`
         : `${L('/test','Take the test','btn btn-primary')}<button class="btn btn-ghost" id="shareTop">Share this card</button>`}</div>
     </div>
     <button class="flip" id="flip" aria-label="Flip the card"><div class="inner"><img class="front" src="${front(c)}" alt="${esc(c.name)} card, front"><img class="back" src="${back(c)}" alt="${esc(c.name)} card, back"></div><span class="hint">Tap the card to flip it</span></button>
@@ -908,15 +921,10 @@ function renderCard(c, isResult){
     <div>
       <div class="share" id="sharePanel">
         <div class="prev" id="prev"></div>
-        <div><h2>${isResult?'Post it. Tag us. Start a fight in the group chat.':'Share this card'}</h2><p>${isResult?'We made you a share image with your card and your three pillars.':'A ready-made image of this card with its three pillars.'} Story size for Instagram and TikTok, square for the feed.</p>
+        <div><h2>${isResult?'Your share image is ready.':'Share this card'}</h2><p>${isResult?'Your card, your three pillars and your type, sized for Instagram and TikTok stories or the feed.':'A ready-made image of this card with its three pillars.'}</p>
           <div class="fmt"><button class="on" data-fmt="story">Story 9:16</button><button data-fmt="square">Square 1:1</button></div>
-          <div class="sharebtns">
-            <button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>${canNativeShare?'Share to Instagram, TikTok…':'Share'}</button>
-            <button class="btn btn-ghost" id="saveImg">Save image</button>
-            <a class="btn btn-ghost" href="${wa}" target="_blank" rel="noopener">WhatsApp</a>
-            <button class="btn btn-ghost" id="copyLink">Copy link</button>
-          </div>
-          <p class="note" id="shareNote">${canNativeShare?'Opens your phone’s share sheet. Pick Instagram → Add to story, or TikTok.':'On a phone this opens the share sheet for Instagram Stories and TikTok. On a computer: save the image, then post it from your phone.'}</p>
+          <div class="sharebtns"><button class="btn btn-ink" id="shareImg"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4.1a3 3 0 0 0 0-1.8l7-4.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.8L8.1 9.9a3 3 0 1 0 0 4.2l7 4.1A3 3 0 1 0 18 16z"/></svg>Share</button></div>
+          <p class="note">Instagram Story, WhatsApp, save the image or copy the link.</p>
         </div></div>
       ${secNav([['overview','Overview'],['pillars','Your pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
 
@@ -959,31 +967,44 @@ function renderCard(c, isResult){
     render().catch(()=>{ const prev=document.getElementById('prev'); prev.innerHTML=`<img src="${front(c)}" alt="">`; });
     app.querySelectorAll('[data-fmt]').forEach(b=>b.onclick=()=>{ app.querySelectorAll('[data-fmt]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); fmt=b.dataset.fmt; render(); });
     const file = () => blob ? new File([blob], `hiredly-work-personality-${c.slug}-${fmt}.png`, {type:'image/png'}) : null;
-    const showSheet = ()=>{   // fallback when the phone share sheet is not available: big image + instructions
-      const old=document.getElementById('sheet'); if (old) old.remove();
-      const m=document.createElement('div'); m.id='sheet'; m.className='sheet';
-      m.innerHTML=`<div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button><img src="${blob?URL.createObjectURL(blob):front(c)}" alt="Share image"><div class="sheet-txt"><b>Save it, then post it.</b><span>${HASH_MODE?'Long-press (phone) or right-click (computer) the image and save it. Then open Instagram → your story → pick it from your gallery. On the live site the share sheet opens directly.':'Tap Save image, then open Instagram → your story → pick it from your gallery.'}</span><div class="share-row">${HASH_MODE?'':'<button class="btn btn-ink btn-sm" id="sheetSave">Save image</button>'}<button class="btn btn-ghost btn-sm" id="sheetLink">Copy link</button></div></div></div>`;
-      document.body.appendChild(m);
-      m.querySelector('.sheet-x').onclick=()=>m.remove(); m.onclick=e=>{ if (e.target===m) m.remove(); };
-      const sv=document.getElementById('sheetSave'); if (sv) sv.onclick=()=>document.getElementById('saveImg').click();
-      document.getElementById('sheetLink').onclick=async()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
-    };
-    const share = async ()=>{
-      const f = file();
-      if (navigator.share){
-        try { if (f && navigator.canShare && navigator.canShare({files:[f]})) await navigator.share({files:[f], title:`${isResult?"I'm":'Meet'} ${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${isResult?"I'm":'Meet'} ${art(c)}${c.name}`, text:shareText, url:shareUrl}); return; }
-        catch(e){ if (e && e.name==='AbortError') return; }
-      }
-      showSheet();
-    };
-    document.getElementById('shareImg').onclick = share;
-    document.getElementById('shareTop').onclick = share;
-    document.getElementById('saveImg').onclick = ()=>{
+    const canFiles = () => { const f=file(); return !!(navigator.share && navigator.canShare && f && navigator.canShare({files:[f]})); };
+    const saveImage = () => {
       if (!blob) return toast('Still drawing your image…');
-      if (HASH_MODE){ toast('Long-press or right-click the preview to save it (downloads are off in this preview).'); return; }
+      if (HASH_MODE){ toast('In this preview, long-press or right-click the picture to save it.'); return; }
       const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`hiredly-work-personality-${c.slug}-${fmt}.png`; document.body.appendChild(a); a.click(); a.remove();
     };
-    document.getElementById('copyLink').onclick = async ()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
+    const copyLink = async ()=>{ try { await navigator.clipboard.writeText(shareUrl); toast('Link copied'); } catch(e){ toast(shareUrl); } };
+    const closeSheet = ()=>{ const o=document.getElementById('sheet'); if (o) o.remove(); };
+    const showSheet = ()=>{
+      closeSheet();
+      const m=document.createElement('div'); m.id='sheet'; m.className='sheet';
+      const phone = !!navigator.share;
+      const ig = canFiles()
+        ? 'Opens your phone’s share menu with the picture. Pick Instagram, then Story.'
+        : 'On a phone this opens the share menu with the picture. Here, save the image and post it from Instagram.';
+      m.innerHTML=`<div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button>
+        <div class="sheet-prev"><img src="${blob?URL.createObjectURL(blob):front(c)}" alt="Share image"></div>
+        <div class="sheet-opts"><h3>Share ${isResult?'my result':'this card'}</h3>
+          <button class="opt" id="o-ig"><span class="opt-ic" style="background:linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)">●</span><span><b>Instagram Story</b><small>${ig}</small></span></button>
+          <a class="opt" id="o-wa" href="${wa}" target="_blank" rel="noopener"><span class="opt-ic" style="background:#25D366">●</span><span><b>WhatsApp</b><small>Sends the link with a short message.</small></span></a>
+          <button class="opt" id="o-save"><span class="opt-ic" style="background:var(--ink)">↓</span><span><b>Save image</b><small>${HASH_MODE?'In this preview, long-press or right-click the picture.':'Saves the picture to your phone or computer.'}</small></span></button>
+          <button class="opt" id="o-copy"><span class="opt-ic" style="background:var(--purple)">⧉</span><span><b>Copy link</b><small>${esc(shareUrl)}</small></span></button>
+          ${phone?`<button class="opt" id="o-more"><span class="opt-ic" style="background:#6B6B6B">…</span><span><b>More</b><small>TikTok, Telegram, Messages and everything else on your phone.</small></span></button>`:''}
+        </div></div>`;
+      document.body.appendChild(m);
+      m.querySelector('.sheet-x').onclick=closeSheet; m.onclick=e=>{ if (e.target===m) closeSheet(); };
+      document.getElementById('o-ig').onclick = async ()=>{
+        const f=file();
+        if (canFiles()){ try { await navigator.share({files:[f], title:`${isResult?"I'm":'Meet'} ${art(c)}${c.name}`, text:shareText}); closeSheet(); } catch(e){} return; }
+        saveImage();
+      };
+      document.getElementById('o-save').onclick = saveImage;
+      document.getElementById('o-copy').onclick = ()=>{ copyLink(); closeSheet(); };
+      const mo=document.getElementById('o-more'); if (mo) mo.onclick = async ()=>{ const f=file(); try { if (canFiles()) await navigator.share({files:[f], title:`${art(c)}${c.name}`, text:shareText}); else await navigator.share({title:`${art(c)}${c.name}`, text:shareText, url:shareUrl}); closeSheet(); } catch(e){} };
+    };
+    const share = showSheet;
+    document.getElementById('shareImg').onclick = share;
+    document.getElementById('shareTop').onclick = share;
   }
   toTop();
 }
