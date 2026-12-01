@@ -175,7 +175,7 @@ p{margin:0}
 .cta-band h2{font-size:clamp(26px,3.6vw,38px);color:#fff}
 .cta-band p{color:rgba(255,255,255,.72);margin-top:8px;max-width:50ch}
 .cta-band .btn-primary{box-shadow:none}
-.emp{background:var(--mint);border-radius:18px;padding:22px 26px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:18px}
+.emp{background:var(--mint);border-radius:18px;padding:22px 26px;margin-top:0;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:18px}
 @media (max-width:640px){ .emp{grid-template-columns:1fr} }
 .emp b{font-family:var(--font-head);font-size:19px;display:block;margin-bottom:4px}
 .emp span{color:var(--ink-2);font-size:14.5px}
@@ -258,7 +258,7 @@ footer a:hover{text-decoration:underline}
 /* share panel */
 .share{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-top:28px}
 @media (max-width:640px){ .share{grid-template-columns:1fr;padding:16px} .share .prev{margin:0 auto} }
-.share .prev{width:200px;aspect-ratio:696/1274;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative;border:0;padding:0;cursor:zoom-in;display:block}
+.share .prev{width:200px;aspect-ratio:9/16;border-radius:14px;background:var(--tile);overflow:hidden;box-shadow:var(--shadow);position:relative;border:0;padding:0;cursor:zoom-in;display:block}
 .share .prev .zoom{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:rgba(20,16,40,.72);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;pointer-events:none}
 .big{position:fixed;inset:0;background:rgba(20,16,40,.86);z-index:70;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;padding:16px;gap:12px}
 .big img{max-height:calc(100vh - 110px);max-width:min(96vw,720px);width:auto;height:auto;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -309,6 +309,16 @@ footer a:hover{text-decoration:underline}
 .mini img{width:100%;aspect-ratio:639/1052;object-fit:cover;border-radius:8px}
 .poster{border-radius:14px;box-shadow:var(--shadow)}
 .share-row{display:flex;flex-wrap:wrap;gap:10px}
+.glance{list-style:none;display:grid;gap:12px;margin-top:14px;padding:0}
+.glance li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--ink-2);line-height:1.45}
+.glance li .pico{flex:0 0 auto;margin-top:1px}
+.glance b{display:block;color:var(--ink);font-family:var(--font-head);font-size:17px;margin-bottom:2px}
+.deeper{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--radius);padding:26px 28px;margin-top:32px;display:grid;gap:10px;justify-items:start}
+.deeper h2{font-size:24px}
+.deeper p{color:var(--ink-2);font-size:15.5px;max-width:60ch}
+.deeper .btn{margin-top:6px}
+#deep{scroll-margin-top:calc(var(--navh) + 10px)}
+@media (max-width:720px){ .deeper{padding:20px} }
 .next{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:var(--radius);padding:28px;margin-top:40px;display:grid;gap:12px;justify-items:start}
 @media (max-width:640px){ .next{padding:20px} }
 .next h2{font-size:24px}
@@ -447,7 +457,7 @@ footer a:hover{text-decoration:underline}
 .tm.empty{border:2px dashed var(--line);border-radius:10px;aspect-ratio:639/1052;display:grid;place-items:center;color:var(--muted);font-size:12px;padding:10px}
 .tbars{display:grid;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
 .tbar{display:grid;grid-template-columns:150px 1fr 60px;gap:14px;align-items:center;font-size:14px}
-@media (max-width:560px){ .tbar{grid-template-columns:104px 1fr 50px;font-size:13px} .tcard{grid-template-columns:70px 1fr} .tcard img{width:70px} .mcard{padding:16px} .pline{grid-template-columns:48px 1fr;padding:12px} .pline img{width:48px} }
+@media (max-width:560px){ .tbar{grid-template-columns:1fr 50px;row-gap:6px;font-size:13px} .tbar .lab{grid-column:1/-1} .tbar .n{grid-column:2;grid-row:2} .tcard{grid-template-columns:70px 1fr} .tcard img{width:70px} .mcard{padding:16px} .pline{grid-template-columns:48px 1fr;padding:12px} .pline img{width:48px} }
 .tbar .lab{display:flex;align-items:center;gap:8px;font-weight:600}
 .tbar .track{height:12px;background:var(--tile);border-radius:999px;overflow:hidden}
 .tbar .track i{display:block;height:100%;border-radius:999px}
@@ -631,10 +641,11 @@ const nav = (on) => {
 </div></header>`; };
 const footer = () => `<footer><div class="wrap">
   <div><p style="font-weight:700;color:var(--ink);margin-bottom:8px">Hiredly</p><p>Hiredly is a leading recruitment platform in Malaysia, specialising in professional and executive talent. Our rich-media job portal helps employers of all sizes build their brand and attract top-tier candidates. With AI-powered Job Discovery and deeper insights into company culture, jobseekers can find the right fit faster.</p><p style="margin-top:10px">© 2014–2026 Agensi Pekerjaan Wobb Sdn. Bhd.</p></div>
-  <div class="links"><a href="https://my.hiredly.com/about-us" target="_blank" rel="noopener">About Us</a><a href="https://my.hiredly.com/jobs" target="_blank" rel="noopener">Find Jobs</a><a href="https://my.hiredly.com/companies" target="_blank" rel="noopener">Companies</a><a href="${CONFIG.employerUrl}" target="_blank" rel="noopener">Start Hiring</a><a href="https://x.hiredly.com/" target="_blank" rel="noopener">Hiredly X</a><a href="https://my.hiredly.com/advice" target="_blank" rel="noopener">Advice</a><a href="https://my.hiredly.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><a href="https://my.hiredly.com/terms-and-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a></div>
+  <div class="links"><a href="https://my.hiredly.com/about-us" target="_blank" rel="noopener">About Us</a><a href="https://my.hiredly.com/jobs" target="_blank" rel="noopener">Find Jobs</a><a href="https://my.hiredly.com/companies" target="_blank" rel="noopener">Companies</a><a href="${CONFIG.employerUrl}" target="_blank" rel="noopener">For employers: start hiring</a><a href="https://x.hiredly.com/" target="_blank" rel="noopener">Hiredly X</a><a href="https://my.hiredly.com/advice" target="_blank" rel="noopener">Advice</a><a href="https://my.hiredly.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><a href="https://my.hiredly.com/terms-and-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a></div>
 </div></footer>`;
-const ctaBand = () => `<section class="band tight"><div class="wrap"><div class="cta-band"><div><h2>So, what's your work personality?</h2><p>Eight very Malaysian scenes, two minutes, one brutally accurate office item. Free${DEMO?'':', and your result is saved to your Hiredly profile'}.</p></div>${L('/test','Take the test','btn btn-primary')}</div>
-  <div class="emp"><div><b>Hiring? Show candidates what it's really like to work with you.</b><span>Hiredly company profiles carry your story, culture, photos and videos, so the right people recognise themselves before they apply.</span></div><a class="btn btn-ink btn-sm" href="${ext(CONFIG.employerUrl)}" target="_blank" rel="noopener">Talk to Hiredly</a></div></div></section>`;
+const ctaBand = () => `<section class="band tight"><div class="wrap"><div class="cta-band"><div><h2>So, what's your work personality?</h2><p>Eight very Malaysian scenes, two minutes, one brutally accurate office item. Free${DEMO?'':', and your result is saved to your Hiredly profile'}.</p></div>${L('/test','Take the test','btn btn-primary')}</div></div></section>`;
+// Shown on the Teams pages only (managers and employers). Jobseeker pages never link to employer sign-up, so students do not land there by mistake.
+const empBand = () => `<section class="band tight" style="padding-top:0"><div class="wrap"><div class="emp"><div><p class="eyebrow" style="margin-bottom:6px">For employers and hiring managers</p><b>Hiring? Show candidates what it's really like to work with you.</b><span>This button is for companies, not jobseekers. Hiredly company profiles carry your story, culture, photos and videos, so the right people recognise themselves before they apply.</span></div><a class="btn btn-ink btn-sm" href="${ext(CONFIG.employerUrl)}" target="_blank" rel="noopener">Talk to Hiredly about hiring</a></div></div></section>`;
 function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove('show'),2400); }
 const toTop = () => window.scrollTo(0,0);
 const tile = c => `<a class="tile" href="${href('/personalities/'+c.slug)}" data-link="/personalities/${c.slug}"><img loading="lazy" src="${front(c)}" alt="${esc(c.name)} card" width="639" height="1052"><b>${esc(c.name)}</b><span>${esc(c.tagline)}</span><span class="meta"><span class="code">${c.code}</span><span class="dots">${c.pillars.map(p=>`<i style="background:${PCOLOR(p)}" title="${esc(PILLARS[p].name)}"></i>`).join('')}</span></span></a>`;
@@ -653,7 +664,7 @@ function wheelSVG(active){
     const [tx,ty]=p((a0+a1)/2,(R+r)/2);
     out+=`<g transform="translate(${tx-12} ${ty-12})" fill="#fff" opacity="${on?1:.5}">${PSVG[id].replace('<svg viewBox="0 0 24 24">','<svg viewBox="0 0 24 24" width="24" height="24">')}</g>`;
   });
-  return `<svg class="wheel" viewBox="0 0 340 340" role="img" aria-label="Hiredly's 7 Employer Branding Pillars">${out}<circle cx="${cx}" cy="${cy}" r="${r-8}" fill="var(--paper)"/><text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="var(--ink)">7</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" letter-spacing="1.5" fill="var(--muted)">PILLARS</text></svg>`;
+  return `<svg class="wheel" viewBox="0 0 340 340" role="img" aria-label="The 7 things people want from work">${out}<circle cx="${cx}" cy="${cy}" r="${r-8}" fill="var(--paper)"/><text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="var(--ink)">7</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" letter-spacing="1.5" fill="var(--muted)">PILLARS</text></svg>`;
 }
 
 /* ---------- home ---------- */
@@ -664,7 +675,7 @@ function renderHome(){
     ['How long does it take?','About two minutes: 8 short scenes from one very Malaysian workday, two choices each. You only type your name and email at the end.'],
     ['Is it free?','Yes. Your result is saved to a free Hiredly profile.'],
     ['What do you do with my email?','We create (or find) your Hiredly jobseeker profile and attach your work personality to it. No spam list. You can delete your account any time.'],
-    ['Is this actually scientific?','It is a light-hearted test built on a serious frame: Hiredly’s 7 Employer Branding Pillars, the traits that describe a company culture. Each card is a combination of three pillars, and your answers decide which three fit you.'],
+    ['Is this actually scientific?','It is a light-hearted test built on a serious frame: the 7 things people want from work, which Hiredly calls its 7 Employer Branding Pillars. Each card is a combination of three of them, and your answers decide which three fit you.'],
     ['Can I get a different card?','Retake it any time. Answer honestly, not aspirationally. There are 35 cards and every single one can be won.'],
     ['Why office items?','Because “ENFP” does not get sent to the group chat. “Bantal Kerja Stress” does.']
   ];
@@ -696,7 +707,7 @@ function renderHome(){
       <div>
         <p class="eyebrow">The science bit</p>
         <h2 style="font-size:clamp(26px,4vw,40px);margin:10px 0 14px">Yes, there's <em style="color:var(--coral-ink);font-weight:400">some</em> science behind it</h2>
-        <p class="lead" style="margin-bottom:22px">The test is built on Hiredly's 7 Employer Branding Pillars, the traits you find in companies and their work culture. Every company typically has 2 to 3 dominant pillars, and so do you. 35 personalities is exactly every way of picking three pillars out of seven. There is no best pillar; the dream is a workplace whose pillars match your values.</p>
+        <p class="lead" style="margin-bottom:22px">The test is built on the 7 things people want from work, which Hiredly calls its 7 Employer Branding Pillars. Every company typically has 2 to 3 dominant pillars, and so do you. 35 personalities is exactly every way of picking three pillars out of seven. There is no best pillar; the dream is a workplace whose pillars match your values.</p>
         <div class="plist">${DATA.pillars.map(p=>`<a class="pcard" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}">${pico(p.id)}<span><b>${esc(p.name)} <span class="code" style="font-size:11px;letter-spacing:.1em;color:var(--muted)">${LETTER[p.id]}</span></b><span>${esc(p.blurb)}</span></span></a>`).join('')}</div>
       </div>
     </div>
@@ -734,10 +745,10 @@ function renderCatalogue(keepScroll){
 
 /* ---------- pillars ---------- */
 function renderPillars(){
-  document.title = "Hiredly's 7 Employer Branding Pillars";
+  document.title = "The 7 things people want from work · Hiredly";
   app.innerHTML = nav('pillars') + `
   <section class="band"><div class="wrap">
-    <div class="pillars">${wheelSVG()}<div><p class="eyebrow">The science bit</p><h2 style="font-size:clamp(26px,4vw,40px);margin:10px 0 14px">The 7 Employer Branding Pillars</h2><p class="lead">All companies typically have 2 to 3 dominant pillars, the values they prioritise most. Every pillar has its own strengths, and there is no one-size-fits-all. What we like about a company is subjective to our own values. The dream is to work somewhere whose pillars and your values align.</p></div></div>
+    <div class="pillars">${wheelSVG()}<div><p class="eyebrow">Behind the test</p><h2 style="font-size:clamp(26px,4vw,40px);margin:10px 0 14px">The 7 things people want from work</h2><p class="lead">Every workplace offers some of these seven things more than others, and every person wants some of them more than others. Most companies lean on 2 or 3 of them, and so do you. There is no best one. The dream is to work somewhere that offers the three you care about most.</p><p class="muted" style="font-size:14px;margin-top:12px">Hiredly calls these its 7 Employer Branding Pillars, the frame it uses to describe company culture. That is why you will see the word “pillar” around this site.</p></div></div>
     <div class="plist" style="margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">${DATA.pillars.map(p=>`<a class="pcard" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}" style="padding:20px">${pico(p.id)}<span><b style="font-size:18px;font-family:var(--font-head)">${esc(p.name)}</b><span style="font-size:14px;color:var(--ink-2);display:block;margin-top:6px">${esc(p.short)}</span><span style="display:block;margin-top:10px;font-weight:600;color:var(--purple)">${CARDS.filter(c=>c.pillars.includes(p.id)).length} personalities →</span></span></a>`).join('')}</div>
   </div></section>${ctaBand()}` + footer();
   toTop();
@@ -746,7 +757,7 @@ function renderPillar(p){
   document.title = `${p.name} · Work Personality Test`;
   const list = SORTED.filter(c=>c.pillars.includes(p.id));
   app.innerHTML = nav('pillars') + `
-  <section class="phero" style="background:${PCOLOR(p.id)}"><div class="wrap"><span class="pico">${PSVG[p.id]}</span><div><a class="back" href="${href('/pillars')}" data-link="/pillars">← All 7 pillars</a><p class="eyebrow" style="color:rgba(255,255,255,.75);margin-top:10px">Pillar ${LETTER[p.id]} of 7</p><h1>${esc(p.name)}</h1><p class="ptag">${esc(p.tagline)}</p></div></div></section>
+  <section class="phero" style="background:${PCOLOR(p.id)}"><div class="wrap"><span class="pico">${PSVG[p.id]}</span><div><a class="back" href="${href('/pillars')}" data-link="/pillars">← All 7 pillars</a><p class="eyebrow" style="color:rgba(255,255,255,.75);margin-top:10px">One of the 7 things people want from work</p><h1>${esc(p.name)}</h1><p class="ptag">${esc(p.tagline)}</p></div></div></section>
   <section class="band" style="padding-top:28px"><div class="wrap narrow">
     ${secNav([['what','What it is'],['inyou','In you'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['people','Personalities']])}
     <section class="sec" id="s-what"><h2>What it is</h2><p class="lead">${esc(p.short)}</p><p class="lead" style="margin-top:12px">${esc(p.long)}</p></section>
@@ -848,11 +859,12 @@ function loadImg(src){ return new Promise((res,rej)=>{ const i=new Image(); i.cr
 function wrapText(ctx, text, maxW){ const words=text.split(' '), lines=[]; let cur=''; for (const w of words){ const t=cur?cur+' '+w:w; if (ctx.measureText(t).width>maxW && cur){ lines.push(cur); cur=w; } else cur=t; } if (cur) lines.push(cur); return lines; }
 function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
 async function makeShareImage(c){
-  // The share picture IS the designed result poster (696×1274 webp), placed on a 1080×1920 story canvas and exported as PNG
-  // so Instagram, WhatsApp and TikTok all accept it. The margin takes the poster's own background colour.
+  // The share picture IS the designed result poster (the original 1080×1920 artwork, saved as webp), exported as a 1080×1920 PNG
+  // so Instagram, WhatsApp and TikTok all accept it. A poster of another shape is centred on a margin of its own background colour.
   const W=1080, H=1920;
   const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const ctx=cv.getContext('2d');
   const img = await loadImg(`${ASSET}posters/${c.slug}.webp`);
+  if (Math.abs(img.width/img.height - W/H) < 0.01){ ctx.drawImage(img,0,0,W,H); return cv; }
   // margin colour = the poster's own purple, sampled from the top middle of the artwork (the corners are white, outside its rounded edge)
   const t=document.createElement('canvas'); t.width=t.height=1; const tc=t.getContext('2d'); tc.drawImage(img, img.width*0.5, img.height*0.03, 4, 4, 0, 0, 1, 1);
   const px=tc.getImageData(0,0,1,1).data; ctx.fillStyle=`rgb(${px[0]},${px[1]},${px[2]})`; ctx.fillRect(0,0,W,H);
@@ -867,15 +879,15 @@ const dl = items => `<ul class="dl">${items.map(i=>`<li><span class="d" style="b
 const pickFrom = (pillars, getter, n) => pillars.flatMap(p => getter(p).slice(0,n).map(t=>({p,t})));
 function secNav(items){ return `<nav class="secnav" aria-label="Sections">${items.map(([id,l])=>`<button type="button" data-sec="${id}">${esc(l)}</button>`).join('')}</nav>`; }
 function bindSecNav(){ app.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{ const el=document.getElementById('s-'+b.dataset.sec); if (el) el.scrollIntoView({behavior:'smooth',block:'start'}); }); }
-function pillarNarrative(p, ev){
+function pillarNarrative(p, ev, idx){
   return `<article class="pil" style="--pc:${PCOLOR(p.id)}">
-    <header class="pil-h">${pico(p.id)}<div><p class="eyebrow" style="color:var(--pc)">Pillar ${LETTER[p.id]}</p><h3>${esc(p.name)}</h3><p class="tag">${esc(p.tagline)}</p></div></header>
+    <header class="pil-h">${pico(p.id)}<div><p class="eyebrow" style="color:var(--pc)">${idx!=null?`Your pillar ${idx+1} of 3`:`One of the 7`}</p><h3>${esc(p.name)}</h3><p class="tag">${esc(p.tagline)}</p></div></header>
     <p>${esc(p.long)}</p>
     <h4>How it shows up at work</h4><p>${esc(p.at_work)}</p>
     <h4>What you need from a company</h4><p>${esc(p.needs)}</p>
     <h4>Watch out</h4><p>${esc(p.shadow)}</p>
     ${ev && ev.length ? `<p class="why">This showed in your answers: you picked ${ev.map(e=>`<b>${esc(e.pick)}</b> at ${esc(e.scene)}`).join(' and ')}.</p>` : ''}
-    <a class="more" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}">Everyone with ${esc(p.name)} →</a>
+    <a class="more" href="${href('/pillars/'+p.id)}" data-link="/pillars/${p.id}">Read more about ${esc(p.name)} →</a>
   </article>`;
 }
 function strengthsHTML(pillars, n){
@@ -927,22 +939,28 @@ function renderCard(c, isResult){
       <div class="share" id="sharePanel">
         <button class="prev" id="prev" type="button" aria-label="Open the poster full size"><img src="${posterUrl}" alt="${esc(c.name)} poster"><span class="zoom">Tap to read</span></button>
         <div><h2>${isResult?'Your poster':'The poster'}</h2><p>${isResult?'Your card, your three pillars, your hashtags and your work besties on one picture. Tap it to read it full size. The Share button above sends this poster with a short message and your link.':'This card, its three pillars, hashtags and work besties on one picture. Tap it to read it full size. The Share button above sends this poster with a short message and the link.'}</p></div></div>
-      ${secNav([['overview','Overview'],['pillars','Your pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
-
       <section class="sec" id="s-overview"><p class="roast">${esc(c.roast)}</p><p class="roast">${esc(c.roast2)}</p>
         <p class="lede">${esc(CAREER.cards[c.slug]||'')}</p>
-        <p class="intro-line" style="margin-top:18px">Type ${c.code}: ${c.pillars.map(p=>PILLARS[p].name).join(' · ')}. Every card is a combination of three of Hiredly's 7 Employer Branding Pillars.</p>
+        <h3 class="subh" style="margin-top:22px">${isResult?'Your three pillars, in one line each':'Its three pillars, in one line each'}</h3>
+        <ul class="glance">${c.pillars.map(p=>`<li>${pico(p)}<span><b>${esc(PILLARS[p].name)}</b>${esc(PILLARS[p].short)}</span></li>`).join('')}</ul>
+        <p class="intro-line" style="margin-top:18px">Type ${c.code}: ${c.pillars.map(p=>PILLARS[p].name).join(' · ')}. Every card is a combination of three of the 7 things people want from work.</p>
         <div class="pstrip">${PORDER.map(p=>`<div class="${c.pillars.includes(p)?'on':''}" style="${c.pillars.includes(p)?`background:${PCOLOR(p)}`:''}"></div>`).join('')}</div>
         <div class="pstrip-labels">${PORDER.map(p=>`<span>${esc(PILLARS[p].name)}</span>`).join('')}</div></section>
 
+      <div class="deeper" id="deeper"><h2>${isResult?'Want the full picture?':'Want the full write-up?'}</h2><p>${isResult?'Your three pillars explained, your strengths and watch-outs, the career paths that suit you and what to look for in a company. About a five-minute read, and it stays on this page.':'The three pillars explained, strengths and watch-outs, career paths and what to look for in a company. About a five-minute read.'}</p><button class="btn btn-primary" id="readDeep">${isResult?'Read my full write-up':'Read the full write-up'}</button></div>
+
+      <div id="deep" hidden>
+      ${secNav([['pillars',isResult?'Your pillars':'Its pillars'],['strengths','Strengths & watch-outs'],['career','Career paths'],['lookfor','What to look for'],['compare','Compare']])}
+
       <section class="sec" id="s-pillars"><h2>Okay, but on a serious note: your three pillars</h2><p class="intro-line">Read these and see how much of it sounds like you.</p>
-        ${c.pillars.map(p=>pillarNarrative(PILLARS[p], why ? why[p] : null)).join('')}</section>
+        ${c.pillars.map((p,i)=>pillarNarrative(PILLARS[p], why ? why[p] : null, i)).join('')}</section>
 
       <section class="sec" id="s-strengths"><h2>Strengths &amp; watch-outs</h2><p class="intro-line">What ${art(c)}${esc(c.name)} brings to a team, and where to keep an eye on yourself. Colours show which pillar each one comes from.</p>${strengthsHTML(c.pillars, 2)}</section>
 
       <section class="sec" id="s-career"><h2>Career paths</h2><p class="intro-line">Roles and companies where people with your three pillars tend to do well. Not a rule, a head start.</p>${careerPathsHTML(c.pillars, 3, 2)}</section>
 
       <section class="sec" id="s-lookfor"><h2>What to look for on a company profile</h2>${lookForHTML(c.pillars, 2, 1)}</section>
+      </div>
 
       <section class="sec" id="s-compare"><h2>Compare with a friend</h2><p class="intro-line">Pick their card and see whether you would be work besties or just coexist.</p>
         <div class="cmp-pick"><select id="cmp" aria-label="Friend's personality"><option value="">Choose their work personality…</option>${others.map(o=>`<option value="${o.slug}">${esc(o.name)} (${o.code})</option>`).join('')}</select><button class="btn btn-ink btn-sm" id="cmpgo">Compare</button></div>
@@ -958,6 +976,9 @@ function renderCard(c, isResult){
     </aside>
   </div></section>` + footer();
   document.getElementById('flip').onclick = e => e.currentTarget.classList.toggle('flipped');
+  const openDeep = (scroll) => { const d=document.getElementById('deep'), b=document.getElementById('deeper'); if (!d) return; d.hidden=false; if (b) b.hidden=true; if (scroll) d.scrollIntoView({behavior:'smooth',block:'start'}); };
+  document.getElementById('readDeep').onclick = ()=>openDeep(true);
+  if (location.hash==='#full') openDeep(false);
   document.getElementById('cmpgo').onclick = ()=>{ const v=document.getElementById('cmp').value; if (!v) return toast('Pick a personality first'); go(`/compare/${c.slug}/${v}`); };
   bindSecNav();
   getStats().then(s=>{ const el=document.getElementById('rarity'); if (el) el.innerHTML = rarityHTML(s, c.slug); }).catch(()=>{});
@@ -1035,7 +1056,7 @@ function renderCompare(a, b){
     verdict = `<div class="verdict"><div class="score-dots">${[0,1,2].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}<span>${n} of 3 pillars in common</span></div><h2>${title}</h2><p class="lead" style="font-size:16px">${text}</p>
       ${shared.length?`<div><p class="eyebrow" style="margin-bottom:8px">Shared</p><div class="row">${shared.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}
       <div class="row" style="gap:24px">${onlyA.length?`<div><p class="eyebrow" style="margin-bottom:8px">Only ${esc(a.name)}</p><div class="row">${onlyA.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}${onlyB.length?`<div><p class="eyebrow" style="margin-bottom:8px">Only ${esc(b.name)}</p><div class="row">${onlyB.map(p=>`<span class="pill">${pico(p,true)}${esc(PILLARS[p].name)}</span>`).join('')}</div></div>`:''}</div>
-      <div class="share-row" style="margin-top:6px"><button class="btn btn-ink btn-sm" id="cshare">Copy this comparison</button>${L('/test','Take the test','btn btn-ghost btn-sm')}</div></div>`;
+      <div class="share-row" style="margin-top:6px"><button class="btn btn-ink btn-sm" id="cshare">Share this comparison</button>${L('/test','Take the test','btn btn-ghost btn-sm')}</div></div>`;
   }
   const side = c => c ? `<a class="side-card" href="${href('/personalities/'+c.slug)}" data-link="/personalities/${c.slug}" style="text-decoration:none;color:inherit"><img src="${front(c)}" alt="${esc(c.name)}"><b>${esc(c.name)}</b><span class="code" style="font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted)">${c.code}</span></a>` : `<div class="side-card"><div class="teaser" style="width:min(240px,100%)"><span>?</span></div><b class="muted">Pick a card</b></div>`;
   app.innerHTML = nav('compare') + `
@@ -1046,7 +1067,10 @@ function renderCompare(a, b){
     ${verdict}
   </div></section>${ctaBand()}` + footer();
   document.getElementById('cgo').onclick = ()=>{ const x=document.getElementById('ca').value, y=document.getElementById('cb').value; if (!x||!y) return toast('Pick both personalities'); go(`/compare/${x}/${y}`); };
-  const cs = document.getElementById('cshare'); if (cs) cs.onclick = async ()=>{ const u = publicUrl(`/compare/${a.slug}/${b.slug}`); try { await navigator.clipboard.writeText(u); toast('Link copied'); } catch(e){ toast(u); } };
+  const cs = document.getElementById('cshare'); if (cs) cs.onclick = async ()=>{
+    const u = publicUrl(`/compare/${a.slug}/${b.slug}`); const txt = `Would ${art(a)}${a.name} and ${art(b)}${b.name} survive the same office? See how many work pillars they share on Hiredly's Work Personality Test:`;
+    if (navigator.share && !HASH_MODE){ try { await navigator.share({title:`${a.name} vs ${b.name}`, text:txt, url:u}); return; } catch(e){ if (e && e.name==='AbortError') return; } }
+    try { await navigator.clipboard.writeText(txt+' '+u); toast('Message and link copied'); } catch(e){ toast(u); } };
   toTop();
 }
 
@@ -1072,7 +1096,7 @@ function renderTeamHome(){
       <div class="panel"><h3>See an example</h3><p style="color:var(--ink-2);font-size:15px;margin-bottom:14px">A sample nine-person team, so you can see what the board looks like before you make one.</p>${L('/team/demo','Open the sample board','btn btn-ink btn-sm')}
         ${Object.keys(mine).length?`<h3 style="margin-top:20px">Your boards</h3><div class="share-row">${Object.entries(mine).map(([id,t])=>L('/team/'+id, esc(t.name)+' ('+t.members.length+')','btn btn-ghost btn-sm')).join('')}</div>`:''}</div>
     </div>
-  </div></section>${ctaBand()}` + footer();
+  </div></section>${empBand()}${ctaBand()}` + footer();
   document.getElementById('mk').onsubmit = async e=>{ e.preventDefault(); const name=document.getElementById('tn').value.trim(); if (!name) return; try { const id = await createTeam(name); go('/team/'+id); } catch(err){ toast('Could not create the board. Try again.'); } };
   toTop();
 }
@@ -1146,7 +1170,7 @@ async function renderTeam(id){
     ${personLines(d)}
     <div class="next" style="margin-top:30px"><h2>Take this into your next 1:1</h2><p class="lead" style="font-size:16px">The full guide has everything on this page plus questions to ask each pillar, ready to print or save as a PDF.</p>
       <div class="share-row">${L(`/team/${id}/guide`,'Open the manager’s guide','btn btn-primary')}<button class="btn btn-ghost" id="copyMsg">Copy a message for the team</button><button class="btn btn-ghost" id="copyBoard">Copy board link</button></div></div>` : ''}
-  </div></section>${ctaBand()}` + footer();
+  </div></section>${empBand()}${ctaBand()}` + footer();
   document.getElementById('copyInv').onclick = async ()=>{ try { await navigator.clipboard.writeText(invite); toast('Invite link copied'); } catch(e){ toast(invite); } };
   const cm=document.getElementById('copyMsg'); if (cm) cm.onclick = async ()=>{ const txt=teamMessageText(d, invite); try { await navigator.clipboard.writeText(txt); toast('Message copied. Paste it into WhatsApp or Google Chat.'); } catch(e){ toast(txt); } };
   const cb=document.getElementById('copyBoard'); if (cb) cb.onclick = async ()=>{ const u=publicUrl(`/team/${id}`); try { await navigator.clipboard.writeText(u); toast('Board link copied'); } catch(e){ toast(u); } };
